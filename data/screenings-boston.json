@@ -2,7 +2,7 @@
  "city": "boston",
  "genreCoverage": {
   "total": 42,
-  "classified": 17,
+  "classified": 18,
   "unresolved": [
    {
     "key": "elsinore|",
@@ -61,12 +61,6 @@
    {
     "key": "iplayrocky|",
     "title": "I Play Rocky",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "murdermysweet|",
-    "title": "Murder, My Sweet",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -158,7 +152,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-11-28T08:01:48.957Z",
+ "fetchedAt": "2026-11-28T17:39:04.171Z",
  "week": [
   "2026-11-28",
   "2026-11-29",
@@ -236,14 +230,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 21,
-   "ms": 2893
+   "ms": 3179
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 135,
-   "ms": 7136
+   "ms": 5935
   },
   {
    "id": "somerville",
@@ -258,14 +252,14 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 111,
-   "ms": 1036
+   "ms": 799
   },
   {
    "id": "hfa",
    "name": "Harvard Film Archive",
    "ok": true,
    "count": 3,
-   "ms": 214
+   "ms": 97
   },
   {
    "id": "mfa",
@@ -586,17 +580,16 @@
    "filmUrl": "https://brattlefilm.org/movies/pitfall/",
    "genres": [
     "thriller",
-    "drama",
-    "scifi"
+    "drama"
    ],
-   "year": null,
+   "year": 1948,
    "sourceGenres": [
     "Crime",
     "Drama",
-    "Fantasy"
+    "Crime",
+    "Drama"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "92637"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -668,10 +661,18 @@
    "time": "18:30",
    "url": "https://brattlefilm.org/purchase/1744725/",
    "filmUrl": "https://brattlefilm.org/movies/murder-my-sweet/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "drama",
+    "thriller"
+   ],
+   "year": 1944,
+   "sourceGenres": [
+    "Drama",
+    "Mystery",
+    "Drama",
+    "Mystery"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -798,17 +799,16 @@
    "filmUrl": "https://brattlefilm.org/movies/pitfall/",
    "genres": [
     "thriller",
-    "drama",
-    "scifi"
+    "drama"
    ],
-   "year": null,
+   "year": 1948,
    "sourceGenres": [
     "Crime",
     "Drama",
-    "Fantasy"
+    "Crime",
+    "Drama"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "92637"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -1163,10 +1163,18 @@
    "time": "15:30",
    "url": "https://brattlefilm.org/purchase/1744730/",
    "filmUrl": "https://brattlefilm.org/movies/murder-my-sweet/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "drama",
+    "thriller"
+   ],
+   "year": 1944,
+   "sourceGenres": [
+    "Drama",
+    "Mystery",
+    "Drama",
+    "Mystery"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",

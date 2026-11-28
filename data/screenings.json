@@ -5,24 +5,6 @@
   "classified": 37,
   "unresolved": [
    {
-    "key": "papertiger|",
-    "title": "PAPER TIGER in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "wildhorsenine|",
-    "title": "WILD HORSE NINE",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clubkid|",
-    "title": "CLUB KID in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "naza|",
     "title": "Naza",
     "year": null,
@@ -41,12 +23,6 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "elsinore|",
-    "title": "ELSINORE",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "devils|",
     "title": "The Devils",
     "year": null,
@@ -55,6 +31,12 @@
    {
     "key": "onlylivingpickpocketinnewyork|",
     "title": "The Only Living Pickpocket in New York",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "wildhorsenine|",
+    "title": "Wild Horse Nine",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -73,12 +55,6 @@
    {
     "key": "digger|",
     "title": "Digger",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "minotaur|",
-    "title": "MINOTAUR",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -119,9 +95,27 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "papertiger|",
+    "title": "PAPER TIGER in 35MM",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "minotaur|",
+    "title": "Minotaur",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "separation|2021",
     "title": "A Separation",
     "year": 2021,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "clubkid|",
+    "title": "Club Kid",
+    "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
    {
@@ -145,6 +139,12 @@
    {
     "key": "tangles|",
     "title": "Tangles",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "elsinore|",
+    "title": "ELSINORE",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -596,7 +596,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-11-28T08:01:37.533Z",
+ "fetchedAt": "2026-11-28T17:38:54.007Z",
  "week": [
   "2026-11-28",
   "2026-11-29",
@@ -814,7 +814,7 @@
    "name": "Film Forum",
    "ok": true,
    "count": 88,
-   "ms": 641
+   "ms": 649
   },
   {
    "id": "mg",
@@ -823,28 +823,28 @@
    "count": 0,
    "error": "HTTP 403 on GET /nyc/",
    "carried": 43,
-   "carriedFrom": "2026-11-27T23:31:43.165Z"
+   "carriedFrom": "2026-11-28T08:01:37.533Z"
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
    "count": 161,
-   "ms": 403
+   "ms": 224
   },
   {
    "id": "afa",
    "name": "Anthology Film Archives",
    "ok": true,
    "count": 18,
-   "ms": 459
+   "ms": 389
   },
   {
    "id": "quad",
    "name": "Quad Cinema",
    "ok": true,
    "count": 82,
-   "ms": 407
+   "ms": 389
   },
   {
    "id": "cv",
@@ -858,14 +858,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 17,
-   "ms": 388
+   "ms": 383
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
-   "count": 167,
-   "ms": 1493
+   "count": 161,
+   "ms": 1513
   },
   {
    "id": "paris",
@@ -895,21 +895,21 @@
    "name": "BAM Rose Cinemas",
    "ok": true,
    "count": 111,
-   "ms": 416
+   "ms": 348
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
    "count": 84,
-   "ms": 4656
+   "ms": 6774
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
    "count": 154,
-   "ms": 7168
+   "ms": 6394
   },
   {
    "id": "spec",
@@ -924,7 +924,7 @@
    "name": "Syndicated",
    "ok": true,
    "count": 16,
-   "ms": 1827
+   "ms": 1286
   },
   {
    "id": "momi",
@@ -940,7 +940,7 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 468
+   "ms": 483
   },
   {
    "id": "kew",
@@ -955,53 +955,11 @@
    "name": "UnionDocs",
    "ok": true,
    "count": 1,
-   "ms": 1086
+   "ms": 1428
   }
  ],
  "notices": {},
  "screenings": [
-  {
-   "venue": "angelika",
-   "title": "PAPER TIGER in 35MM",
-   "date": "2026-11-28",
-   "time": "10:20",
-   "fmt": "35mm",
-   "director": "James Gray",
-   "runtime": 114,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/paper-tiger-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-11-28",
-   "time": "10:25",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLUB KID in 35MM",
-   "date": "2026-11-28",
-   "time": "10:30",
-   "fmt": "35mm",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
   {
    "venue": "ifc",
    "title": "Naza",
@@ -1025,20 +983,6 @@
    "title": "Possible Love",
    "date": "2026-11-28",
    "time": "10:50",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "ELSINORE",
-   "date": "2026-11-28",
-   "time": "11:00",
-   "fmt": "Standard",
-   "director": "Simon Stone",
-   "runtime": 111,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/elsinore",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1163,38 +1107,10 @@
    "genreMovieId": "923"
   },
   {
-   "venue": "angelika",
-   "title": "CLUB KID",
-   "date": "2026-11-28",
-   "time": "11:20",
-   "fmt": "Open Captions",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "Digger",
    "date": "2026-11-28",
    "time": "12:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "MINOTAUR",
-   "date": "2026-11-28",
-   "time": "12:15",
-   "fmt": "Open Captions",
-   "director": "Andrey Zvyagintsev",
-   "runtime": 141,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/minotaur",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3939,8 +3855,8 @@
    "title": "You Can See Everything",
    "date": "2026-11-29",
    "time": "17:45",
-   "url": "https://ticketing.useast.veezi.com/purchase/6729?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
-   "note": "",
+   "url": "",
+   "note": "Sold out",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -6014,8 +5930,8 @@
    "title": "The History of Concrete",
    "date": "2026-11-30",
    "time": "20:45",
-   "url": "https://ticketing.useast.veezi.com/purchase/6719?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
-   "note": "",
+   "url": "",
+   "note": "Sold out",
    "genres": [
     "documentary",
     "comedy"
