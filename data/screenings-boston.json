@@ -164,7 +164,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-11-29T07:40:45.016Z",
+ "fetchedAt": "2026-11-29T17:58:14.349Z",
  "week": [
   "2026-11-29",
   "2026-11-30",
@@ -242,14 +242,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 20,
-   "ms": 2756
+   "ms": 4756
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 112,
-   "ms": 5341
+   "ms": 3794
   },
   {
    "id": "somerville",
@@ -264,14 +264,14 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 87,
-   "ms": 775
+   "ms": 786
   },
   {
    "id": "hfa",
    "name": "Harvard Film Archive",
    "ok": true,
    "count": 2,
-   "ms": 189
+   "ms": 238
   },
   {
    "id": "mfa",
@@ -400,14 +400,13 @@
    "genres": [
     "thriller"
    ],
-   "year": null,
+   "year": 1946,
    "sourceGenres": [
     "Crime",
-    "Film-Noir",
-    "Mystery"
+    "Mystery",
+    "Thriller"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "1284"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -656,15 +655,17 @@
    "url": "https://brattlefilm.org/purchase/1744733/",
    "filmUrl": "https://brattlefilm.org/movies/the-long-goodbye/",
    "genres": [
+    "comedy",
     "thriller"
    ],
-   "year": null,
+   "year": 1973,
    "sourceGenres": [
+    "Comedy",
     "Crime",
-    "Film-Noir"
+    "Mystery",
+    "Thriller"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "2511"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -800,17 +801,17 @@
    "url": "https://brattlefilm.org/purchase/1744734/",
    "filmUrl": "https://brattlefilm.org/movies/chinatown/",
    "genres": [
-    "thriller"
+    "thriller",
+    "drama"
    ],
-   "year": null,
+   "year": 1974,
    "sourceGenres": [
     "Crime",
-    "Film-Noir",
+    "Drama",
     "Mystery",
     "Thriller"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "1252"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",

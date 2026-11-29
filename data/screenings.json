@@ -5,24 +5,6 @@
   "classified": 31,
   "unresolved": [
    {
-    "key": "papertiger|",
-    "title": "PAPER TIGER in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "wildhorsenine|",
-    "title": "WILD HORSE NINE",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clubkid|",
-    "title": "CLUB KID in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "naza|",
     "title": "Naza",
     "year": null,
@@ -37,12 +19,6 @@
    {
     "key": "possiblelove|",
     "title": "Possible Love",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "elsinore|",
-    "title": "ELSINORE",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -65,6 +41,12 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "wildhorsenine|",
+    "title": "Wild Horse Nine",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "14th|",
     "title": "14th",
     "year": null,
@@ -79,12 +61,6 @@
    {
     "key": "inwaves|",
     "title": "In Waves",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "minotaur|",
-    "title": "MINOTAUR",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -113,8 +89,26 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "papertiger|",
+    "title": "PAPER TIGER in 35MM",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "minotaur|",
+    "title": "Minotaur",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "fjord|",
     "title": "Fjord",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "clubkid|",
+    "title": "Club Kid",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -133,6 +127,12 @@
    {
     "key": "tangles|",
     "title": "Tangles",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "elsinore|",
+    "title": "ELSINORE",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -578,7 +578,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-11-29T07:40:35.808Z",
+ "fetchedAt": "2026-11-29T17:58:04.606Z",
  "week": [
   "2026-11-29",
   "2026-11-30",
@@ -796,7 +796,7 @@
    "name": "Film Forum",
    "ok": true,
    "count": 74,
-   "ms": 691
+   "ms": 790
   },
   {
    "id": "mg",
@@ -805,28 +805,28 @@
    "count": 0,
    "error": "HTTP 403 on GET /nyc/",
    "carried": 39,
-   "carriedFrom": "2026-11-28T23:45:08.024Z"
+   "carriedFrom": "2026-11-29T07:40:35.808Z"
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
    "count": 135,
-   "ms": 476
+   "ms": 311
   },
   {
    "id": "afa",
    "name": "Anthology Film Archives",
    "ok": true,
    "count": 19,
-   "ms": 454
+   "ms": 513
   },
   {
    "id": "quad",
    "name": "Quad Cinema",
    "ok": true,
    "count": 67,
-   "ms": 407
+   "ms": 459
   },
   {
    "id": "cv",
@@ -840,14 +840,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 15,
-   "ms": 376
+   "ms": 405
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
-   "count": 139,
-   "ms": 1449
+   "count": 133,
+   "ms": 1564
   },
   {
    "id": "paris",
@@ -877,21 +877,21 @@
    "name": "BAM Rose Cinemas",
    "ok": true,
    "count": 88,
-   "ms": 400
+   "ms": 422
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
    "count": 84,
-   "ms": 4906
+   "ms": 4910
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
-   "count": 140,
-   "ms": 7507
+   "count": 154,
+   "ms": 6312
   },
   {
    "id": "spec",
@@ -906,7 +906,7 @@
    "name": "Syndicated",
    "ok": true,
    "count": 12,
-   "ms": 1587
+   "ms": 1258
   },
   {
    "id": "momi",
@@ -922,7 +922,7 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 461
+   "ms": 579
   },
   {
    "id": "kew",
@@ -937,53 +937,11 @@
    "name": "UnionDocs",
    "ok": true,
    "count": 1,
-   "ms": 1531
+   "ms": 1551
   }
  ],
  "notices": {},
  "screenings": [
-  {
-   "venue": "angelika",
-   "title": "PAPER TIGER in 35MM",
-   "date": "2026-11-29",
-   "time": "10:20",
-   "fmt": "35mm",
-   "director": "James Gray",
-   "runtime": 114,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/paper-tiger-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-11-29",
-   "time": "10:25",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLUB KID in 35MM",
-   "date": "2026-11-29",
-   "time": "10:30",
-   "fmt": "35mm",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
   {
    "venue": "ifc",
    "title": "Naza",
@@ -1007,20 +965,6 @@
    "title": "Possible Love",
    "date": "2026-11-29",
    "time": "10:50",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "ELSINORE",
-   "date": "2026-11-29",
-   "time": "11:00",
-   "fmt": "Standard",
-   "director": "Simon Stone",
-   "runtime": 111,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/elsinore",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1165,20 +1109,6 @@
    "genreMovieId": "923"
   },
   {
-   "venue": "angelika",
-   "title": "CLUB KID",
-   "date": "2026-11-29",
-   "time": "11:20",
-   "fmt": "Standard",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "You Can See Everything",
    "date": "2026-11-29",
@@ -1192,20 +1122,6 @@
    "title": "In Waves",
    "date": "2026-11-29",
    "time": "12:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "MINOTAUR",
-   "date": "2026-11-29",
-   "time": "12:15",
-   "fmt": "English subtitles",
-   "director": "Andrey Zvyagintsev",
-   "runtime": 141,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/minotaur",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2059,6 +1975,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-11-29",
+   "time": "18:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "Minotaur",
    "date": "2026-11-29",
@@ -2452,6 +2377,15 @@
    "title": "Club Kid",
    "date": "2026-11-29",
    "time": "20:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "You Can See Everything",
+   "date": "2026-11-29",
+   "time": "20:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3628,6 +3562,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-11-30",
+   "time": "18:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "afa",
    "title": "CINÉMATON, PROGRAM 2",
    "date": "2026-11-30",
@@ -4020,6 +3963,15 @@
   {
    "venue": "afa",
    "title": "GALAXIE",
+   "date": "2026-11-30",
+   "time": "20:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "You Can See Everything",
    "date": "2026-11-30",
    "time": "20:45",
    "genres": [],
@@ -5179,6 +5131,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-01",
+   "time": "18:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "Club Kid",
    "date": "2026-12-01",
@@ -5499,6 +5460,15 @@
    "title": "Club Kid",
    "date": "2026-12-01",
    "time": "20:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "You Can See Everything",
+   "date": "2026-12-01",
+   "time": "20:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -6670,6 +6640,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-02",
+   "time": "18:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "THE MACHINE TO KILL BAD PEOPLE",
    "date": "2026-12-02",
@@ -7051,6 +7030,15 @@
    "title": "Club Kid",
    "date": "2026-12-02",
    "time": "20:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "You Can See Everything",
+   "date": "2026-12-02",
+   "time": "20:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8262,6 +8250,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-03",
+   "time": "18:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "Minotaur",
    "date": "2026-12-03",
@@ -8629,6 +8626,15 @@
    "title": "Club Kid",
    "date": "2026-12-03",
    "time": "20:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "You Can See Everything",
+   "date": "2026-12-03",
+   "time": "20:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9260,6 +9266,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-04",
+   "time": "18:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "afa",
    "title": "NEW YORKERS + BEFORE THE FIRST WORD",
    "date": "2026-12-04",
@@ -9431,6 +9446,15 @@
   {
    "venue": "afa",
    "title": "BRIGHTON BEACH (filmmakers in person!)",
+   "date": "2026-12-04",
+   "time": "20:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "You Can See Everything",
    "date": "2026-12-04",
    "time": "20:45",
    "genres": [],
@@ -9824,6 +9848,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-05",
+   "time": "18:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "Nuisance Bear",
    "date": "2026-12-05",
@@ -9957,6 +9990,15 @@
   {
    "venue": "afa",
    "title": "WHAT IS THE CITY BUT THE PEOPLE?",
+   "date": "2026-12-05",
+   "time": "20:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "You Can See Everything",
    "date": "2026-12-05",
    "time": "20:45",
    "genres": [],
