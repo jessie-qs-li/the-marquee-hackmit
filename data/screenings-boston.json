@@ -2,7 +2,7 @@
  "city": "boston",
  "genreCoverage": {
   "total": 45,
-  "classified": 16,
+  "classified": 17,
   "unresolved": [
    {
     "key": "inwaves|",
@@ -61,12 +61,6 @@
    {
     "key": "elsinore|",
     "title": "Elsinore",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "elementsofcinemashadowsofforgottenancestors|",
-    "title": "Elements of Cinema: Shadows of Forgotten Ancestors",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -182,7 +176,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-11-30T00:26:29.498Z",
+ "fetchedAt": "2026-11-30T13:58:03.624Z",
  "week": [
   "2026-11-30",
   "2026-12-01",
@@ -260,14 +254,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 20,
-   "ms": 2570
+   "ms": 2779
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 91,
-   "ms": 2085
+   "ms": 1715
   },
   {
    "id": "somerville",
@@ -282,14 +276,14 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 63,
-   "ms": 660
+   "ms": 811
   },
   {
    "id": "hfa",
    "name": "Harvard Film Archive",
    "ok": true,
    "count": 1,
-   "ms": 296
+   "ms": 20889
   },
   {
    "id": "mfa",
@@ -455,10 +449,17 @@
    "time": "18:00",
    "url": "https://brattlefilm.org/showtimes/elements-of-cinema-shadows-of-forgotten-ancestors-11-30-26-600-pm/",
    "filmUrl": "https://brattlefilm.org/movies/shadows-of-forgotten-ancestors/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "drama",
+    "romance"
+   ],
+   "year": 1965,
+   "sourceGenres": [
+    "Drama",
+    "History",
+    "Romance"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -629,17 +630,14 @@
    "filmUrl": "https://brattlefilm.org/movies/the-matrix/",
    "genres": [
     "action",
-    "scifi",
-    "thriller"
+    "scifi"
    ],
-   "year": null,
+   "year": 1999,
    "sourceGenres": [
     "Action",
-    "Sci-Fi",
-    "Thriller"
+    "Science Fiction"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "2571"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
