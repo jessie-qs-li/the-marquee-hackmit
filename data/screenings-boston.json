@@ -200,7 +200,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-04T04:32:11.025Z",
+ "fetchedAt": "2026-12-04T15:01:57.878Z",
  "week": [
   "2026-12-04",
   "2026-12-05",
@@ -278,14 +278,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 23,
-   "ms": 2637
+   "ms": 2515
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 164,
-   "ms": 6145
+   "ms": 12395
   },
   {
    "id": "somerville",
@@ -300,14 +300,14 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 124,
-   "ms": 605
+   "ms": 805
   },
   {
    "id": "hfa",
    "name": "Harvard Film Archive",
    "ok": true,
    "count": 1,
-   "ms": 473
+   "ms": 491
   },
   {
    "id": "mfa",
@@ -471,18 +471,15 @@
    "genres": [
     "adventure",
     "family",
-    "scifi",
-    "comedy"
+    "scifi"
    ],
-   "year": null,
+   "year": 1939,
    "sourceGenres": [
     "Adventure",
-    "Children",
-    "Fantasy",
-    "Musical"
+    "Family",
+    "Fantasy"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "919"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -618,20 +615,19 @@
    "url": "https://brattlefilm.org/purchase/1752675/",
    "filmUrl": "https://brattlefilm.org/movies/wild-at-heart/",
    "genres": [
-    "thriller",
-    "drama",
-    "romance"
+    "comedy",
+    "thriller"
    ],
-   "year": null,
+   "year": 1990,
    "sourceGenres": [
+    "Comedy",
     "Crime",
-    "Drama",
-    "Mystery",
-    "Romance",
+    "Thriller",
+    "Comedy",
+    "Crime",
     "Thriller"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "7044"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -1970,20 +1966,19 @@
    "url": "https://brattlefilm.org/purchase/1752684/",
    "filmUrl": "https://brattlefilm.org/movies/wild-at-heart/",
    "genres": [
-    "thriller",
-    "drama",
-    "romance"
+    "comedy",
+    "thriller"
    ],
-   "year": null,
+   "year": 1990,
    "sourceGenres": [
+    "Comedy",
     "Crime",
-    "Drama",
-    "Mystery",
-    "Romance",
+    "Thriller",
+    "Comedy",
+    "Crime",
     "Thriller"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "7044"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
