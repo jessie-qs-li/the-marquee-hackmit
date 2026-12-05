@@ -212,7 +212,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-05T08:00:28.001Z",
+ "fetchedAt": "2026-12-05T18:09:55.088Z",
  "week": [
   "2026-12-05",
   "2026-12-06",
@@ -290,14 +290,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 23,
-   "ms": 2720
+   "ms": 2297
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 136,
-   "ms": 6326
+   "ms": 8302
   },
   {
    "id": "somerville",
@@ -312,14 +312,14 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 105,
-   "ms": 736
+   "ms": 542
   },
   {
    "id": "hfa",
    "name": "Harvard Film Archive",
    "ok": true,
    "count": 2,
-   "ms": 439
+   "ms": 421
   },
   {
    "id": "mfa",
@@ -469,12 +469,12 @@
    "genres": [
     "drama"
    ],
-   "year": null,
+   "year": 1980,
    "sourceGenres": [
-    "Drama"
+    "Drama",
+    "History"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "2313"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -600,17 +600,21 @@
    "url": "https://brattlefilm.org/purchase/1752678/",
    "filmUrl": "https://brattlefilm.org/movies/blue-velvet/",
    "genres": [
-    "drama",
-    "thriller"
+    "thriller",
+    "drama"
    ],
-   "year": null,
+   "year": 1986,
    "sourceGenres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller",
+    "Crime",
     "Drama",
     "Mystery",
     "Thriller"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "2076"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -746,17 +750,21 @@
    "url": "https://brattlefilm.org/purchase/1752679/",
    "filmUrl": "https://brattlefilm.org/movies/blue-velvet/",
    "genres": [
-    "drama",
-    "thriller"
+    "thriller",
+    "drama"
    ],
-   "year": null,
+   "year": 1986,
    "sourceGenres": [
+    "Crime",
+    "Drama",
+    "Mystery",
+    "Thriller",
+    "Crime",
     "Drama",
     "Mystery",
     "Thriller"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "2076"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -1379,16 +1387,20 @@
    "url": "https://brattlefilm.org/purchase/1752684/",
    "filmUrl": "https://brattlefilm.org/movies/wild-at-heart/",
    "genres": [
-    "comedy",
-    "thriller"
+    "thriller",
+    "drama",
+    "romance"
    ],
-   "year": 1990,
+   "year": null,
    "sourceGenres": [
-    "Comedy",
     "Crime",
+    "Drama",
+    "Mystery",
+    "Romance",
     "Thriller"
    ],
-   "genreSource": "venue"
+   "genreSource": "movies.csv",
+   "genreMovieId": "7044"
   },
   {
    "venue": "kendall",
