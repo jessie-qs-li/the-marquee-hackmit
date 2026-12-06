@@ -614,7 +614,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-06T00:14:34.348Z",
+ "fetchedAt": "2026-12-06T07:47:21.693Z",
  "week": [
   "2026-12-06",
   "2026-12-07",
@@ -832,7 +832,7 @@
    "name": "Film Forum",
    "ok": true,
    "count": 78,
-   "ms": 633
+   "ms": 505
   },
   {
    "id": "mg",
@@ -841,28 +841,28 @@
    "count": 0,
    "error": "HTTP 403 on GET /nyc/",
    "carried": 39,
-   "carriedFrom": "2026-12-05T18:09:43.336Z"
+   "carriedFrom": "2026-12-06T00:14:34.348Z"
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
-   "count": 133,
-   "ms": 390
+   "count": 140,
+   "ms": 341
   },
   {
    "id": "afa",
    "name": "Anthology Film Archives",
    "ok": true,
    "count": 30,
-   "ms": 433
+   "ms": 311
   },
   {
    "id": "quad",
    "name": "Quad Cinema",
    "ok": true,
    "count": 80,
-   "ms": 430
+   "ms": 282
   },
   {
    "id": "cv",
@@ -876,14 +876,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 15,
-   "ms": 375
+   "ms": 238
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
    "count": 159,
-   "ms": 1705
+   "ms": 2443
   },
   {
    "id": "paris",
@@ -913,21 +913,21 @@
    "name": "BAM Rose Cinemas",
    "ok": true,
    "count": 94,
-   "ms": 909
+   "ms": 301
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
    "count": 77,
-   "ms": 9730
+   "ms": 6957
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
    "count": 133,
-   "ms": 10316
+   "ms": 9663
   },
   {
    "id": "spec",
@@ -942,7 +942,7 @@
    "name": "Syndicated",
    "ok": true,
    "count": 12,
-   "ms": 1020
+   "ms": 1349
   },
   {
    "id": "momi",
@@ -957,7 +957,7 @@
    "name": "Maysles Documentary Center",
    "ok": true,
    "count": 5,
-   "ms": 441
+   "ms": 442
   },
   {
    "id": "kew",
@@ -972,7 +972,7 @@
    "name": "UnionDocs",
    "ok": true,
    "count": 2,
-   "ms": 1849
+   "ms": 1274
   }
  ],
  "notices": {},
@@ -10259,6 +10259,26 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "ifc",
+   "title": "It's a Wonderful Life",
+   "date": "2026-12-12",
+   "time": "13:15",
+   "genres": [
+    "family",
+    "drama",
+    "scifi",
+    "romance"
+   ],
+   "sourceGenres": [
+    "Children",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "953"
+  },
+  {
    "venue": "angelika",
    "title": "INK",
    "date": "2026-12-12",
@@ -10339,6 +10359,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "ifc",
+   "title": "Rose",
+   "date": "2026-12-12",
+   "time": "14:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhp",
    "title": "You Can See Everything",
    "date": "2026-12-12",
@@ -10374,6 +10403,26 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
+  },
+  {
+   "venue": "ifc",
+   "title": "It's a Wonderful Life",
+   "date": "2026-12-12",
+   "time": "16:00",
+   "genres": [
+    "family",
+    "drama",
+    "scifi",
+    "romance"
+   ],
+   "sourceGenres": [
+    "Children",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "953"
   },
   {
    "venue": "angelika",
@@ -10444,6 +10493,15 @@
    "title": "Club Kid",
    "date": "2026-12-12",
    "time": "16:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "ifc",
+   "title": "Rose",
+   "date": "2026-12-12",
+   "time": "16:50",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -10534,6 +10592,26 @@
    "genreMovieId": "1025"
   },
   {
+   "venue": "ifc",
+   "title": "It's a Wonderful Life",
+   "date": "2026-12-12",
+   "time": "18:45",
+   "genres": [
+    "family",
+    "drama",
+    "scifi",
+    "romance"
+   ],
+   "sourceGenres": [
+    "Children",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "953"
+  },
+  {
    "venue": "afa",
    "title": "WHAT IS THE CITY BUT THE PEOPLE?",
    "date": "2026-12-12",
@@ -10578,6 +10656,15 @@
    "title": "Behemoth!",
    "date": "2026-12-12",
    "time": "19:10",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "ifc",
+   "title": "Rose",
+   "date": "2026-12-12",
+   "time": "19:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -10716,6 +10803,15 @@
    "title": "Club Kid",
    "date": "2026-12-12",
    "time": "21:25",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "ifc",
+   "title": "Rose",
+   "date": "2026-12-12",
+   "time": "21:35",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
