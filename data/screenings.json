@@ -1,8 +1,8 @@
 {
  "city": "nyc",
  "genreCoverage": {
-  "total": 136,
-  "classified": 34,
+  "total": 135,
+  "classified": 31,
   "unresolved": [
    {
     "key": "elsinore|",
@@ -49,12 +49,6 @@
    {
     "key": "devils|",
     "title": "The Devils",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "mouse|",
-    "title": "Mouse",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -125,14 +119,14 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "behemoth|",
-    "title": "Behemoth!",
+    "key": "fjord|",
+    "title": "Fjord",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "fjord|",
-    "title": "Fjord",
+    "key": "violentnight2|",
+    "title": "Violent Night 2",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -143,8 +137,20 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "behemoth|",
+    "title": "Behemoth!",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "hungergamessunriseonthereaping|",
     "title": "The Hunger Games: Sunrise on the Reaping",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "mouse|",
+    "title": "Mouse",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -185,8 +191,8 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "violentnight2|",
-    "title": "Violent Night 2",
+    "key": "hexed|",
+    "title": "Hexed",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -251,6 +257,12 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "sexwish|",
+    "title": "Sex Wish",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "announo|",
     "title": "ANNO UNO",
     "year": null,
@@ -287,8 +299,8 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "wreckofthenewyorksubwayssubwaycity|",
-    "title": "WRECK OF THE NEW YORK SUBWAYS + SUBWAY CITY",
+    "key": "wreckofthenewyorksubwaysspecialsurprise|",
+    "title": "WRECK OF THE NEW YORK SUBWAYS + special surprise",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -620,7 +632,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-07T00:22:31.859Z",
+ "fetchedAt": "2026-12-07T08:38:08.033Z",
  "week": [
   "2026-12-07",
   "2026-12-08",
@@ -838,7 +850,7 @@
    "name": "Film Forum",
    "ok": true,
    "count": 61,
-   "ms": 708
+   "ms": 581
   },
   {
    "id": "mg",
@@ -847,28 +859,28 @@
    "count": 0,
    "error": "HTTP 403 on GET /nyc/",
    "carried": 40,
-   "carriedFrom": "2026-12-06T17:59:01.148Z"
+   "carriedFrom": "2026-12-07T00:22:31.859Z"
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
-   "count": 113,
-   "ms": 198
+   "count": 120,
+   "ms": 172
   },
   {
    "id": "afa",
    "name": "Anthology Film Archives",
    "ok": true,
    "count": 30,
-   "ms": 387
+   "ms": 474
   },
   {
    "id": "quad",
    "name": "Quad Cinema",
    "ok": true,
    "count": 66,
-   "ms": 378
+   "ms": 128
   },
   {
    "id": "cv",
@@ -882,14 +894,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 16,
-   "ms": 397
+   "ms": 76
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
    "count": 140,
-   "ms": 1376
+   "ms": 2650
   },
   {
    "id": "paris",
@@ -919,21 +931,21 @@
    "name": "BAM Rose Cinemas",
    "ok": true,
    "count": 74,
-   "ms": 691
+   "ms": 100
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
-   "count": 77,
-   "ms": 8528
+   "count": 42,
+   "ms": 5548
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
-   "count": 147,
-   "ms": 10086
+   "count": 91,
+   "ms": 8582
   },
   {
    "id": "spec",
@@ -948,7 +960,7 @@
    "name": "Syndicated",
    "ok": true,
    "count": 13,
-   "ms": 1545
+   "ms": 1677
   },
   {
    "id": "momi",
@@ -963,7 +975,7 @@
    "name": "Maysles Documentary Center",
    "ok": true,
    "count": 3,
-   "ms": 394
+   "ms": 340
   },
   {
    "id": "kew",
@@ -978,7 +990,7 @@
    "name": "UnionDocs",
    "ok": true,
    "count": 1,
-   "ms": 923
+   "ms": 1689
   }
  ],
  "notices": {},
@@ -1101,31 +1113,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Fiddler on the Roof",
-   "date": "2026-12-07",
-   "time": "11:00",
-   "genres": [
-    "drama",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Drama",
-    "Musical"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "4857"
-  },
-  {
-   "venue": "nhw",
-   "title": "Mouse",
-   "date": "2026-12-07",
-   "time": "11:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "Possible Love",
    "date": "2026-12-07",
@@ -1133,22 +1120,6 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Home Alone",
-   "date": "2026-12-07",
-   "time": "11:15",
-   "genres": [
-    "family",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Children",
-    "Comedy"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "586"
   },
   {
    "venue": "ifc",
@@ -1181,22 +1152,6 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Bad Santa",
-   "date": "2026-12-07",
-   "time": "12:00",
-   "genres": [
-    "comedy",
-    "thriller"
-   ],
-   "sourceGenres": [
-    "Comedy",
-    "Crime"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "6957"
   },
   {
    "venue": "quad",
@@ -1346,15 +1301,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-07",
-   "time": "13:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "PAPER TIGER in 35MM",
    "date": "2026-12-07",
@@ -1399,24 +1345,6 @@
    "tmdbId": 1596296
   },
   {
-   "venue": "nhp",
-   "title": "Wild Horse Nine",
-   "date": "2026-12-07",
-   "time": "14:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Paper Tiger",
-   "date": "2026-12-07",
-   "time": "14:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "Jane Elliott Against the World",
    "date": "2026-12-07",
@@ -1430,6 +1358,15 @@
    "title": "Fjord",
    "date": "2026-12-07",
    "time": "14:10",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Violent Night 2",
+   "date": "2026-12-07",
+   "time": "14:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1483,7 +1420,7 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Elsinore",
    "date": "2026-12-07",
    "time": "14:45",
    "genres": [],
@@ -1529,10 +1466,37 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Behemoth!",
+   "date": "2026-12-07",
+   "time": "15:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "quad",
    "title": "You Can See Everything",
    "date": "2026-12-07",
    "time": "15:20",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-07",
+   "time": "15:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-07",
+   "time": "15:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1543,6 +1507,15 @@
    "date": "2026-12-07",
    "time": "15:45",
    "url": "https://www.bam.org/film/2026/minotaur",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Behemoth!",
+   "date": "2026-12-07",
+   "time": "15:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1571,15 +1544,6 @@
    "title": "Mouse",
    "date": "2026-12-07",
    "time": "15:50",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-07",
-   "time": "16:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1760,15 +1724,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-07",
-   "time": "16:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "mg",
    "title": "Sibyl",
    "date": "2026-12-07",
@@ -1783,25 +1738,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-07",
-   "time": "16:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
    "title": "Club Kid",
-   "date": "2026-12-07",
-   "time": "16:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Violent Night 2",
    "date": "2026-12-07",
    "time": "17:00",
    "genres": [],
@@ -1819,18 +1756,9 @@
   },
   {
    "venue": "nhp",
-   "title": "Club Kid",
+   "title": "The Hunger Games: Sunrise on the Reaping",
    "date": "2026-12-07",
    "time": "17:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "You Can See Everything",
-   "date": "2026-12-07",
-   "time": "17:20",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1846,11 +1774,29 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Behemoth!",
+   "date": "2026-12-07",
+   "time": "17:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "ONCE UPON A TIME IN HARLEM",
    "date": "2026-12-07",
    "time": "18:00",
    "note": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Behemoth!",
+   "date": "2026-12-07",
+   "time": "18:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1880,7 +1826,7 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Hexed",
    "date": "2026-12-07",
    "time": "18:15",
    "genres": [],
@@ -2003,15 +1949,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-07",
-   "time": "18:35",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "bam",
    "title": "Elsinore",
    "date": "2026-12-07",
@@ -2050,6 +1987,15 @@
    "date": "2026-12-07",
    "time": "18:45",
    "url": "https://www.bam.org/film/2026/paper-tiger",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-07",
+   "time": "18:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2150,15 +2096,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-07",
-   "time": "19:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "WILD HORSE NINE",
    "date": "2026-12-07",
@@ -2200,16 +2137,7 @@
    "venue": "nhp",
    "title": "Elsinore",
    "date": "2026-12-07",
-   "time": "19:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-07",
-   "time": "19:30",
+   "time": "19:25",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2226,18 +2154,9 @@
   },
   {
    "venue": "nhp",
-   "title": "Club Kid",
-   "date": "2026-12-07",
-   "time": "19:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
    "title": "Violent Night 2",
    "date": "2026-12-07",
-   "time": "20:00",
+   "time": "19:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2266,15 +2185,6 @@
    "date": "2026-12-07",
    "time": "20:15",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-07",
-   "time": "20:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2317,7 +2227,7 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Club Kid",
    "date": "2026-12-07",
    "time": "20:30",
    "genres": [],
@@ -2327,6 +2237,15 @@
   {
    "venue": "afa",
    "title": "EVERY CONTACT LEAVES A TRACE",
+   "date": "2026-12-07",
+   "time": "20:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "You Can See Everything",
    "date": "2026-12-07",
    "time": "20:45",
    "genres": [],
@@ -2352,6 +2271,15 @@
    "title": "The Devils",
    "date": "2026-12-07",
    "time": "20:50",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "You Can See Everything",
+   "date": "2026-12-07",
+   "time": "20:55",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2403,15 +2331,6 @@
    ],
    "genreSource": "tmdb",
    "tmdbId": 1596296
-  },
-  {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-07",
-   "time": "21:05",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "bam",
@@ -2520,8 +2439,8 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Club Kid",
+   "venue": "nhw",
+   "title": "Sex Wish",
    "date": "2026-12-07",
    "time": "21:30",
    "genres": [],
@@ -2556,15 +2475,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "953"
-  },
-  {
-   "venue": "nhp",
-   "title": "Violent Night 2",
-   "date": "2026-12-07",
-   "time": "21:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "angelika",
@@ -2609,46 +2519,10 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-07",
-   "time": "22:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-07",
-   "time": "22:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "The Devils",
-   "date": "2026-12-07",
-   "time": "22:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-07",
-   "time": "22:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhp",
    "title": "Paper Tiger",
    "date": "2026-12-07",
-   "time": "22:30",
+   "time": "22:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2762,31 +2636,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Fiddler on the Roof",
-   "date": "2026-12-08",
-   "time": "11:00",
-   "genres": [
-    "drama",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Drama",
-    "Musical"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "4857"
-  },
-  {
-   "venue": "nhw",
-   "title": "Mouse",
-   "date": "2026-12-08",
-   "time": "11:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "Possible Love",
    "date": "2026-12-08",
@@ -2794,22 +2643,6 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Home Alone",
-   "date": "2026-12-08",
-   "time": "11:15",
-   "genres": [
-    "family",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Children",
-    "Comedy"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "586"
   },
   {
    "venue": "ifc",
@@ -2842,22 +2675,6 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Bad Santa",
-   "date": "2026-12-08",
-   "time": "12:00",
-   "genres": [
-    "comedy",
-    "thriller"
-   ],
-   "sourceGenres": [
-    "Comedy",
-    "Crime"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "6957"
   },
   {
    "venue": "quad",
@@ -3012,15 +2829,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-08",
-   "time": "13:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "PAPER TIGER in 35MM",
    "date": "2026-12-08",
@@ -3065,24 +2873,6 @@
    "tmdbId": 1596296
   },
   {
-   "venue": "nhp",
-   "title": "Wild Horse Nine",
-   "date": "2026-12-08",
-   "time": "14:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Paper Tiger",
-   "date": "2026-12-08",
-   "time": "14:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "Jane Elliott Against the World",
    "date": "2026-12-08",
@@ -3117,6 +2907,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Violent Night 2",
+   "date": "2026-12-08",
+   "time": "14:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "A Fox Under a Pink Moon",
    "date": "2026-12-08",
@@ -3146,7 +2945,7 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Elsinore",
    "date": "2026-12-08",
    "time": "14:45",
    "genres": [],
@@ -3187,10 +2986,37 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Behemoth!",
+   "date": "2026-12-08",
+   "time": "15:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "quad",
    "title": "You Can See Everything",
    "date": "2026-12-08",
    "time": "15:20",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-08",
+   "time": "15:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-08",
+   "time": "15:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3216,6 +3042,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhw",
+   "title": "Behemoth!",
+   "date": "2026-12-08",
+   "time": "15:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "Elsinore",
    "date": "2026-12-08",
@@ -3230,15 +3065,6 @@
    "title": "The Devils",
    "date": "2026-12-08",
    "time": "15:50",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-08",
-   "time": "16:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3416,34 +3242,7 @@
   },
   {
    "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-08",
-   "time": "16:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-08",
-   "time": "16:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
    "title": "Club Kid",
-   "date": "2026-12-08",
-   "time": "16:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Violent Night 2",
    "date": "2026-12-08",
    "time": "17:00",
    "genres": [],
@@ -3452,7 +3251,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Club Kid",
+   "title": "The Hunger Games: Sunrise on the Reaping",
    "date": "2026-12-08",
    "time": "17:15",
    "genres": [],
@@ -3460,10 +3259,10 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "You Can See Everything",
+   "venue": "nhp",
+   "title": "Behemoth!",
    "date": "2026-12-08",
-   "time": "17:20",
+   "time": "17:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3474,6 +3273,15 @@
    "date": "2026-12-08",
    "time": "18:00",
    "note": "(OC)",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Behemoth!",
+   "date": "2026-12-08",
+   "time": "18:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3498,7 +3306,7 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Hexed",
    "date": "2026-12-08",
    "time": "18:15",
    "genres": [],
@@ -3569,15 +3377,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-08",
-   "time": "18:35",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "bam",
    "title": "Elsinore",
    "date": "2026-12-08",
@@ -3623,6 +3422,15 @@
    "date": "2026-12-08",
    "time": "18:45",
    "url": "https://www.bam.org/film/2026/paper-tiger",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-08",
+   "time": "18:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3740,15 +3548,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-08",
-   "time": "19:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "WILD HORSE NINE",
    "date": "2026-12-08",
@@ -3790,16 +3589,7 @@
    "venue": "nhp",
    "title": "Elsinore",
    "date": "2026-12-08",
-   "time": "19:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-08",
-   "time": "19:30",
+   "time": "19:25",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3816,7 +3606,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Club Kid",
+   "title": "Violent Night 2",
    "date": "2026-12-08",
    "time": "19:45",
    "genres": [],
@@ -3840,15 +3630,6 @@
    "genreMovieId": "7008"
   },
   {
-   "venue": "nhp",
-   "title": "Violent Night 2",
-   "date": "2026-12-08",
-   "time": "20:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "Everybody Digs Bill Evans",
    "date": "2026-12-08",
@@ -3869,16 +3650,7 @@
   },
   {
    "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-08",
-   "time": "20:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Club Kid",
    "date": "2026-12-08",
    "time": "20:30",
    "genres": [],
@@ -3895,6 +3667,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "You Can See Everything",
+   "date": "2026-12-08",
+   "time": "20:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "The Devils",
    "date": "2026-12-08",
@@ -3904,8 +3685,17 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhw",
+   "title": "You Can See Everything",
+   "date": "2026-12-08",
+   "time": "20:55",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "afa",
-   "title": "WRECK OF THE NEW YORK SUBWAYS + SUBWAY CITY",
+   "title": "WRECK OF THE NEW YORK SUBWAYS + special surprise",
    "date": "2026-12-08",
    "time": "21:00",
    "genres": [],
@@ -3929,15 +3719,6 @@
   {
    "venue": "ifc",
    "title": "Josephine",
-   "date": "2026-12-08",
-   "time": "21:05",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Behemoth!",
    "date": "2026-12-08",
    "time": "21:05",
    "genres": [],
@@ -4060,8 +3841,8 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Club Kid",
+   "venue": "nhw",
+   "title": "Sex Wish",
    "date": "2026-12-08",
    "time": "21:30",
    "genres": [],
@@ -4110,15 +3891,6 @@
    "genreMovieId": "953"
   },
   {
-   "venue": "nhp",
-   "title": "Violent Night 2",
-   "date": "2026-12-08",
-   "time": "21:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "CLUB KID in 35MM",
    "date": "2026-12-08",
@@ -4161,46 +3933,10 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-08",
-   "time": "22:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-08",
-   "time": "22:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "The Devils",
-   "date": "2026-12-08",
-   "time": "22:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-08",
-   "time": "22:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhp",
    "title": "Paper Tiger",
    "date": "2026-12-08",
-   "time": "22:30",
+   "time": "22:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -4291,31 +4027,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Fiddler on the Roof",
-   "date": "2026-12-09",
-   "time": "11:00",
-   "genres": [
-    "drama",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Drama",
-    "Musical"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "4857"
-  },
-  {
-   "venue": "nhw",
-   "title": "Mouse",
-   "date": "2026-12-09",
-   "time": "11:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "Union Town",
    "date": "2026-12-09",
@@ -4332,22 +4043,6 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Home Alone",
-   "date": "2026-12-09",
-   "time": "11:15",
-   "genres": [
-    "family",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Children",
-    "Comedy"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "586"
   },
   {
    "venue": "ifc",
@@ -4412,22 +4107,6 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Bad Santa",
-   "date": "2026-12-09",
-   "time": "12:00",
-   "genres": [
-    "comedy",
-    "thriller"
-   ],
-   "sourceGenres": [
-    "Comedy",
-    "Crime"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "6957"
   },
   {
    "venue": "quad",
@@ -4554,15 +4233,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-09",
-   "time": "13:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "PAPER TIGER in 35MM",
    "date": "2026-12-09",
@@ -4616,28 +4286,19 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Wild Horse Nine",
-   "date": "2026-12-09",
-   "time": "14:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Paper Tiger",
-   "date": "2026-12-09",
-   "time": "14:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "Jane Elliott Against the World",
    "date": "2026-12-09",
    "time": "14:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Violent Night 2",
+   "date": "2026-12-09",
+   "time": "14:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -4682,7 +4343,7 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Elsinore",
    "date": "2026-12-09",
    "time": "14:45",
    "genres": [],
@@ -4728,10 +4389,37 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Behemoth!",
+   "date": "2026-12-09",
+   "time": "15:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "quad",
    "title": "You Can See Everything",
    "date": "2026-12-09",
    "time": "15:20",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-09",
+   "time": "15:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-09",
+   "time": "15:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -4757,6 +4445,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhw",
+   "title": "Behemoth!",
+   "date": "2026-12-09",
+   "time": "15:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "Elsinore",
    "date": "2026-12-09",
@@ -4771,15 +4468,6 @@
    "title": "Everybody Digs Bill Evans",
    "date": "2026-12-09",
    "time": "15:55",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-09",
-   "time": "16:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -4946,15 +4634,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-09",
-   "time": "16:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ff",
    "title": "GERMANY, YEAR ZERO",
    "date": "2026-12-09",
@@ -4969,24 +4648,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "31973"
-  },
-  {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-09",
-   "time": "16:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-09",
-   "time": "16:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "mg",
@@ -5022,7 +4683,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Violent Night 2",
+   "title": "Club Kid",
    "date": "2026-12-09",
    "time": "17:00",
    "genres": [],
@@ -5031,18 +4692,9 @@
   },
   {
    "venue": "nhp",
-   "title": "Club Kid",
+   "title": "The Hunger Games: Sunrise on the Reaping",
    "date": "2026-12-09",
    "time": "17:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "You Can See Everything",
-   "date": "2026-12-09",
-   "time": "17:20",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -5053,6 +4705,24 @@
    "date": "2026-12-09",
    "time": "17:30",
    "note": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Behemoth!",
+   "date": "2026-12-09",
+   "time": "17:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Behemoth!",
+   "date": "2026-12-09",
+   "time": "18:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -5100,7 +4770,7 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Hexed",
    "date": "2026-12-09",
    "time": "18:15",
    "genres": [],
@@ -5172,15 +4842,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-09",
-   "time": "18:35",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "bam",
    "title": "Elsinore",
    "date": "2026-12-09",
@@ -5219,6 +4880,15 @@
    "date": "2026-12-09",
    "time": "18:45",
    "url": "https://www.bam.org/film/2026/paper-tiger",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-09",
+   "time": "18:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -5306,15 +4976,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-09",
-   "time": "19:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "WILD HORSE NINE",
    "date": "2026-12-09",
@@ -5380,6 +5041,15 @@
    "genreMovieId": "2131"
   },
   {
+   "venue": "nhp",
+   "title": "Elsinore",
+   "date": "2026-12-09",
+   "time": "19:25",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "mg",
    "title": "Tickets",
    "date": "2026-12-09",
@@ -5394,25 +5064,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-09",
-   "time": "19:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-09",
-   "time": "19:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Club Kid",
+   "title": "Violent Night 2",
    "date": "2026-12-09",
    "time": "19:45",
    "genres": [],
@@ -5446,15 +5098,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Violent Night 2",
-   "date": "2026-12-09",
-   "time": "20:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "Everybody Digs Bill Evans",
    "date": "2026-12-09",
@@ -5473,15 +5116,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-09",
-   "time": "20:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ff",
    "title": "ANNO UNO",
    "date": "2026-12-09",
@@ -5493,7 +5127,7 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Club Kid",
    "date": "2026-12-09",
    "time": "20:30",
    "genres": [],
@@ -5524,6 +5158,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "You Can See Everything",
+   "date": "2026-12-09",
+   "time": "20:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "The Devils",
    "date": "2026-12-09",
@@ -5533,17 +5176,17 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "ifc",
-   "title": "Josephine",
+   "venue": "nhw",
+   "title": "You Can See Everything",
    "date": "2026-12-09",
-   "time": "21:05",
+   "time": "20:55",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
+   "venue": "ifc",
+   "title": "Josephine",
    "date": "2026-12-09",
    "time": "21:05",
    "genres": [],
@@ -5663,8 +5306,8 @@
    "genreMovieId": "111"
   },
   {
-   "venue": "nhp",
-   "title": "Club Kid",
+   "venue": "nhw",
+   "title": "Sex Wish",
    "date": "2026-12-09",
    "time": "21:30",
    "genres": [],
@@ -5728,15 +5371,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Violent Night 2",
-   "date": "2026-12-09",
-   "time": "21:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "CLUB KID in 35MM",
    "date": "2026-12-09",
@@ -5765,46 +5399,10 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-09",
-   "time": "22:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-09",
-   "time": "22:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "The Devils",
-   "date": "2026-12-09",
-   "time": "22:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-09",
-   "time": "22:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhp",
    "title": "Paper Tiger",
    "date": "2026-12-09",
-   "time": "22:30",
+   "time": "22:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -5895,31 +5493,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Fiddler on the Roof",
-   "date": "2026-12-10",
-   "time": "11:00",
-   "genres": [
-    "drama",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Drama",
-    "Musical"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "4857"
-  },
-  {
-   "venue": "nhw",
-   "title": "Mouse",
-   "date": "2026-12-10",
-   "time": "11:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "ELSINORE",
    "date": "2026-12-10",
@@ -5952,22 +5525,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Home Alone",
-   "date": "2026-12-10",
-   "time": "11:15",
-   "genres": [
-    "family",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Children",
-    "Comedy"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "586"
-  },
-  {
    "venue": "ifc",
    "title": "Nuisance Bear",
    "date": "2026-12-10",
@@ -5984,22 +5541,6 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Bad Santa",
-   "date": "2026-12-10",
-   "time": "12:00",
-   "genres": [
-    "comedy",
-    "thriller"
-   ],
-   "sourceGenres": [
-    "Comedy",
-    "Crime"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "6957"
   },
   {
    "venue": "quad",
@@ -6126,15 +5667,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-10",
-   "time": "13:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "PAPER TIGER in 35MM",
    "date": "2026-12-10",
@@ -6216,24 +5748,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Wild Horse Nine",
-   "date": "2026-12-10",
-   "time": "14:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Paper Tiger",
-   "date": "2026-12-10",
-   "time": "14:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "Jane Elliott Against the World",
    "date": "2026-12-10",
@@ -6268,6 +5782,15 @@
    "genreMovieId": "68872"
   },
   {
+   "venue": "nhp",
+   "title": "Violent Night 2",
+   "date": "2026-12-10",
+   "time": "14:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "Naza",
    "date": "2026-12-10",
@@ -6288,7 +5811,7 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Elsinore",
    "date": "2026-12-10",
    "time": "14:45",
    "genres": [],
@@ -6301,6 +5824,15 @@
    "date": "2026-12-10",
    "time": "15:15",
    "note": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Behemoth!",
+   "date": "2026-12-10",
+   "time": "15:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -6342,6 +5874,24 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-10",
+   "time": "15:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-10",
+   "time": "15:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "All of a Sudden",
    "date": "2026-12-10",
@@ -6357,6 +5907,15 @@
    "date": "2026-12-10",
    "time": "15:45",
    "url": "https://www.bam.org/film/2026/minotaur",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Behemoth!",
+   "date": "2026-12-10",
+   "time": "15:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -6406,15 +5965,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "1041"
-  },
-  {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-10",
-   "time": "16:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "quad",
@@ -6576,15 +6126,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-10",
-   "time": "16:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "PAPER TIGER in 35MM",
    "date": "2026-12-10",
@@ -6594,24 +6135,6 @@
    "runtime": 114,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/paper-tiger-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-10",
-   "time": "16:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-10",
-   "time": "16:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -6650,7 +6173,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Violent Night 2",
+   "title": "Club Kid",
    "date": "2026-12-10",
    "time": "17:00",
    "genres": [],
@@ -6659,7 +6182,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Club Kid",
+   "title": "The Hunger Games: Sunrise on the Reaping",
    "date": "2026-12-10",
    "time": "17:15",
    "genres": [],
@@ -6688,20 +6211,20 @@
    "genreMovieId": "5291"
   },
   {
-   "venue": "nhw",
-   "title": "You Can See Everything",
-   "date": "2026-12-10",
-   "time": "17:20",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ff",
    "title": "THE FRIEND'S HOUSE IS HERE",
    "date": "2026-12-10",
    "time": "17:30",
    "note": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Behemoth!",
+   "date": "2026-12-10",
+   "time": "17:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -6731,6 +6254,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhw",
+   "title": "Behemoth!",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "quad",
    "title": "Jane Elliott Against the World",
    "date": "2026-12-10",
@@ -6750,7 +6282,7 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Hexed",
    "date": "2026-12-10",
    "time": "18:15",
    "genres": [],
@@ -6818,15 +6350,6 @@
    "genreMovieId": "3527"
   },
   {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-10",
-   "time": "18:35",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "Union Town",
    "date": "2026-12-10",
@@ -6871,6 +6394,15 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "26578"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-10",
+   "time": "18:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "quad",
@@ -6995,15 +6527,6 @@
    "genreMovieId": "5304"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-10",
-   "time": "19:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "Fjord",
    "date": "2026-12-10",
@@ -7094,29 +6617,20 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Elsinore",
+   "date": "2026-12-10",
+   "time": "19:25",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "All of a Sudden",
    "date": "2026-12-10",
    "time": "19:30",
    "url": "https://www.bam.org/film/2026/all-of-a-sudden",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-10",
-   "time": "19:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-10",
-   "time": "19:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7157,7 +6671,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Club Kid",
+   "title": "Violent Night 2",
    "date": "2026-12-10",
    "time": "19:45",
    "genres": [],
@@ -7181,15 +6695,6 @@
    "genreMovieId": "7008"
   },
   {
-   "venue": "nhp",
-   "title": "Violent Night 2",
-   "date": "2026-12-10",
-   "time": "20:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "Everybody Digs Bill Evans",
    "date": "2026-12-10",
@@ -7209,15 +6714,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-10",
-   "time": "20:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "afa",
    "title": "À TOUT PRENDRE",
    "date": "2026-12-10",
@@ -7228,7 +6724,7 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Club Kid",
    "date": "2026-12-10",
    "time": "20:30",
    "genres": [],
@@ -7272,6 +6768,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "You Can See Everything",
+   "date": "2026-12-10",
+   "time": "20:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "The Devils",
    "date": "2026-12-10",
@@ -7282,9 +6787,9 @@
   },
   {
    "venue": "nhw",
-   "title": "Behemoth!",
+   "title": "You Can See Everything",
    "date": "2026-12-10",
-   "time": "21:05",
+   "time": "20:55",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7357,8 +6862,8 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Club Kid",
+   "venue": "nhw",
+   "title": "Sex Wish",
    "date": "2026-12-10",
    "time": "21:30",
    "genres": [],
@@ -7456,15 +6961,6 @@
    "genreMovieId": "1464"
   },
   {
-   "venue": "nhp",
-   "title": "Violent Night 2",
-   "date": "2026-12-10",
-   "time": "21:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "CLUB KID in 35MM",
    "date": "2026-12-10",
@@ -7493,15 +6989,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-10",
-   "time": "22:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "PAPER TIGER in 35MM",
    "date": "2026-12-10",
@@ -7511,15 +6998,6 @@
    "runtime": 114,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/paper-tiger-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-10",
-   "time": "22:10",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7538,8 +7016,8 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "The Devils",
+   "venue": "nhp",
+   "title": "Paper Tiger",
    "date": "2026-12-10",
    "time": "22:15",
    "genres": [],
@@ -7556,24 +7034,6 @@
    "runtime": 118,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-10",
-   "time": "22:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Paper Tiger",
-   "date": "2026-12-10",
-   "time": "22:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7601,47 +7061,6 @@
    "genreMovieId": "71468"
   },
   {
-   "venue": "nhp",
-   "title": "Fiddler on the Roof",
-   "date": "2026-12-11",
-   "time": "11:00",
-   "genres": [
-    "drama",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Drama",
-    "Musical"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "4857"
-  },
-  {
-   "venue": "nhw",
-   "title": "Mouse",
-   "date": "2026-12-11",
-   "time": "11:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Home Alone",
-   "date": "2026-12-11",
-   "time": "11:15",
-   "genres": [
-    "family",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Children",
-    "Comedy"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "586"
-  },
-  {
    "venue": "angelika",
    "title": "THE DEBUT in 35MM",
    "date": "2026-12-11",
@@ -7654,22 +7073,6 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Bad Santa",
-   "date": "2026-12-11",
-   "time": "12:00",
-   "genres": [
-    "comedy",
-    "thriller"
-   ],
-   "sourceGenres": [
-    "Comedy",
-    "Crime"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "6957"
   },
   {
    "venue": "angelika",
@@ -7724,15 +7127,6 @@
    "genreMovieId": "953"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-11",
-   "time": "13:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "mg",
    "title": "Stalker",
    "date": "2026-12-11",
@@ -7755,24 +7149,6 @@
    "genreMovieId": "1232"
   },
   {
-   "venue": "nhp",
-   "title": "Wild Horse Nine",
-   "date": "2026-12-11",
-   "time": "14:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Paper Tiger",
-   "date": "2026-12-11",
-   "time": "14:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "THE DEBUT in 35MM",
    "date": "2026-12-11",
@@ -7782,6 +7158,15 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Violent Night 2",
+   "date": "2026-12-11",
+   "time": "14:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7810,9 +7195,18 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Elsinore",
    "date": "2026-12-11",
    "time": "14:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Behemoth!",
+   "date": "2026-12-11",
+   "time": "15:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7850,6 +7244,33 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-11",
+   "time": "15:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-11",
+   "time": "15:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Behemoth!",
+   "date": "2026-12-11",
+   "time": "15:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "It's a Wonderful Life",
    "date": "2026-12-11",
@@ -7870,15 +7291,6 @@
    "genreMovieId": "953"
   },
   {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-11",
-   "time": "16:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "roxy",
    "title": "The Fence",
    "date": "2026-12-11",
@@ -7886,15 +7298,6 @@
    "url": "https://www.roxycinemanewyork.com/screenings/the-fence/",
    "note": "u might have missed this...",
    "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-11",
-   "time": "16:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7909,24 +7312,6 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-11",
-   "time": "16:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-11",
-   "time": "16:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7955,7 +7340,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Violent Night 2",
+   "title": "Club Kid",
    "date": "2026-12-11",
    "time": "17:00",
    "genres": [],
@@ -7977,7 +7362,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Club Kid",
+   "title": "The Hunger Games: Sunrise on the Reaping",
    "date": "2026-12-11",
    "time": "17:15",
    "genres": [],
@@ -7985,17 +7370,26 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "You Can See Everything",
+   "venue": "nhp",
+   "title": "Behemoth!",
    "date": "2026-12-11",
-   "time": "17:20",
+   "time": "17:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Behemoth!",
+   "date": "2026-12-11",
+   "time": "18:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Hexed",
    "date": "2026-12-11",
    "time": "18:15",
    "genres": [],
@@ -8035,15 +7429,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-11",
-   "time": "18:35",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "afa",
    "title": "THIRD AVENUE: ONLY THE STRONG SURVIVE",
    "date": "2026-12-11",
@@ -8071,6 +7456,15 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "953"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-11",
+   "time": "18:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "angelika",
@@ -8104,15 +7498,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-11",
-   "time": "19:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "Rose",
    "date": "2026-12-11",
@@ -8127,6 +7512,15 @@
    "date": "2026-12-11",
    "time": "19:20",
    "url": "https://www.bam.org/film/2026/all-of-a-sudden",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Elsinore",
+   "date": "2026-12-11",
+   "time": "19:25",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8159,24 +7553,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-11",
-   "time": "19:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-11",
-   "time": "19:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "mg",
    "title": "Nocturama",
    "date": "2026-12-11",
@@ -8191,7 +7567,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Club Kid",
+   "title": "Violent Night 2",
    "date": "2026-12-11",
    "time": "19:45",
    "genres": [],
@@ -8200,25 +7576,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Violent Night 2",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-11",
-   "time": "20:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Club Kid",
    "date": "2026-12-11",
    "time": "20:30",
    "genres": [],
@@ -8230,6 +7588,24 @@
    "title": "SIMPLY JOHANNE",
    "date": "2026-12-11",
    "time": "20:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "You Can See Everything",
+   "date": "2026-12-11",
+   "time": "20:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "You Can See Everything",
+   "date": "2026-12-11",
+   "time": "20:55",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8263,16 +7639,7 @@
   },
   {
    "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-11",
-   "time": "21:05",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Club Kid",
+   "title": "Sex Wish",
    "date": "2026-12-11",
    "time": "21:30",
    "genres": [],
@@ -8284,33 +7651,6 @@
    "title": "Rose",
    "date": "2026-12-11",
    "time": "21:35",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Violent Night 2",
-   "date": "2026-12-11",
-   "time": "21:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-11",
-   "time": "22:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-11",
-   "time": "22:10",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8329,8 +7669,8 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "The Devils",
+   "venue": "nhp",
+   "title": "Paper Tiger",
    "date": "2026-12-11",
    "time": "22:15",
    "genres": [],
@@ -8383,24 +7723,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "6934"
-  },
-  {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-11",
-   "time": "22:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Paper Tiger",
-   "date": "2026-12-11",
-   "time": "22:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "angelika",
@@ -8463,47 +7785,6 @@
    "genreMovieId": "480"
   },
   {
-   "venue": "nhp",
-   "title": "Fiddler on the Roof",
-   "date": "2026-12-12",
-   "time": "11:00",
-   "genres": [
-    "drama",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Drama",
-    "Musical"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "4857"
-  },
-  {
-   "venue": "nhw",
-   "title": "Mouse",
-   "date": "2026-12-12",
-   "time": "11:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Home Alone",
-   "date": "2026-12-12",
-   "time": "11:15",
-   "genres": [
-    "family",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Children",
-    "Comedy"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "586"
-  },
-  {
    "venue": "angelika",
    "title": "THE DEBUT in 35MM",
    "date": "2026-12-12",
@@ -8529,22 +7810,6 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Bad Santa",
-   "date": "2026-12-12",
-   "time": "12:00",
-   "genres": [
-    "comedy",
-    "thriller"
-   ],
-   "sourceGenres": [
-    "Comedy",
-    "Crime"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "6957"
   },
   {
    "venue": "bam",
@@ -8629,15 +7894,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-12",
-   "time": "13:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "mg",
    "title": "Chronicle of Anna Magdalena Bach",
    "date": "2026-12-12",
@@ -8646,24 +7902,6 @@
    "year": 1968,
    "runtime": 94,
    "director": "Jean-Marie Straub, Danièle Huillet",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Wild Horse Nine",
-   "date": "2026-12-12",
-   "time": "14:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Paper Tiger",
-   "date": "2026-12-12",
-   "time": "14:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8683,6 +7921,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Violent Night 2",
+   "date": "2026-12-12",
+   "time": "14:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "Rose",
    "date": "2026-12-12",
@@ -8693,9 +7940,18 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Elsinore",
    "date": "2026-12-12",
    "time": "14:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Behemoth!",
+   "date": "2026-12-12",
+   "time": "15:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8706,6 +7962,33 @@
    "date": "2026-12-12",
    "time": "15:30",
    "url": "https://www.bam.org/film/2026/all-of-a-sudden",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-12",
+   "time": "15:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-12",
+   "time": "15:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Behemoth!",
+   "date": "2026-12-12",
+   "time": "15:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8757,15 +8040,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-12",
-   "time": "16:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "INK",
    "date": "2026-12-12",
@@ -8807,15 +8081,6 @@
    "genreMovieId": "6951"
   },
   {
-   "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-12",
-   "time": "16:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "THE DEBUT in 35MM",
    "date": "2026-12-12",
@@ -8825,24 +8090,6 @@
    "runtime": 105,
    "note": "Sold out",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-12",
-   "time": "16:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-12",
-   "time": "16:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8867,7 +8114,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Violent Night 2",
+   "title": "Club Kid",
    "date": "2026-12-12",
    "time": "17:00",
    "genres": [],
@@ -8876,7 +8123,7 @@
   },
   {
    "venue": "nhp",
-   "title": "Club Kid",
+   "title": "The Hunger Games: Sunrise on the Reaping",
    "date": "2026-12-12",
    "time": "17:15",
    "genres": [],
@@ -8884,10 +8131,19 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "You Can See Everything",
+   "venue": "nhp",
+   "title": "Behemoth!",
    "date": "2026-12-12",
-   "time": "17:20",
+   "time": "17:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Behemoth!",
+   "date": "2026-12-12",
+   "time": "18:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8906,7 +8162,7 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Hexed",
    "date": "2026-12-12",
    "time": "18:15",
    "genres": [],
@@ -8946,15 +8202,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-12",
-   "time": "18:35",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "It's a Wonderful Life",
    "date": "2026-12-12",
@@ -8983,6 +8230,15 @@
    "year": 2026,
    "runtime": 75,
    "director": "Andrew Norman Wilson",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-12",
+   "time": "18:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9028,15 +8284,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-12",
-   "time": "19:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "Rose",
    "date": "2026-12-12",
@@ -9059,16 +8306,7 @@
    "venue": "nhp",
    "title": "Elsinore",
    "date": "2026-12-12",
-   "time": "19:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-12",
-   "time": "19:30",
+   "time": "19:25",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9089,18 +8327,9 @@
   },
   {
    "venue": "nhp",
-   "title": "Club Kid",
-   "date": "2026-12-12",
-   "time": "19:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
    "title": "Violent Night 2",
    "date": "2026-12-12",
-   "time": "20:00",
+   "time": "19:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9130,16 +8359,7 @@
   },
   {
    "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-12",
-   "time": "20:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Club Kid",
    "date": "2026-12-12",
    "time": "20:30",
    "genres": [],
@@ -9192,6 +8412,24 @@
    "genreMovieId": "31150"
   },
   {
+   "venue": "nhp",
+   "title": "You Can See Everything",
+   "date": "2026-12-12",
+   "time": "20:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "You Can See Everything",
+   "date": "2026-12-12",
+   "time": "20:55",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "afa",
    "title": "PARADOX ON 72ND STREET",
    "date": "2026-12-12",
@@ -9202,16 +8440,7 @@
   },
   {
    "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-12",
-   "time": "21:05",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Club Kid",
+   "title": "Sex Wish",
    "date": "2026-12-12",
    "time": "21:30",
    "genres": [],
@@ -9262,54 +8491,9 @@
   },
   {
    "venue": "nhp",
-   "title": "Violent Night 2",
-   "date": "2026-12-12",
-   "time": "21:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-12",
-   "time": "22:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-12",
-   "time": "22:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "The Devils",
-   "date": "2026-12-12",
-   "time": "22:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-12",
-   "time": "22:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
    "title": "Paper Tiger",
    "date": "2026-12-12",
-   "time": "22:30",
+   "time": "22:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9375,47 +8559,6 @@
    "genreMovieId": "71468"
   },
   {
-   "venue": "nhp",
-   "title": "Fiddler on the Roof",
-   "date": "2026-12-13",
-   "time": "11:00",
-   "genres": [
-    "drama",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Drama",
-    "Musical"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "4857"
-  },
-  {
-   "venue": "nhw",
-   "title": "Mouse",
-   "date": "2026-12-13",
-   "time": "11:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Home Alone",
-   "date": "2026-12-13",
-   "time": "11:15",
-   "genres": [
-    "family",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Children",
-    "Comedy"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "586"
-  },
-  {
    "venue": "angelika",
    "title": "THE DEBUT in 35MM",
    "date": "2026-12-13",
@@ -9428,22 +8571,6 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Bad Santa",
-   "date": "2026-12-13",
-   "time": "12:00",
-   "genres": [
-    "comedy",
-    "thriller"
-   ],
-   "sourceGenres": [
-    "Comedy",
-    "Crime"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "6957"
   },
   {
    "venue": "roxy",
@@ -9468,13 +8595,24 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Behemoth!",
+   "venue": "ifc",
+   "title": "It's a Wonderful Life",
    "date": "2026-12-13",
-   "time": "13:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "time": "13:15",
+   "genres": [
+    "family",
+    "drama",
+    "scifi",
+    "romance"
+   ],
+   "sourceGenres": [
+    "Children",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "953"
   },
   {
    "venue": "angelika",
@@ -9523,27 +8661,36 @@
   },
   {
    "venue": "nhp",
-   "title": "Wild Horse Nine",
+   "title": "Violent Night 2",
    "date": "2026-12-13",
-   "time": "14:00",
+   "time": "14:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "Paper Tiger",
+   "venue": "ifc",
+   "title": "Rose",
    "date": "2026-12-13",
-   "time": "14:00",
+   "time": "14:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Elsinore",
    "date": "2026-12-13",
    "time": "14:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Behemoth!",
+   "date": "2026-12-13",
+   "time": "15:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9554,6 +8701,24 @@
    "date": "2026-12-13",
    "time": "15:30",
    "url": "https://www.bam.org/film/2026/all-of-a-sudden",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-13",
+   "time": "15:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-13",
+   "time": "15:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9571,13 +8736,33 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Elsinore",
+   "venue": "nhw",
+   "title": "Behemoth!",
    "date": "2026-12-13",
-   "time": "16:00",
+   "time": "15:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
+  },
+  {
+   "venue": "ifc",
+   "title": "It's a Wonderful Life",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "genres": [
+    "family",
+    "drama",
+    "scifi",
+    "romance"
+   ],
+   "sourceGenres": [
+    "Children",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "953"
   },
   {
    "venue": "angelika",
@@ -9616,33 +8801,6 @@
    "genreMovieId": "71468"
   },
   {
-   "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-13",
-   "time": "16:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-13",
-   "time": "16:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-13",
-   "time": "16:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "Straight Circle",
    "date": "2026-12-13",
@@ -9652,10 +8810,10 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Violent Night 2",
+   "venue": "ifc",
+   "title": "Rose",
    "date": "2026-12-13",
-   "time": "17:00",
+   "time": "16:50",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9664,16 +8822,16 @@
    "venue": "nhp",
    "title": "Club Kid",
    "date": "2026-12-13",
-   "time": "17:15",
+   "time": "17:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhw",
-   "title": "You Can See Everything",
+   "venue": "nhp",
+   "title": "The Hunger Games: Sunrise on the Reaping",
    "date": "2026-12-13",
-   "time": "17:20",
+   "time": "17:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9681,6 +8839,15 @@
   {
    "venue": "afa",
    "title": "EYEWORKS SHORT FILM PGM 1",
+   "date": "2026-12-13",
+   "time": "17:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Behemoth!",
    "date": "2026-12-13",
    "time": "17:30",
    "genres": [],
@@ -9702,6 +8869,15 @@
    "genreMovieId": "7940"
   },
   {
+   "venue": "nhw",
+   "title": "Behemoth!",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "roxy",
    "title": "Castration Movie ⅗ Year of the Hyaena + Q&A",
    "date": "2026-12-13",
@@ -9715,7 +8891,7 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Hexed",
    "date": "2026-12-13",
    "time": "18:15",
    "genres": [],
@@ -9734,10 +8910,30 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Behemoth!",
+   "venue": "ifc",
+   "title": "It's a Wonderful Life",
    "date": "2026-12-13",
-   "time": "18:35",
+   "time": "18:45",
+   "genres": [
+    "family",
+    "drama",
+    "scifi",
+    "romance"
+   ],
+   "sourceGenres": [
+    "Children",
+    "Drama",
+    "Fantasy",
+    "Romance"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "953"
+  },
+  {
+   "venue": "nhw",
+   "title": "Club Kid",
+   "date": "2026-12-13",
+   "time": "18:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9752,15 +8948,6 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-13",
-   "time": "19:10",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9788,6 +8975,15 @@
    "genreMovieId": "71468"
   },
   {
+   "venue": "ifc",
+   "title": "Rose",
+   "date": "2026-12-13",
+   "time": "19:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "All of a Sudden",
    "date": "2026-12-13",
@@ -9801,23 +8997,14 @@
    "venue": "nhp",
    "title": "Elsinore",
    "date": "2026-12-13",
-   "time": "19:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-13",
-   "time": "19:30",
+   "time": "19:25",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
   },
   {
    "venue": "nhp",
-   "title": "Club Kid",
+   "title": "Violent Night 2",
    "date": "2026-12-13",
    "time": "19:45",
    "genres": [],
@@ -9834,24 +9021,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Violent Night 2",
-   "date": "2026-12-13",
-   "time": "20:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "You Can See Everything",
-   "date": "2026-12-13",
-   "time": "20:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "afa",
    "title": "THE TEMPEST",
    "date": "2026-12-13",
@@ -9862,9 +9031,27 @@
   },
   {
    "venue": "nhp",
-   "title": "The Hunger Games: Sunrise on the Reaping",
+   "title": "Club Kid",
    "date": "2026-12-13",
    "time": "20:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "You Can See Everything",
+   "date": "2026-12-13",
+   "time": "20:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "You Can See Everything",
+   "date": "2026-12-13",
+   "time": "20:55",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9889,16 +9076,7 @@
   },
   {
    "venue": "nhw",
-   "title": "Behemoth!",
-   "date": "2026-12-13",
-   "time": "21:05",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Club Kid",
+   "title": "Sex Wish",
    "date": "2026-12-13",
    "time": "21:30",
    "genres": [],
@@ -9920,10 +9098,10 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Violent Night 2",
+   "venue": "ifc",
+   "title": "Rose",
    "date": "2026-12-13",
-   "time": "21:45",
+   "time": "21:35",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9951,46 +9129,10 @@
    "genreMovieId": "71468"
   },
   {
-   "venue": "nhw",
-   "title": "Club Kid",
-   "date": "2026-12-13",
-   "time": "22:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Behemoth!",
-   "date": "2026-12-13",
-   "time": "22:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhw",
-   "title": "The Devils",
-   "date": "2026-12-13",
-   "time": "22:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Elsinore",
-   "date": "2026-12-13",
-   "time": "22:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhp",
    "title": "Paper Tiger",
    "date": "2026-12-13",
-   "time": "22:30",
+   "time": "22:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"

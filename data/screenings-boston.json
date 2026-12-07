@@ -2,7 +2,7 @@
  "city": "boston",
  "genreCoverage": {
   "total": 52,
-  "classified": 15,
+  "classified": 16,
   "unresolved": [
    {
     "key": "minotaurwithdirectorandreyzvyagintsev|",
@@ -79,12 +79,6 @@
    {
     "key": "josephine|",
     "title": "Josephine",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "dune|",
-    "title": "Dune",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -230,7 +224,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-07T00:22:41.831Z",
+ "fetchedAt": "2026-12-07T08:38:18.168Z",
  "week": [
   "2026-12-07",
   "2026-12-08",
@@ -308,14 +302,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 22,
-   "ms": 3267
+   "ms": 2405
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 85,
-   "ms": 5771
+   "ms": 6199
   },
   {
    "id": "somerville",
@@ -330,14 +324,14 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 61,
-   "ms": 707
+   "ms": 541
   },
   {
    "id": "hfa",
    "name": "Harvard Film Archive",
    "ok": true,
    "count": 5,
-   "ms": 85
+   "ms": 489
   },
   {
    "id": "mfa",
@@ -515,10 +509,18 @@
    "time": "18:00",
    "url": "https://brattlefilm.org/purchase/1752688/",
    "filmUrl": "https://brattlefilm.org/movies/dune/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "action",
+    "adventure",
+    "scifi"
+   ],
+   "year": 1984,
+   "sourceGenres": [
+    "Action",
+    "Adventure",
+    "Science Fiction"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -1315,16 +1317,19 @@
    "url": "https://brattlefilm.org/purchase/1752694/",
    "filmUrl": "https://brattlefilm.org/movies/mulholland-drive/",
    "genres": [
-    "drama",
-    "thriller"
+    "thriller",
+    "drama"
    ],
-   "year": 2001,
+   "year": null,
    "sourceGenres": [
+    "Crime",
     "Drama",
+    "Film-Noir",
     "Mystery",
     "Thriller"
    ],
-   "genreSource": "venue"
+   "genreSource": "movies.csv",
+   "genreMovieId": "4848"
   },
   {
    "venue": "kendall",
