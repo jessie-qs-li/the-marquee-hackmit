@@ -188,7 +188,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-12T05:57:39.961Z",
+ "fetchedAt": "2026-12-12T22:27:23.829Z",
  "week": [
   "2026-12-12",
   "2026-12-13",
@@ -266,14 +266,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 18,
-   "ms": 2277
+   "ms": 2721
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 131,
-   "ms": 1899
+   "ms": 253
   },
   {
    "id": "somerville",
@@ -288,14 +288,14 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 87,
-   "ms": 617
+   "ms": 546
   },
   {
    "id": "hfa",
    "name": "Harvard Film Archive",
    "ok": true,
    "count": 4,
-   "ms": 323
+   "ms": 341
   },
   {
    "id": "mfa",
@@ -371,14 +371,15 @@
    "url": "https://brattlefilm.org/purchase/1752701/",
    "filmUrl": "https://brattlefilm.org/movies/married-to-the-mob/",
    "genres": [
-    "comedy"
+    "comedy",
+    "thriller"
    ],
-   "year": null,
+   "year": 1988,
    "sourceGenres": [
-    "Comedy"
+    "Comedy",
+    "Crime"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "2247"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -475,16 +476,15 @@
    "genres": [
     "comedy",
     "thriller",
-    "drama"
+    "romance"
    ],
-   "year": null,
+   "year": 1986,
    "sourceGenres": [
     "Comedy",
     "Crime",
-    "Drama"
+    "Romance"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "4410"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -663,16 +663,15 @@
    "url": "https://brattlefilm.org/purchase/1765548/",
    "filmUrl": "https://brattlefilm.org/movies/the-history-of-concrete/",
    "genres": [
-    "documentary",
-    "comedy"
+    "comedy",
+    "documentary"
    ],
-   "year": null,
+   "year": 2026,
    "sourceGenres": [
-    "Documentary",
-    "Comedy"
+    "Comedy",
+    "Documentary"
    ],
-   "genreSource": "tmdb",
-   "tmdbId": 1596296
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -818,14 +817,15 @@
    "url": "https://brattlefilm.org/purchase/1765549/",
    "filmUrl": "https://brattlefilm.org/movies/the-decline-of-western-civilization-part-ii-the-metal-years/",
    "genres": [
-    "documentary"
+    "documentary",
+    "comedy"
    ],
-   "year": null,
+   "year": 1988,
    "sourceGenres": [
-    "Documentary"
+    "Documentary",
+    "Music"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "3680"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
