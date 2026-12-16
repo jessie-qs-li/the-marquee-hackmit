@@ -2,7 +2,7 @@
  "city": "boston",
  "genreCoverage": {
   "total": 29,
-  "classified": 10,
+  "classified": 8,
   "unresolved": [
    {
     "key": "minotaur|",
@@ -71,6 +71,18 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "welcomespacebrothers|",
+    "title": "Welcome Space Brothers",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "arrival|",
+    "title": "The Arrival",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "dunepartthree|",
     "title": "Dune: Part Three",
     "year": null,
@@ -122,7 +134,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-16T11:48:24.244Z",
+ "fetchedAt": "2026-12-16T21:13:29.868Z",
  "week": [
   "2026-12-16",
   "2026-12-17",
@@ -200,14 +212,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 19,
-   "ms": 2380
+   "ms": 2842
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 154,
-   "ms": 7016
+   "ms": 1063
   },
   {
    "id": "somerville",
@@ -221,8 +233,8 @@
    "id": "kendall",
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
-   "count": 144,
-   "ms": 606
+   "count": 145,
+   "ms": 1436
   },
   {
    "id": "hfa",
@@ -521,14 +533,10 @@
    "time": "19:30",
    "url": "https://brattlefilm.org/purchase/1783748/",
    "filmUrl": "https://brattlefilm.org/movies/welcome-space-brothers/",
-   "genres": [
-    "documentary"
-   ],
-   "year": 2023,
-   "sourceGenres": [
-    "Documentary"
-   ],
-   "genreSource": "venue"
+   "genres": [],
+   "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "brattle",
@@ -537,23 +545,10 @@
    "time": "22:00",
    "url": "https://brattlefilm.org/purchase/1752704/",
    "filmUrl": "https://brattlefilm.org/movies/the-arrival/",
-   "genres": [
-    "adventure",
-    "scifi"
-   ],
-   "year": 1980,
-   "sourceGenres": [
-    "Adventure",
-    "Fantasy",
-    "Science Fiction",
-    "Adventure",
-    "Fantasy",
-    "Science Fiction",
-    "Adventure",
-    "Fantasy",
-    "Science Fiction"
-   ],
-   "genreSource": "venue"
+   "genres": [],
+   "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "coolidge",
@@ -753,6 +748,16 @@
    "time": "18:15",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052607~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/elsinore",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-17",
+   "time": "18:20",
+   "fmt": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -974,23 +979,10 @@
    "time": "22:00",
    "url": "https://brattlefilm.org/purchase/1752705/",
    "filmUrl": "https://brattlefilm.org/movies/the-arrival/",
-   "genres": [
-    "adventure",
-    "scifi"
-   ],
-   "year": 1980,
-   "sourceGenres": [
-    "Adventure",
-    "Fantasy",
-    "Science Fiction",
-    "Adventure",
-    "Fantasy",
-    "Science Fiction",
-    "Adventure",
-    "Fantasy",
-    "Science Fiction"
-   ],
-   "genreSource": "venue"
+   "genres": [],
+   "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "coolidge",
@@ -1565,23 +1557,10 @@
    "time": "22:00",
    "url": "https://brattlefilm.org/purchase/1752706/",
    "filmUrl": "https://brattlefilm.org/movies/the-arrival/",
-   "genres": [
-    "adventure",
-    "scifi"
-   ],
-   "year": 1980,
-   "sourceGenres": [
-    "Adventure",
-    "Fantasy",
-    "Science Fiction",
-    "Adventure",
-    "Fantasy",
-    "Science Fiction",
-    "Adventure",
-    "Fantasy",
-    "Science Fiction"
-   ],
-   "genreSource": "venue"
+   "genres": [],
+   "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "kendall",
@@ -3212,7 +3191,7 @@
    "title": "It's a Wonderful Life Benefit Screening",
    "date": "2026-12-21",
    "time": "19:30",
-   "url": "https://brattlefilm.my.salesforce-sites.com/ticket/#/instances/a0FJw00000K1WbpMAF",
+   "url": "https://brattlefilm.org/showtimes/its-a-wonderful-life-benefit-screening-12-21-26-730-pm/",
    "filmUrl": "https://brattlefilm.org/movies/its-a-wonderful-life-benefit/",
    "genres": [],
    "year": null,

@@ -1,30 +1,12 @@
 {
  "city": "nyc",
  "genreCoverage": {
-  "total": 134,
+  "total": 135,
   "classified": 33,
   "unresolved": [
    {
-    "key": "elsinore|",
-    "title": "ELSINORE",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clubkid|",
-    "title": "CLUB KID in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "jeanmichelbasquiat|",
     "title": "Jean-Michel Basquiat",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "wildhorsenine|",
-    "title": "WILD HORSE NINE",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -37,36 +19,6 @@
    {
     "key": "possiblelove|",
     "title": "Possible Love",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "debut|",
-    "title": "THE DEBUT in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "youcanseeeverything|",
-    "title": "You Can See Everything",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "straightcircle|",
-    "title": "Straight Circle",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "fjord|",
-    "title": "Fjord",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "bunker|",
-    "title": "Bunker",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -107,6 +59,12 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "straightcircle|",
+    "title": "Straight Circle",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "friendshouseishere|",
     "title": "THE FRIEND'S HOUSE IS HERE",
     "year": null,
@@ -119,6 +77,18 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "clubkid|",
+    "title": "Club Kid",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "bunker|",
+    "title": "Bunker",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "nuisancebear|",
     "title": "Nuisance Bear",
     "year": null,
@@ -127,6 +97,12 @@
    {
     "key": "behemoth|",
     "title": "Behemoth!",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "fjord|",
+    "title": "Fjord",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -155,8 +131,20 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "youcanseeeverything|",
+    "title": "You Can See Everything",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "minotaur|",
     "title": "Minotaur",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "wildhorsenine|",
+    "title": "Wild Horse Nine",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -164,6 +152,18 @@
     "key": "poetry|2010",
     "title": "Poetry",
     "year": 2010,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "debut|",
+    "title": "THE DEBUT in 35MM",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "elsinore|",
+    "title": "Elsinore",
+    "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
    {
@@ -217,6 +217,12 @@
    {
     "key": "onlylivingpickpocketinnewyork|",
     "title": "The Only Living Pickpocket in New York",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "mostwonderfultimeshortsprogram|",
+    "title": "The Most Wonderful Time shorts program",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -614,7 +620,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-16T11:48:13.644Z",
+ "fetchedAt": "2026-12-16T21:13:24.120Z",
  "week": [
   "2026-12-16",
   "2026-12-17",
@@ -832,35 +838,37 @@
    "name": "Film Forum",
    "ok": true,
    "count": 108,
-   "ms": 530
+   "ms": 533
   },
   {
    "id": "mg",
    "name": "Metrograph",
-   "ok": true,
-   "count": 60,
-   "ms": 107
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403 on GET /nyc/",
+   "carried": 60,
+   "carriedFrom": "2026-12-16T11:48:13.644Z"
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
-   "count": 198,
-   "ms": 137
+   "count": 199,
+   "ms": 186
   },
   {
    "id": "afa",
    "name": "Anthology Film Archives",
    "ok": true,
    "count": 20,
-   "ms": 187
+   "ms": 727
   },
   {
    "id": "quad",
    "name": "Quad Cinema",
    "ok": true,
-   "count": 104,
-   "ms": 145
+   "count": 100,
+   "ms": 323
   },
   {
    "id": "cv",
@@ -874,14 +882,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 18,
-   "ms": 78
+   "ms": 381
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
-   "count": 203,
-   "ms": 3680
+   "count": 190,
+   "ms": 2323
   },
   {
    "id": "paris",
@@ -911,21 +919,21 @@
    "name": "BAM Rose Cinemas",
    "ok": true,
    "count": 125,
-   "ms": 116
+   "ms": 403
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
-   "count": 42,
-   "ms": 4872
+   "count": 49,
+   "ms": 8284
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
    "count": 126,
-   "ms": 7491
+   "ms": 12299
   },
   {
    "id": "spec",
@@ -940,7 +948,7 @@
    "name": "Syndicated",
    "ok": true,
    "count": 15,
-   "ms": 1587
+   "ms": 2071
   },
   {
    "id": "momi",
@@ -955,7 +963,7 @@
    "name": "Maysles Documentary Center",
    "ok": true,
    "count": 2,
-   "ms": 88
+   "ms": 366
   },
   {
    "id": "kew",
@@ -971,39 +979,11 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 1334
+   "ms": 1603
   }
  ],
  "notices": {},
  "screenings": [
-  {
-   "venue": "angelika",
-   "title": "ELSINORE",
-   "date": "2026-12-16",
-   "time": "10:00",
-   "fmt": "Standard",
-   "director": "Simon Stone",
-   "runtime": 111,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/elsinore",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLUB KID in 35MM",
-   "date": "2026-12-16",
-   "time": "10:30",
-   "fmt": "35mm",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
   {
    "venue": "ifc",
    "title": "It's a Wonderful Life",
@@ -1034,20 +1014,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-16",
-   "time": "10:40",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "The History of Concrete",
    "date": "2026-12-16",
@@ -1064,28 +1030,6 @@
    "tmdbId": 1596296
   },
   {
-   "venue": "angelika",
-   "title": "INK",
-   "date": "2026-12-16",
-   "time": "11:00",
-   "fmt": "Standard",
-   "director": "Danny Boyle",
-   "runtime": 117,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/ink",
-   "genres": [
-    "action",
-    "scifi"
-   ],
-   "sourceGenres": [
-    "Action",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "71468"
-  },
-  {
    "venue": "ifc",
    "title": "Rose",
    "date": "2026-12-16",
@@ -1099,56 +1043,6 @@
    "title": "Possible Love",
    "date": "2026-12-16",
    "time": "11:05",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-16",
-   "time": "11:30",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "quad",
-   "title": "You Can See Everything",
-   "date": "2026-12-16",
-   "time": "11:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "quad",
-   "title": "Straight Circle",
-   "date": "2026-12-16",
-   "time": "11:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "quad",
-   "title": "Fjord",
-   "date": "2026-12-16",
-   "time": "11:55",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "quad",
-   "title": "Bunker",
-   "date": "2026-12-16",
-   "time": "12:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1179,34 +1073,6 @@
    "date": "2026-12-16",
    "time": "12:20",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "ELSINORE",
-   "date": "2026-12-16",
-   "time": "12:40",
-   "fmt": "Standard",
-   "director": "Simon Stone",
-   "runtime": 111,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/elsinore",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-16",
-   "time": "12:40",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1274,70 +1140,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "953"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLUB KID in 35MM",
-   "date": "2026-12-16",
-   "time": "13:20",
-   "fmt": "35mm",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-16",
-   "time": "13:25",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "INK",
-   "date": "2026-12-16",
-   "time": "13:45",
-   "fmt": "Standard",
-   "director": "Danny Boyle",
-   "runtime": 117,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/ink",
-   "genres": [
-    "action",
-    "scifi"
-   ],
-   "sourceGenres": [
-    "Action",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "71468"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-16",
-   "time": "14:00",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "quad",
@@ -1467,38 +1269,10 @@
    "tmdbId": 1596296
   },
   {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-16",
-   "time": "15:15",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhp",
    "title": "The Further Mis-Adventures of Cliff Booth",
    "date": "2026-12-16",
    "time": "15:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "ELSINORE",
-   "date": "2026-12-16",
-   "time": "15:25",
-   "fmt": "Standard",
-   "director": "Simon Stone",
-   "runtime": 111,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/elsinore",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2078,6 +1852,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhw",
+   "title": "The Most Wonderful Time shorts program",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "quad",
    "title": "You Can See Everything",
    "date": "2026-12-16",
@@ -2550,20 +2333,6 @@
   },
   {
    "venue": "angelika",
-   "title": "ELSINORE",
-   "date": "2026-12-16",
-   "time": "22:00",
-   "fmt": "Standard",
-   "director": "Simon Stone",
-   "runtime": 111,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/elsinore",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
    "title": "INK",
    "date": "2026-12-16",
    "time": "22:00",
@@ -2583,6 +2352,20 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "71468"
+  },
+  {
+   "venue": "angelika",
+   "title": "ELSINORE",
+   "date": "2026-12-16",
+   "time": "22:00",
+   "fmt": "Standard",
+   "director": "Simon Stone",
+   "runtime": 111,
+   "note": "",
+   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/elsinore",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "nhp",
@@ -2852,6 +2635,15 @@
    "title": "Jean-Michel Basquiat",
    "date": "2026-12-17",
    "time": "12:50",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "ifc",
+   "title": "Naza",
+   "date": "2026-12-17",
+   "time": "12:55",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3524,8 +3316,8 @@
    "title": "Club Kid",
    "date": "2026-12-17",
    "time": "18:20",
-   "url": "",
-   "note": "Sold out",
+   "url": "https://ticketing.useast.veezi.com/purchase/6748?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
+   "note": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3668,6 +3460,15 @@
   {
    "venue": "nhp",
    "title": "The Only Living Pickpocket in New York",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "The Most Wonderful Time shorts program",
    "date": "2026-12-17",
    "time": "19:00",
    "genres": [],
@@ -4917,7 +4718,7 @@
    "fmt": "Q&A to follow the screening",
    "director": "Jesse Eisenberg",
    "runtime": 105,
-   "note": "",
+   "note": "Sold out",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
    "genres": [],
    "sourceGenres": [],
@@ -5284,7 +5085,7 @@
    "fmt": "Introduction prior to the screening",
    "director": "Jesse Eisenberg",
    "runtime": 105,
-   "note": "",
+   "note": "Sold out",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
    "genres": [],
    "sourceGenres": [],
@@ -5303,6 +5104,15 @@
   {
    "venue": "nhp",
    "title": "The Only Living Pickpocket in New York",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "The Most Wonderful Time shorts program",
    "date": "2026-12-18",
    "time": "19:00",
    "genres": [],
@@ -7163,6 +6973,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhw",
+   "title": "The Most Wonderful Time shorts program",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "quad",
    "title": "Magic Hour",
    "date": "2026-12-19",
@@ -7246,7 +7065,7 @@
    "fmt": "Q&A to follow the screening",
    "director": "Jesse Eisenberg",
    "runtime": 105,
-   "note": "",
+   "note": "Sold out",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
    "genres": [],
    "sourceGenres": [],
@@ -9042,6 +8861,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhw",
+   "title": "The Most Wonderful Time shorts program",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "quad",
    "title": "Minotaur",
    "date": "2026-12-20",
@@ -10417,8 +10245,8 @@
    "title": "Hundreds of Beavers",
    "date": "2026-12-21",
    "time": "18:25",
-   "url": "",
-   "note": "Sold out",
+   "url": "https://ticketing.useast.veezi.com/purchase/6770?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
+   "note": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -10586,6 +10414,15 @@
   {
    "venue": "nhp",
    "title": "The Only Living Pickpocket in New York",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "The Most Wonderful Time shorts program",
    "date": "2026-12-21",
    "time": "19:00",
    "genres": [],
@@ -12151,6 +11988,15 @@
   {
    "venue": "nhp",
    "title": "The Only Living Pickpocket in New York",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhw",
+   "title": "The Most Wonderful Time shorts program",
    "date": "2026-12-22",
    "time": "19:00",
    "genres": [],
