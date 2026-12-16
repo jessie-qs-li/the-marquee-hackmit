@@ -2,14 +2,8 @@
  "city": "boston",
  "genreCoverage": {
   "total": 29,
-  "classified": 9,
+  "classified": 10,
   "unresolved": [
-   {
-    "key": "behemoth|",
-    "title": "Behemoth!",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
    {
     "key": "minotaur|",
     "title": "Minotaur (2026)",
@@ -23,20 +17,26 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "behemoth|",
+    "title": "Behemoth!",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "wildhorsenine|",
     "title": "Wild Horse Nine",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "papertiger|",
-    "title": "Paper Tiger (2026)",
+    "key": "labolanegra|",
+    "title": "La Bola Negra",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "labolanegra|",
-    "title": "La Bola Negra",
+    "key": "papertiger|",
+    "title": "Paper Tiger (2026)",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -65,26 +65,14 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "dunepartthree|",
-    "title": "Dune: Part Three in 70mm",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "youcanseeeverything|",
     "title": "You Can See Everything",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "welcomespacebrothers|",
-    "title": "Welcome Space Brothers",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "arrival|",
-    "title": "The Arrival",
+    "key": "dunepartthree|",
+    "title": "Dune: Part Three",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -101,14 +89,20 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "hundredsofbeavers|",
+    "title": "Hundreds of Beavers",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "dialcodesantaclaus|",
     "title": "Dial Code Santa Claus",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "hundredsofbeavers|",
-    "title": "Hundreds of Beavers",
+    "key": "possiblelove|",
+    "title": "Possible Love",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -128,15 +122,15 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-15T23:26:25.338Z",
+ "fetchedAt": "2026-12-16T11:48:24.244Z",
  "week": [
-  "2026-12-15",
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "venues": {
   "brattle": {
@@ -206,14 +200,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 19,
-   "ms": 2839
+   "ms": 2380
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
-   "count": 153,
-   "ms": 2547
+   "count": 154,
+   "ms": 7016
   },
   {
    "id": "somerville",
@@ -227,8 +221,8 @@
    "id": "kendall",
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
-   "count": 70,
-   "ms": 1571
+   "count": 144,
+   "ms": 606
   },
   {
    "id": "hfa",
@@ -248,378 +242,6 @@
  ],
  "notices": {},
  "screenings": [
-  {
-   "venue": "coolidge",
-   "title": "Behemoth!",
-   "date": "2026-12-15",
-   "time": "15:00",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052572~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/behemoth",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Minotaur (2026)",
-   "date": "2026-12-15",
-   "time": "15:00",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052613~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/minotaur-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Further Mis-Adventures of Cliff Booth",
-   "date": "2026-12-15",
-   "time": "15:00",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Behemoth!",
-   "date": "2026-12-15",
-   "time": "15:05",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Wild Horse Nine",
-   "date": "2026-12-15",
-   "time": "15:10",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Paper Tiger (2026)",
-   "date": "2026-12-15",
-   "time": "15:15",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052658~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/paper-tiger-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "La Bola Negra",
-   "date": "2026-12-15",
-   "time": "15:20",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Wild Horse Nine",
-   "date": "2026-12-15",
-   "time": "15:30",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052644~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "date": "2026-12-15",
-   "time": "15:30",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Club Kid",
-   "date": "2026-12-15",
-   "time": "15:45",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052628~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/club-kid",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Further Mis-Adventures of Cliff Booth",
-   "date": "2026-12-15",
-   "time": "16:00",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Ray Gunn",
-   "date": "2026-12-15",
-   "time": "16:20",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Elsinore",
-   "date": "2026-12-15",
-   "time": "16:30",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052594~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/elsinore",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "brattle",
-   "title": "Marketa Lazarová",
-   "date": "2026-12-15",
-   "time": "18:00",
-   "url": "https://brattlefilm.org/purchase/1783670/",
-   "filmUrl": "https://brattlefilm.org/movies/marketa-lazarova/",
-   "genres": [
-    "drama"
-   ],
-   "year": 1967,
-   "sourceGenres": [
-    "Drama",
-    "History"
-   ],
-   "genreSource": "venue"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Dune: Part Three in 70mm",
-   "date": "2026-12-15",
-   "time": "18:00",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1029639~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/dune-part-three-70mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "date": "2026-12-15",
-   "time": "18:00",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Further Mis-Adventures of Cliff Booth",
-   "date": "2026-12-15",
-   "time": "18:10",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Minotaur (2026)",
-   "date": "2026-12-15",
-   "time": "18:15",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052618~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/minotaur-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Wild Horse Nine",
-   "date": "2026-12-15",
-   "time": "18:30",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052632~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "You Can See Everything",
-   "date": "2026-12-15",
-   "time": "18:30",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "La Bola Negra",
-   "date": "2026-12-15",
-   "time": "18:40",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Behemoth!",
-   "date": "2026-12-15",
-   "time": "18:45",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052577~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/behemoth",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Behemoth!",
-   "date": "2026-12-15",
-   "time": "19:10",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Elsinore",
-   "date": "2026-12-15",
-   "time": "19:15",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052601~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/elsinore",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "A Christmas Story",
-   "date": "2026-12-15",
-   "time": "19:15",
-   "fmt": "",
-   "genres": [
-    "family",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Children",
-    "Comedy"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "2804"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Paper Tiger (2026)",
-   "date": "2026-12-15",
-   "time": "21:00",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052653~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/paper-tiger-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "brattle",
-   "title": "Henry: Portrait of a Serial Killer",
-   "date": "2026-12-15",
-   "time": "21:15",
-   "url": "https://brattlefilm.org/purchase/1783703/",
-   "filmUrl": "https://brattlefilm.org/movies/henry-portrait-of-a-serial-killer/",
-   "genres": [
-    "thriller",
-    "drama",
-    "horror"
-   ],
-   "year": 1986,
-   "sourceGenres": [
-    "Crime",
-    "Drama",
-    "Horror",
-    "Thriller"
-   ],
-   "genreSource": "venue"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Minotaur (2026)",
-   "date": "2026-12-15",
-   "time": "21:20",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052620~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/minotaur-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Behemoth!",
-   "date": "2026-12-15",
-   "time": "21:30",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052580~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/behemoth",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Club Kid",
-   "date": "2026-12-15",
-   "time": "21:40",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052638~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/club-kid",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Wild Horse Nine",
-   "date": "2026-12-15",
-   "time": "21:50",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052659~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Elsinore",
-   "date": "2026-12-15",
-   "time": "21:55",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052599~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/elsinore",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
   {
    "venue": "coolidge",
    "title": "Minotaur (2026)",
@@ -899,10 +521,14 @@
    "time": "19:30",
    "url": "https://brattlefilm.org/purchase/1783748/",
    "filmUrl": "https://brattlefilm.org/movies/welcome-space-brothers/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "documentary"
+   ],
+   "year": 2023,
+   "sourceGenres": [
+    "Documentary"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "brattle",
@@ -911,10 +537,23 @@
    "time": "22:00",
    "url": "https://brattlefilm.org/purchase/1752704/",
    "filmUrl": "https://brattlefilm.org/movies/the-arrival/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "adventure",
+    "scifi"
+   ],
+   "year": 1980,
+   "sourceGenres": [
+    "Adventure",
+    "Fantasy",
+    "Science Fiction",
+    "Adventure",
+    "Fantasy",
+    "Science Fiction",
+    "Adventure",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -1335,10 +974,23 @@
    "time": "22:00",
    "url": "https://brattlefilm.org/purchase/1752705/",
    "filmUrl": "https://brattlefilm.org/movies/the-arrival/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "adventure",
+    "scifi"
+   ],
+   "year": 1980,
+   "sourceGenres": [
+    "Adventure",
+    "Fantasy",
+    "Science Fiction",
+    "Adventure",
+    "Fantasy",
+    "Science Fiction",
+    "Adventure",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -1407,6 +1059,26 @@
   },
   {
    "venue": "kendall",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-18",
+   "time": "12:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-18",
+   "time": "12:30",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
    "title": "Avengers: Doomsday",
    "date": "2026-12-18",
    "time": "12:45",
@@ -1452,6 +1124,36 @@
    "venue": "kendall",
    "title": "Avengers: Doomsday",
    "date": "2026-12-18",
+   "time": "13:45",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-18",
+   "time": "14:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-18",
+   "time": "14:20",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-18",
    "time": "14:50",
    "fmt": "",
    "genres": [],
@@ -1468,6 +1170,24 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Ink",
+   "date": "2026-12-18",
+   "time": "15:00",
+   "fmt": "",
+   "genres": [
+    "action",
+    "scifi"
+   ],
+   "sourceGenres": [
+    "Action",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "71468"
   },
   {
    "venue": "coolidge",
@@ -1498,6 +1218,16 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "82242"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-18",
+   "time": "15:50",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "coolidge",
@@ -1549,6 +1279,46 @@
    "time": "16:30",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053683~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/elsinore",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-18",
+   "time": "17:00",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-18",
+   "time": "17:30",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "La Bola Negra",
+   "date": "2026-12-18",
+   "time": "17:35",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-18",
+   "time": "17:50",
+   "fmt": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1643,6 +1413,16 @@
   },
   {
    "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
    "title": "Avengers: Doomsday",
    "date": "2026-12-18",
    "time": "19:10",
@@ -1658,6 +1438,46 @@
    "time": "19:15",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053680~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/elsinore",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-18",
+   "time": "20:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-18",
+   "time": "20:40",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "date": "2026-12-18",
+   "time": "20:55",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-18",
+   "time": "21:05",
+   "fmt": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1745,18 +1565,40 @@
    "time": "22:00",
    "url": "https://brattlefilm.org/purchase/1752706/",
    "filmUrl": "https://brattlefilm.org/movies/the-arrival/",
+   "genres": [
+    "adventure",
+    "scifi"
+   ],
+   "year": 1980,
+   "sourceGenres": [
+    "Adventure",
+    "Fantasy",
+    "Science Fiction",
+    "Adventure",
+    "Fantasy",
+    "Science Fiction",
+    "Adventure",
+    "Fantasy",
+    "Science Fiction"
+   ],
+   "genreSource": "venue"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-18",
+   "time": "22:10",
+   "fmt": "",
    "genres": [],
-   "year": null,
    "sourceGenres": [],
    "genreSource": "unclassified"
   },
   {
-   "venue": "coolidge",
-   "title": "Dial Code Santa Claus",
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
    "date": "2026-12-18",
-   "time": "23:59",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1046336~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/dial-code-santa-claus",
+   "time": "22:30",
+   "fmt": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1768,6 +1610,17 @@
    "time": "23:59",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049952~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/hundreds-beavers",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Dial Code Santa Claus",
+   "date": "2026-12-18",
+   "time": "23:59",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1046336~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/dial-code-santa-claus",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1869,12 +1722,32 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "kendall",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-19",
+   "time": "12:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "coolidge",
    "title": "Dune: Part Three in 70mm",
    "date": "2026-12-19",
    "time": "12:30",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048731~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/dune-part-three-70mm",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-19",
+   "time": "12:30",
+   "fmt": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1923,12 +1796,52 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-19",
+   "time": "13:45",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "coolidge",
    "title": "Elsinore",
    "date": "2026-12-19",
    "time": "14:00",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053747~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/elsinore",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-19",
+   "time": "14:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-19",
+   "time": "14:20",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Ray Gunn",
+   "date": "2026-12-19",
+   "time": "14:45",
+   "fmt": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1989,6 +1902,16 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-19",
+   "time": "15:50",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "coolidge",
    "title": "Wild Horse Nine",
    "date": "2026-12-19",
@@ -2038,6 +1961,46 @@
    "time": "16:30",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053750~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/elsinore",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-19",
+   "time": "17:00",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-19",
+   "time": "17:30",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Possible Love",
+   "date": "2026-12-19",
+   "time": "17:35",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-19",
+   "time": "17:50",
+   "fmt": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2132,6 +2095,16 @@
   },
   {
    "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
    "title": "Avengers: Doomsday",
    "date": "2026-12-19",
    "time": "19:10",
@@ -2152,6 +2125,36 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-19",
+   "time": "20:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-19",
+   "time": "20:40",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "La Bola Negra",
+   "date": "2026-12-19",
+   "time": "20:55",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "brattle",
    "title": "Rex: A Dinosaur's Story",
    "date": "2026-12-19",
@@ -2160,6 +2163,16 @@
    "filmUrl": "https://brattlefilm.org/movies/rex-a-dinosaurs-story/",
    "genres": [],
    "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-19",
+   "time": "21:05",
+   "fmt": "",
+   "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
   },
@@ -2235,6 +2248,26 @@
    "time": "22:00",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053760~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/elsinore",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-19",
+   "time": "22:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-19",
+   "time": "22:30",
+   "fmt": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2355,12 +2388,32 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "kendall",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-20",
+   "time": "12:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "coolidge",
    "title": "Dune: Part Three in 70mm",
    "date": "2026-12-20",
    "time": "12:30",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048733~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/dune-part-three-70mm",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-20",
+   "time": "12:30",
+   "fmt": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2409,12 +2462,52 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-20",
+   "time": "13:45",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "coolidge",
    "title": "Elsinore",
    "date": "2026-12-20",
    "time": "14:00",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053748~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/elsinore",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-20",
+   "time": "14:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-20",
+   "time": "14:20",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Ray Gunn",
+   "date": "2026-12-20",
+   "time": "14:45",
+   "fmt": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2475,6 +2568,16 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-20",
+   "time": "15:50",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "coolidge",
    "title": "Wild Horse Nine",
    "date": "2026-12-20",
@@ -2524,6 +2627,54 @@
    "time": "16:30",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053751~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/elsinore",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-20",
+   "time": "17:00",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-20",
+   "time": "17:30",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Ink",
+   "date": "2026-12-20",
+   "time": "17:35",
+   "fmt": "",
+   "genres": [
+    "action",
+    "scifi"
+   ],
+   "sourceGenres": [
+    "Action",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "71468"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-20",
+   "time": "17:50",
+   "fmt": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2618,6 +2769,16 @@
   },
   {
    "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
    "title": "Avengers: Doomsday",
    "date": "2026-12-20",
    "time": "19:10",
@@ -2638,6 +2799,36 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-20",
+   "time": "20:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "date": "2026-12-20",
+   "time": "20:20",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-20",
+   "time": "20:40",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "brattle",
    "title": "Rex: A Dinosaur's Story",
    "date": "2026-12-20",
@@ -2646,6 +2837,16 @@
    "filmUrl": "https://brattlefilm.org/movies/rex-a-dinosaurs-story/",
    "genres": [],
    "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-20",
+   "time": "21:05",
+   "fmt": "",
+   "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
   },
@@ -2729,6 +2930,36 @@
    "venue": "kendall",
    "title": "Avengers: Doomsday",
    "date": "2026-12-21",
+   "time": "14:20",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "La Bola Negra",
+   "date": "2026-12-21",
+   "time": "14:25",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-21",
+   "time": "14:40",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-21",
    "time": "14:50",
    "fmt": "",
    "genres": [],
@@ -2764,6 +2995,16 @@
    "time": "15:45",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053795~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/paper-tiger-2026",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-21",
+   "time": "15:50",
+   "fmt": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2827,6 +3068,36 @@
    "venue": "kendall",
    "title": "Avengers: Doomsday",
    "date": "2026-12-21",
+   "time": "17:00",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-21",
+   "time": "17:30",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "date": "2026-12-21",
+   "time": "17:45",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-21",
    "time": "18:00",
    "fmt": "",
    "genres": [],
@@ -2840,6 +3111,16 @@
    "time": "18:15",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053733~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/minotaur-2026",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-21",
+   "time": "18:20",
+   "fmt": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2897,6 +3178,16 @@
   },
   {
    "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
    "title": "Avengers: Doomsday",
    "date": "2026-12-21",
    "time": "19:10",
@@ -2925,6 +3216,54 @@
    "filmUrl": "https://brattlefilm.org/movies/its-a-wonderful-life-benefit/",
    "genres": [],
    "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-21",
+   "time": "20:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-21",
+   "time": "20:40",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Ink",
+   "date": "2026-12-21",
+   "time": "21:00",
+   "fmt": "",
+   "genres": [
+    "action",
+    "scifi"
+   ],
+   "sourceGenres": [
+    "Action",
+    "Fantasy",
+    "Sci-Fi"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "71468"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-21",
+   "time": "21:05",
+   "fmt": "",
+   "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
   },
@@ -2999,6 +3338,476 @@
    "date": "2026-12-21",
    "time": "22:00",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053764~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/elsinore",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "11:45",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-22",
+   "time": "11:50",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-22",
+   "time": "12:30",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "12:45",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "13:45",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-22",
+   "time": "14:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "14:20",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Possible Love",
+   "date": "2026-12-22",
+   "time": "14:20",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "14:50",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Dune: Part Three in 70mm",
+   "date": "2026-12-22",
+   "time": "15:00",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048730~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/dune-part-three-70mm",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Minotaur (2026)",
+   "date": "2026-12-22",
+   "time": "15:15",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053729~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/minotaur-2026",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Paper Tiger (2026)",
+   "date": "2026-12-22",
+   "time": "15:45",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053796~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/paper-tiger-2026",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-22",
+   "time": "15:50",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-22",
+   "time": "16:00",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053773~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/wild-horse-nine",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "16:00",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Behemoth!",
+   "date": "2026-12-22",
+   "time": "16:15",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053707~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/behemoth",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "brattle",
+   "title": "Tokyo Godfathers",
+   "date": "2026-12-22",
+   "time": "16:30",
+   "url": "https://brattlefilm.org/purchase/1752712/",
+   "filmUrl": "https://brattlefilm.org/movies/tokyo-godfathers/",
+   "genres": [
+    "adventure",
+    "family",
+    "drama"
+   ],
+   "year": null,
+   "sourceGenres": [
+    "Adventure",
+    "Animation",
+    "Drama"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "8607"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Elsinore",
+   "date": "2026-12-22",
+   "time": "16:30",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053753~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/elsinore",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "17:00",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "17:30",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "The Further Mis-Adventures of Cliff Booth",
+   "date": "2026-12-22",
+   "time": "17:40",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-22",
+   "time": "17:50",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "18:00",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Minotaur (2026)",
+   "date": "2026-12-22",
+   "time": "18:15",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053734~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/minotaur-2026",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "brattle",
+   "title": "Tokyo Godfathers",
+   "date": "2026-12-22",
+   "time": "18:30",
+   "url": "https://brattlefilm.org/purchase/1752713/",
+   "filmUrl": "https://brattlefilm.org/movies/tokyo-godfathers/",
+   "genres": [
+    "adventure",
+    "family",
+    "drama"
+   ],
+   "year": null,
+   "sourceGenres": [
+    "Adventure",
+    "Animation",
+    "Drama"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "8607"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Dune: Part Three in 70mm",
+   "date": "2026-12-22",
+   "time": "18:30",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048736~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/dune-part-three-70mm",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-22",
+   "time": "18:40",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053777~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/wild-horse-nine",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Club Kid",
+   "date": "2026-12-22",
+   "time": "18:45",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053791~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/club-kid",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Behemoth!",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053715~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/behemoth",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "19:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Elsinore",
+   "date": "2026-12-22",
+   "time": "19:15",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053757~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/elsinore",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "20:10",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "20:40",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "La Bola Negra",
+   "date": "2026-12-22",
+   "time": "21:00",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Dune: Part Three",
+   "date": "2026-12-22",
+   "time": "21:05",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Minotaur (2026)",
+   "date": "2026-12-22",
+   "time": "21:15",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053741~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/minotaur-2026",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "kendall",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "21:15",
+   "fmt": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Club Kid",
+   "date": "2026-12-22",
+   "time": "21:25",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053781~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/club-kid",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Paper Tiger (2026)",
+   "date": "2026-12-22",
+   "time": "21:30",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053786~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/paper-tiger-2026",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Behemoth!",
+   "date": "2026-12-22",
+   "time": "21:45",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053719~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/behemoth",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Dune: Part Three in 70mm",
+   "date": "2026-12-22",
+   "time": "21:55",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048723~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/dune-part-three-70mm",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Elsinore",
+   "date": "2026-12-22",
+   "time": "22:00",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053762~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/elsinore",
    "genres": [],
    "sourceGenres": [],
