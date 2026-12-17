@@ -5,26 +5,8 @@
   "classified": 34,
   "unresolved": [
    {
-    "key": "wildhorsenine|",
-    "title": "WILD HORSE NINE",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "elsinore|",
-    "title": "ELSINORE",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "jeanmichelbasquiat|",
     "title": "Jean-Michel Basquiat",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clubkid|",
-    "title": "CLUB KID in 35MM",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -37,12 +19,6 @@
    {
     "key": "possiblelove|",
     "title": "Possible Love",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "debut|",
-    "title": "THE DEBUT in 35MM",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -101,6 +77,18 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "clubkid|",
+    "title": "CLUB KID in 35MM",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "debut|",
+    "title": "THE DEBUT in 35MM",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "clarissa|",
     "title": "CLARISSA",
     "year": null,
@@ -139,6 +127,18 @@
    {
     "key": "nuisancebear|",
     "title": "Nuisance Bear",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "wildhorsenine|",
+    "title": "WILD HORSE NINE",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "elsinore|",
+    "title": "ELSINORE",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -572,7 +572,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-17T10:03:31.184Z",
+ "fetchedAt": "2026-12-17T17:57:51.175Z",
  "week": [
   "2026-12-17",
   "2026-12-18",
@@ -790,35 +790,37 @@
    "name": "Film Forum",
    "ok": true,
    "count": 96,
-   "ms": 580
+   "ms": 443
   },
   {
    "id": "mg",
    "name": "Metrograph",
-   "ok": true,
-   "count": 62,
-   "ms": 96
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403 on GET /nyc/",
+   "carried": 62,
+   "carriedFrom": "2026-12-17T10:03:31.184Z"
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
    "count": 199,
-   "ms": 179
+   "ms": 154
   },
   {
    "id": "afa",
    "name": "Anthology Film Archives",
    "ok": true,
    "count": 17,
-   "ms": 143
+   "ms": 609
   },
   {
    "id": "quad",
    "name": "Quad Cinema",
    "ok": true,
    "count": 100,
-   "ms": 156
+   "ms": 158
   },
   {
    "id": "cv",
@@ -832,14 +834,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 19,
-   "ms": 85
+   "ms": 77
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
-   "count": 206,
-   "ms": 3418
+   "count": 199,
+   "ms": 2962
   },
   {
    "id": "paris",
@@ -869,21 +871,21 @@
    "name": "BAM Rose Cinemas",
    "ok": true,
    "count": 124,
-   "ms": 244
+   "ms": 243
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
    "count": 56,
-   "ms": 6998
+   "ms": 6338
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
-   "count": 112,
-   "ms": 10239
+   "count": 105,
+   "ms": 9892
   },
   {
    "id": "spec",
@@ -898,7 +900,7 @@
    "name": "Syndicated",
    "ok": true,
    "count": 15,
-   "ms": 1095
+   "ms": 1731
   },
   {
    "id": "momi",
@@ -913,7 +915,7 @@
    "name": "Maysles Documentary Center",
    "ok": true,
    "count": 2,
-   "ms": 174
+   "ms": 346
   },
   {
    "id": "kew",
@@ -929,39 +931,11 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 1330
+   "ms": 1472
   }
  ],
  "notices": {},
  "screenings": [
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-17",
-   "time": "10:00",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "ELSINORE",
-   "date": "2026-12-17",
-   "time": "10:00",
-   "fmt": "Standard",
-   "director": "Simon Stone",
-   "runtime": 111,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/elsinore",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
   {
    "venue": "ifc",
    "title": "It's a Wonderful Life",
@@ -992,20 +966,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "CLUB KID in 35MM",
-   "date": "2026-12-17",
-   "time": "10:45",
-   "fmt": "35mm",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "The History of Concrete",
    "date": "2026-12-17",
@@ -1022,28 +982,6 @@
    "tmdbId": 1596296
   },
   {
-   "venue": "angelika",
-   "title": "INK",
-   "date": "2026-12-17",
-   "time": "11:00",
-   "fmt": "Standard",
-   "director": "Danny Boyle",
-   "runtime": 117,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/ink",
-   "genres": [
-    "action",
-    "scifi"
-   ],
-   "sourceGenres": [
-    "Action",
-    "Fantasy",
-    "Sci-Fi"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "71468"
-  },
-  {
    "venue": "ifc",
    "title": "Rose",
    "date": "2026-12-17",
@@ -1057,20 +995,6 @@
    "title": "Possible Love",
    "date": "2026-12-17",
    "time": "11:05",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-17",
-   "time": "11:10",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1137,34 +1061,6 @@
    "title": "You Can See Everything",
    "date": "2026-12-17",
    "time": "12:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-17",
-   "time": "12:35",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "ELSINORE",
-   "date": "2026-12-17",
-   "time": "12:40",
-   "fmt": "Standard",
-   "director": "Simon Stone",
-   "runtime": 111,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/elsinore",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1760,6 +1656,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-17",
+   "time": "17:20",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "TO HOLD A MOUNTAIN",
    "date": "2026-12-17",
@@ -1897,8 +1802,8 @@
    "title": "Club Kid",
    "date": "2026-12-17",
    "time": "18:20",
-   "url": "",
-   "note": "Sold out",
+   "url": "https://ticketing.useast.veezi.com/purchase/6748?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
+   "note": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2231,15 +2136,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-17",
-   "time": "20:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "ELSINORE",
    "date": "2026-12-17",
@@ -2339,15 +2235,6 @@
    "date": "2026-12-17",
    "time": "21:30",
    "url": "https://www.bam.org/film/2026/club-kid",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-17",
-   "time": "21:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3439,6 +3326,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-18",
+   "time": "17:20",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "TO HOLD A MOUNTAIN",
    "date": "2026-12-18",
@@ -3925,15 +3821,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "20:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "Fjord",
    "date": "2026-12-18",
@@ -4070,15 +3957,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "953"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "21:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "roxy",
@@ -5260,6 +5138,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-19",
+   "time": "17:20",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "TO HOLD A MOUNTAIN",
    "date": "2026-12-19",
@@ -5758,15 +5645,6 @@
   },
   {
    "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-19",
-   "time": "20:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
    "title": "Dune: Part Three",
    "date": "2026-12-19",
    "time": "21:00",
@@ -5907,15 +5785,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "953"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-19",
-   "time": "21:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "roxy",
@@ -7115,6 +6984,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-20",
+   "time": "17:20",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "TO HOLD A MOUNTAIN",
    "date": "2026-12-20",
@@ -7633,15 +7511,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "20:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "mg",
    "title": "Sorcerer",
    "date": "2026-12-20",
@@ -7768,15 +7637,6 @@
    "date": "2026-12-20",
    "time": "21:30",
    "url": "https://www.bam.org/film/2026/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "21:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8684,6 +8544,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-21",
+   "time": "17:20",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "TO HOLD A MOUNTAIN",
    "date": "2026-12-21",
@@ -9174,15 +9043,6 @@
   },
   {
    "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-21",
-   "time": "20:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
    "title": "Dune: Part Three",
    "date": "2026-12-21",
    "time": "21:00",
@@ -9301,15 +9161,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "2003"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-21",
-   "time": "21:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "angelika",
@@ -10256,6 +10107,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-22",
+   "time": "17:20",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "TO HOLD A MOUNTAIN",
    "date": "2026-12-22",
@@ -10705,15 +10565,6 @@
   },
   {
    "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-22",
-   "time": "20:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
    "title": "Dune: Part Three",
    "date": "2026-12-22",
    "time": "21:00",
@@ -10859,15 +10710,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "1232"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-22",
-   "time": "21:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "angelika",
@@ -11746,6 +11588,15 @@
    "venue": "nhp",
    "title": "Avengers: Doomsday",
    "date": "2026-12-23",
+   "time": "17:20",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-23",
    "time": "17:35",
    "genres": [],
    "sourceGenres": [],
@@ -12192,15 +12043,6 @@
   },
   {
    "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-23",
-   "time": "20:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
    "title": "Dune: Part Three",
    "date": "2026-12-23",
    "time": "21:00",
@@ -12301,15 +12143,6 @@
    "runtime": 118,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-23",
-   "time": "21:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
