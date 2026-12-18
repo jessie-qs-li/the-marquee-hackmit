@@ -5,32 +5,8 @@
   "classified": 36,
   "unresolved": [
    {
-    "key": "debut|",
-    "title": "THE DEBUT",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "wildhorsenine|",
-    "title": "WILD HORSE NINE",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clubkid|",
-    "title": "CLUB KID in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "rose|",
     "title": "Rose",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clarissa|",
-    "title": "CLARISSA in 35MM",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -101,6 +77,18 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "wildhorsenine|",
+    "title": "Wild Horse Nine",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "clubkid|",
+    "title": "Club Kid",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "elsinore|",
     "title": "Elsinore",
     "year": null,
@@ -143,6 +131,12 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "debut|",
+    "title": "THE DEBUT",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "fjord|",
     "title": "Fjord",
     "year": null,
@@ -169,6 +163,12 @@
    {
     "key": "papertiger|",
     "title": "Paper Tiger",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "clarissa|",
+    "title": "CLARISSA in 35MM",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -566,7 +566,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-18T12:59:12.057Z",
+ "fetchedAt": "2026-12-18T19:50:33.767Z",
  "week": [
   "2026-12-18",
   "2026-12-19",
@@ -784,35 +784,37 @@
    "name": "Film Forum",
    "ok": true,
    "count": 84,
-   "ms": 508
+   "ms": 544
   },
   {
    "id": "mg",
    "name": "Metrograph",
-   "ok": true,
-   "count": 65,
-   "ms": 127
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403 on GET /nyc/",
+   "carried": 65,
+   "carriedFrom": "2026-12-18T12:59:12.057Z"
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
    "count": 199,
-   "ms": 172
+   "ms": 221
   },
   {
    "id": "afa",
    "name": "Anthology Film Archives",
    "ok": true,
    "count": 16,
-   "ms": 520
+   "ms": 514
   },
   {
    "id": "quad",
    "name": "Quad Cinema",
    "ok": true,
    "count": 97,
-   "ms": 170
+   "ms": 386
   },
   {
    "id": "cv",
@@ -826,14 +828,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 16,
-   "ms": 103
+   "ms": 403
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
-   "count": 203,
-   "ms": 3369
+   "count": 191,
+   "ms": 1654
   },
   {
    "id": "paris",
@@ -863,21 +865,21 @@
    "name": "BAM Rose Cinemas",
    "ok": true,
    "count": 119,
-   "ms": 1234
+   "ms": 443
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
    "count": 63,
-   "ms": 4285
+   "ms": 8509
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
-   "count": 126,
-   "ms": 7913
+   "count": 119,
+   "ms": 11518
   },
   {
    "id": "spec",
@@ -892,7 +894,7 @@
    "name": "Syndicated",
    "ok": true,
    "count": 14,
-   "ms": 2106
+   "ms": 1634
   },
   {
    "id": "momi",
@@ -907,7 +909,7 @@
    "name": "Maysles Documentary Center",
    "ok": true,
    "count": 2,
-   "ms": 253
+   "ms": 557
   },
   {
    "id": "kew",
@@ -923,67 +925,11 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 1534
+   "ms": 4679
   }
  ],
  "notices": {},
  "screenings": [
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-18",
-   "time": "10:00",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-18",
-   "time": "10:15",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLUB KID in 35MM",
-   "date": "2026-12-18",
-   "time": "10:30",
-   "fmt": "35mm",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-18",
-   "time": "10:30",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
   {
    "venue": "ifc",
    "title": "It's a Wonderful Life",
@@ -1031,20 +977,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "CLARISSA in 35MM",
-   "date": "2026-12-18",
-   "time": "10:45",
-   "fmt": "35mm",
-   "director": "Arie and Chuko",
-   "runtime": 125,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "Possible Love",
    "date": "2026-12-18",
@@ -1058,20 +990,6 @@
    "title": "Let's Keep This Conversation to a Minimum",
    "date": "2026-12-18",
    "time": "10:50",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-18",
-   "time": "11:00",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1091,20 +1009,6 @@
    "date": "2026-12-18",
    "time": "12:15",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-18",
-   "time": "12:25",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1166,34 +1070,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-18",
-   "time": "13:00",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-18",
-   "time": "13:00",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "bam",
    "title": "All of a Sudden",
    "date": "2026-12-18",
@@ -1243,20 +1119,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "CLUB KID in 35MM",
-   "date": "2026-12-18",
-   "time": "13:15",
-   "fmt": "35mm",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "It's a Wonderful Life",
    "date": "2026-12-18",
@@ -1287,20 +1149,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-18",
-   "time": "13:30",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "bam",
    "title": "Elsinore",
    "date": "2026-12-18",
@@ -1316,20 +1164,6 @@
    "date": "2026-12-18",
    "time": "13:30",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLARISSA in 35MM",
-   "date": "2026-12-18",
-   "time": "13:40",
-   "fmt": "35mm",
-   "director": "Arie and Chuko",
-   "runtime": 125,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1901,15 +1735,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-18",
-   "time": "17:50",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "THE DEBUT",
    "date": "2026-12-18",
@@ -2453,8 +2278,8 @@
    "title": "You Can See Everything",
    "date": "2026-12-18",
    "time": "21:15",
-   "url": "",
-   "note": "Sold out",
+   "url": "https://ticketing.useast.veezi.com/purchase/6767?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
+   "note": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3782,15 +3607,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-19",
-   "time": "17:50",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "La Gradiva",
    "date": "2026-12-19",
@@ -4266,8 +4082,8 @@
    "title": "Club Kid",
    "date": "2026-12-19",
    "time": "21:00",
-   "url": "https://ticketing.useast.veezi.com/purchase/6758?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
-   "note": "",
+   "url": "",
+   "note": "Sold out",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -5673,15 +5489,6 @@
    "date": "2026-12-20",
    "time": "17:45",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "17:50",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7236,15 +7043,6 @@
    "date": "2026-12-21",
    "time": "17:45",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-21",
-   "time": "17:50",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8840,15 +8638,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-22",
-   "time": "17:50",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "La Gradiva",
    "date": "2026-12-22",
@@ -10355,15 +10144,6 @@
    "year": 2026,
    "runtime": 84,
    "director": "Hong Sangsoo",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-23",
-   "time": "17:50",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -11927,15 +11707,6 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-24",
-   "time": "17:50",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
