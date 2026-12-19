@@ -2,7 +2,7 @@
  "city": "boston",
  "genreCoverage": {
   "total": 27,
-  "classified": 7,
+  "classified": 8,
   "unresolved": [
    {
     "key": "behemoth|",
@@ -77,12 +77,6 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "rexadinosaursstory|",
-    "title": "Rex: A Dinosaur's Story",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "furthermisadventuresofcliffbooth|",
     "title": "The Further Mis-Adventures of Cliff Booth",
     "year": null,
@@ -128,7 +122,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-19T00:40:10.205Z",
+ "fetchedAt": "2026-12-19T09:26:04.892Z",
  "week": [
   "2026-12-19",
   "2026-12-20",
@@ -206,14 +200,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 19,
-   "ms": 4537
+   "ms": 2813
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 145,
-   "ms": 3499
+   "ms": 1867
   },
   {
    "id": "somerville",
@@ -228,14 +222,14 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 119,
-   "ms": 723
+   "ms": 1492
   },
   {
    "id": "hfa",
    "name": "Harvard Film Archive",
    "ok": false,
    "count": 0,
-   "error": "parsed 0 showtimes — the page layout probably changed"
+   "error": "fetch failed"
   },
   {
    "id": "mfa",
@@ -820,10 +814,20 @@
    "time": "21:00",
    "url": "https://brattlefilm.org/purchase/1783607/",
    "filmUrl": "https://brattlefilm.org/movies/rex-a-dinosaurs-story/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "adventure",
+    "family"
+   ],
+   "year": 1993,
+   "sourceGenres": [
+    "Adventure",
+    "Family",
+    "Adventure",
+    "Family",
+    "Adventure",
+    "Family"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -1530,10 +1534,20 @@
    "time": "21:00",
    "url": "https://brattlefilm.org/purchase/1783609/",
    "filmUrl": "https://brattlefilm.org/movies/rex-a-dinosaurs-story/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "adventure",
+    "family"
+   ],
+   "year": 1993,
+   "sourceGenres": [
+    "Adventure",
+    "Family",
+    "Adventure",
+    "Family",
+    "Adventure",
+    "Family"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -1732,10 +1746,20 @@
    "time": "16:15",
    "url": "https://brattlefilm.org/purchase/1783611/",
    "filmUrl": "https://brattlefilm.org/movies/rex-a-dinosaurs-story/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "adventure",
+    "family"
+   ],
+   "year": 1993,
+   "sourceGenres": [
+    "Adventure",
+    "Family",
+    "Adventure",
+    "Family",
+    "Adventure",
+    "Family"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
