@@ -1,27 +1,9 @@
 {
  "city": "nyc",
  "genreCoverage": {
-  "total": 124,
-  "classified": 34,
+  "total": 129,
+  "classified": 39,
   "unresolved": [
-   {
-    "key": "debut|",
-    "title": "THE DEBUT",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "wildhorsenine|",
-    "title": "WILD HORSE NINE",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clarissa|",
-    "title": "CLARISSA in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
    {
     "key": "rose|",
     "title": "Rose",
@@ -38,18 +20,6 @@
     "key": "letskeepthisconversationtoaminimum|",
     "title": "Let's Keep This Conversation to a Minimum",
     "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clubkid|",
-    "title": "CLUB KID in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "chronicleofannamagdalenabach|1968",
-    "title": "Chronicle of Anna Magdalena Bach",
-    "year": 1968,
     "reason": "not in catalogue or ambiguous title"
    },
    {
@@ -101,6 +71,12 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "debut|",
+    "title": "THE DEBUT",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "naza|",
     "title": "Naza",
     "year": null,
@@ -131,9 +107,27 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "wildhorsenine|",
+    "title": "WILD HORSE NINE",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "saturdayafternooncartoonsthatfrostyholiday|1950",
     "title": "Saturday Afternoon Cartoons: That Frosty Holiday",
     "year": 1950,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "clarissa|",
+    "title": "CLARISSA in 35MM",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "clubkid|",
+    "title": "Club Kid",
+    "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
    {
@@ -539,6 +533,12 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "rexadinosaursstoryeasyreaderversion|1993",
+    "title": "Rex: A Dinosaur's Story [Easy Reader Version]",
+    "year": 1993,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "coward|",
     "title": "Coward",
     "year": null,
@@ -548,7 +548,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-19T09:25:25.078Z",
+ "fetchedAt": "2026-12-19T17:11:03.886Z",
  "week": [
   "2026-12-19",
   "2026-12-20",
@@ -766,37 +766,35 @@
    "name": "Film Forum",
    "ok": true,
    "count": 91,
-   "ms": 568
+   "ms": 319
   },
   {
    "id": "mg",
    "name": "Metrograph",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403 on GET /nyc/",
-   "carried": 56,
-   "carriedFrom": "2026-12-19T00:39:59.955Z"
+   "ok": true,
+   "count": 66,
+   "ms": 106
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
    "count": 175,
-   "ms": 228
+   "ms": 306
   },
   {
    "id": "afa",
    "name": "Anthology Film Archives",
    "ok": true,
    "count": 13,
-   "ms": 478
+   "ms": 222
   },
   {
    "id": "quad",
    "name": "Quad Cinema",
    "ok": true,
    "count": 81,
-   "ms": 409
+   "ms": 141
   },
   {
    "id": "cv",
@@ -810,14 +808,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 13,
-   "ms": 416
+   "ms": 103
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
-   "count": 187,
-   "ms": 1629
+   "count": 181,
+   "ms": 3005
   },
   {
    "id": "paris",
@@ -847,21 +845,21 @@
    "name": "BAM Rose Cinemas",
    "ok": true,
    "count": 110,
-   "ms": 373
+   "ms": 95
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
    "count": 84,
-   "ms": 7860
+   "ms": 7710
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
-   "count": 168,
-   "ms": 9794
+   "count": 154,
+   "ms": 9903
   },
   {
    "id": "spec",
@@ -876,7 +874,7 @@
    "name": "Syndicated",
    "ok": true,
    "count": 12,
-   "ms": 1893
+   "ms": 1836
   },
   {
    "id": "momi",
@@ -891,7 +889,7 @@
    "name": "Maysles Documentary Center",
    "ok": true,
    "count": 1,
-   "ms": 536
+   "ms": 398
   },
   {
    "id": "kew",
@@ -907,53 +905,11 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 1507
+   "ms": 1069
   }
  ],
  "notices": {},
  "screenings": [
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-19",
-   "time": "10:00",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-19",
-   "time": "10:15",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLARISSA in 35MM",
-   "date": "2026-12-19",
-   "time": "10:30",
-   "fmt": "35mm",
-   "director": "Arie and Chuko",
-   "runtime": 125,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
   {
    "venue": "ifc",
    "title": "It's a Wonderful Life",
@@ -1001,20 +957,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-19",
-   "time": "10:45",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "Possible Love",
    "date": "2026-12-19",
@@ -1028,54 +970,6 @@
    "title": "Let's Keep This Conversation to a Minimum",
    "date": "2026-12-19",
    "time": "10:50",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLUB KID in 35MM",
-   "date": "2026-12-19",
-   "time": "10:55",
-   "fmt": "35mm",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "mg",
-   "title": "The Muppet Christmas Carol",
-   "date": "2026-12-19",
-   "time": "11:00",
-   "fmt": "35mm",
-   "year": 1992,
-   "runtime": 85,
-   "director": "Brian Henson",
-   "genres": [
-    "family",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Children",
-    "Comedy",
-    "Musical"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "2083"
-  },
-  {
-   "venue": "mg",
-   "title": "Chronicle of Anna Magdalena Bach",
-   "date": "2026-12-19",
-   "time": "11:00",
-   "fmt": "DCP",
-   "year": 1968,
-   "runtime": 94,
-   "director": "Jean-Marie Straub, Danièle Huillet",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1143,20 +1037,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "1363"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-19",
-   "time": "11:35",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "nhp",
@@ -1472,15 +1352,6 @@
    "title": "You Can See Everything",
    "date": "2026-12-19",
    "time": "13:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-19",
-   "time": "13:55",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2548,15 +2419,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-19",
-   "time": "21:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhw",
    "title": "Dune: Part Three",
    "date": "2026-12-19",
@@ -3474,15 +3336,6 @@
    "title": "Wild Horse Nine",
    "date": "2026-12-20",
    "time": "13:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "13:55",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -4556,15 +4409,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-20",
-   "time": "21:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhw",
    "title": "Dune: Part Three",
    "date": "2026-12-20",
@@ -5228,15 +5072,6 @@
    "title": "Straight Circle",
    "date": "2026-12-21",
    "time": "13:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-21",
-   "time": "13:55",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -6229,15 +6064,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-21",
-   "time": "21:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhw",
    "title": "Dune: Part Three",
    "date": "2026-12-21",
@@ -6912,15 +6738,6 @@
    "title": "Straight Circle",
    "date": "2026-12-22",
    "time": "13:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-22",
-   "time": "13:55",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7895,15 +7712,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-22",
-   "time": "21:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhw",
    "title": "Dune: Part Three",
    "date": "2026-12-22",
@@ -8584,15 +8392,6 @@
    "title": "Straight Circle",
    "date": "2026-12-23",
    "time": "13:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-23",
-   "time": "13:55",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9613,15 +9412,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-23",
-   "time": "21:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhw",
    "title": "Dune: Part Three",
    "date": "2026-12-23",
@@ -10378,15 +10168,6 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-24",
-   "time": "13:55",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -11276,15 +11057,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-24",
-   "time": "21:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhw",
    "title": "Dune: Part Three",
    "date": "2026-12-24",
@@ -11438,6 +11210,50 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "mg",
+   "title": "The Land Before Time",
+   "date": "2026-12-25",
+   "time": "11:00",
+   "fmt": "DCP",
+   "year": 1988,
+   "runtime": 69,
+   "director": "Don Bluth",
+   "genres": [
+    "adventure",
+    "family",
+    "scifi"
+   ],
+   "sourceGenres": [
+    "Adventure",
+    "Animation",
+    "Children",
+    "Fantasy"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "4519"
+  },
+  {
+   "venue": "mg",
+   "title": "The Muppet Christmas Carol",
+   "date": "2026-12-25",
+   "time": "11:00",
+   "fmt": "35mm",
+   "year": 1992,
+   "runtime": 85,
+   "director": "Brian Henson",
+   "genres": [
+    "family",
+    "comedy"
+   ],
+   "sourceGenres": [
+    "Children",
+    "Comedy",
+    "Musical"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "2083"
+  },
+  {
    "venue": "nhp",
    "title": "Dune: Part Three",
    "date": "2026-12-25",
@@ -11541,6 +11357,19 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "mg",
+   "title": "Rex: A Dinosaur's Story [Easy Reader Version]",
+   "date": "2026-12-25",
+   "time": "12:30",
+   "fmt": "DCP",
+   "year": 1993,
+   "runtime": 106,
+   "director": "Haruki Kadokawa",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "ARTIFICIAL in 35MM",
    "date": "2026-12-25",
@@ -11562,6 +11391,29 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "My Neighbor Totoro",
+   "date": "2026-12-25",
+   "time": "12:50",
+   "fmt": "DCP",
+   "year": 1988,
+   "runtime": 86,
+   "director": "Hayao Miyazaki",
+   "genres": [
+    "family",
+    "drama",
+    "scifi"
+   ],
+   "sourceGenres": [
+    "Animation",
+    "Children",
+    "Drama",
+    "Fantasy"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "5971"
   },
   {
    "venue": "bam",
@@ -11637,15 +11489,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-25",
-   "time": "13:55",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "angelika",
    "title": "ARTIFICIAL",
    "date": "2026-12-25",
@@ -11669,10 +11512,43 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "mg",
+   "title": "Imitation of Life",
+   "date": "2026-12-25",
+   "time": "14:40",
+   "fmt": "4K DCP",
+   "year": 1959,
+   "runtime": 125,
+   "director": "Douglas Sirk",
+   "genres": [
+    "drama",
+    "romance"
+   ],
+   "sourceGenres": [
+    "Drama",
+    "Romance"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "6031"
+  },
+  {
    "venue": "nhp",
    "title": "Club Kid",
    "date": "2026-12-25",
    "time": "14:40",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "Carol [35mm]",
+   "date": "2026-12-25",
+   "time": "14:45",
+   "fmt": "35mm",
+   "year": 2015,
+   "runtime": 118,
+   "director": "Todd Haynes",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -11810,6 +11686,24 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "mg",
+   "title": "Metropolitan",
+   "date": "2026-12-25",
+   "time": "17:10",
+   "fmt": "DCP",
+   "year": 1990,
+   "runtime": 98,
+   "director": "Whit Stillman",
+   "genres": [
+    "comedy"
+   ],
+   "sourceGenres": [
+    "Comedy"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "1966"
+  },
+  {
    "venue": "angelika",
    "title": "ARTIFICIAL",
    "date": "2026-12-25",
@@ -11822,6 +11716,26 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "The Thin Man",
+   "date": "2026-12-25",
+   "time": "17:15",
+   "fmt": "35mm",
+   "year": 1934,
+   "runtime": 93,
+   "director": "W.S. Van Dyke",
+   "genres": [
+    "comedy",
+    "thriller"
+   ],
+   "sourceGenres": [
+    "Comedy",
+    "Crime"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "950"
   },
   {
    "venue": "nhp",
@@ -11983,6 +11897,39 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "mg",
+   "title": "Batman Returns",
+   "date": "2026-12-25",
+   "time": "19:15",
+   "fmt": "35mm",
+   "year": 1992,
+   "runtime": 126,
+   "director": "Tim Burton",
+   "genres": [
+    "action",
+    "thriller"
+   ],
+   "sourceGenres": [
+    "Action",
+    "Crime"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "1377"
+  },
+  {
+   "venue": "mg",
+   "title": "A Tale of Winter",
+   "date": "2026-12-25",
+   "time": "19:20",
+   "fmt": "DCP",
+   "year": 1992,
+   "runtime": 114,
+   "director": "Éric Rohmer",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhp",
    "title": "Avengers: Doomsday",
    "date": "2026-12-25",
@@ -12029,15 +11976,6 @@
    "date": "2026-12-25",
    "time": "21:10",
    "url": "https://www.bam.org/film/2026/tender-loving-care",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2026-12-25",
-   "time": "21:10",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -12124,6 +12062,27 @@
    "genreMovieId": "953"
   },
   {
+   "venue": "mg",
+   "title": "Thief",
+   "date": "2026-12-25",
+   "time": "21:45",
+   "fmt": "4K DCP",
+   "year": 1981,
+   "runtime": 122,
+   "director": "Michael Mann",
+   "genres": [
+    "thriller",
+    "drama"
+   ],
+   "sourceGenres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "5867"
+  },
+  {
    "venue": "nhp",
    "title": "The Hunger Games: Sunrise on the Reaping",
    "date": "2026-12-25",
@@ -12140,6 +12099,27 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "Eyes Wide Shut",
+   "date": "2026-12-25",
+   "time": "21:50",
+   "fmt": "35mm",
+   "year": 1999,
+   "runtime": 159,
+   "director": "Stanley Kubrick",
+   "genres": [
+    "drama",
+    "thriller"
+   ],
+   "sourceGenres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "2712"
   },
   {
    "venue": "angelika",
