@@ -2,7 +2,7 @@
  "city": "boston",
  "genreCoverage": {
   "total": 30,
-  "classified": 9,
+  "classified": 8,
   "unresolved": [
    {
     "key": "behemoth|",
@@ -71,6 +71,12 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "rexadinosaursstory|",
+    "title": "Rex: A Dinosaur's Story",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "labolanegra|",
     "title": "La Bola Negra",
     "year": null,
@@ -134,7 +140,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-20T05:16:48.550Z",
+ "fetchedAt": "2026-12-20T12:36:45.258Z",
  "week": [
   "2026-12-20",
   "2026-12-21",
@@ -212,14 +218,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 20,
-   "ms": 2938
+   "ms": 2847
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 123,
-   "ms": 4820
+   "ms": 4636
   },
   {
    "id": "somerville",
@@ -234,14 +240,14 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 94,
-   "ms": 942
+   "ms": 881
   },
   {
    "id": "hfa",
    "name": "Harvard Film Archive",
    "ok": false,
    "count": 0,
-   "error": "parsed 0 showtimes — the page layout probably changed"
+   "error": "fetch failed"
   },
   {
    "id": "mfa",
@@ -324,23 +330,20 @@
    "url": "https://brattlefilm.org/purchase/1747744/",
    "filmUrl": "https://brattlefilm.org/movies/its-a-wonderful-life/",
    "genres": [
-    "drama",
     "family",
-    "scifi"
+    "drama",
+    "scifi",
+    "romance"
    ],
-   "year": 1946,
+   "year": null,
    "sourceGenres": [
+    "Children",
     "Drama",
-    "Family",
     "Fantasy",
-    "Drama",
-    "Family",
-    "Fantasy",
-    "Drama",
-    "Family",
-    "Fantasy"
+    "Romance"
    ],
-   "genreSource": "venue"
+   "genreSource": "movies.csv",
+   "genreMovieId": "953"
   },
   {
    "venue": "coolidge",
@@ -496,23 +499,20 @@
    "url": "https://brattlefilm.org/purchase/1747745/",
    "filmUrl": "https://brattlefilm.org/movies/its-a-wonderful-life/",
    "genres": [
-    "drama",
     "family",
-    "scifi"
+    "drama",
+    "scifi",
+    "romance"
    ],
-   "year": 1946,
+   "year": null,
    "sourceGenres": [
+    "Children",
     "Drama",
-    "Family",
     "Fantasy",
-    "Drama",
-    "Family",
-    "Fantasy",
-    "Drama",
-    "Family",
-    "Fantasy"
+    "Romance"
    ],
-   "genreSource": "venue"
+   "genreSource": "movies.csv",
+   "genreMovieId": "953"
   },
   {
    "venue": "coolidge",
@@ -656,23 +656,20 @@
    "url": "https://brattlefilm.org/purchase/1747746/",
    "filmUrl": "https://brattlefilm.org/movies/its-a-wonderful-life/",
    "genres": [
-    "drama",
     "family",
-    "scifi"
+    "drama",
+    "scifi",
+    "romance"
    ],
-   "year": 1946,
+   "year": null,
    "sourceGenres": [
+    "Children",
     "Drama",
-    "Family",
     "Fantasy",
-    "Drama",
-    "Family",
-    "Fantasy",
-    "Drama",
-    "Family",
-    "Fantasy"
+    "Romance"
    ],
-   "genreSource": "venue"
+   "genreSource": "movies.csv",
+   "genreMovieId": "953"
   },
   {
    "venue": "kendall",
@@ -807,18 +804,10 @@
    "time": "21:00",
    "url": "https://brattlefilm.org/purchase/1783609/",
    "filmUrl": "https://brattlefilm.org/movies/rex-a-dinosaurs-story/",
-   "genres": [
-    "adventure",
-    "family"
-   ],
-   "year": 1993,
-   "sourceGenres": [
-    "Adventure",
-    "Family",
-    "Adventure",
-    "Family"
-   ],
-   "genreSource": "venue"
+   "genres": [],
+   "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "kendall",
@@ -1017,18 +1006,10 @@
    "time": "16:15",
    "url": "https://brattlefilm.org/purchase/1783611/",
    "filmUrl": "https://brattlefilm.org/movies/rex-a-dinosaurs-story/",
-   "genres": [
-    "adventure",
-    "family"
-   ],
-   "year": 1993,
-   "sourceGenres": [
-    "Adventure",
-    "Family",
-    "Adventure",
-    "Family"
-   ],
-   "genreSource": "venue"
+   "genres": [],
+   "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "coolidge",
