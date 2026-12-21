@@ -5,30 +5,6 @@
   "classified": 30,
   "unresolved": [
    {
-    "key": "debut|",
-    "title": "THE DEBUT",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "wildhorsenine|",
-    "title": "WILD HORSE NINE",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clubkid|",
-    "title": "CLUB KID in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clarissa|",
-    "title": "CLARISSA in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "rose|",
     "title": "Rose",
     "year": null,
@@ -77,12 +53,6 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "magichour|",
-    "title": "Magic Hour",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "minotaur|",
     "title": "Minotaur",
     "year": null,
@@ -91,18 +61,6 @@
    {
     "key": "fatherland|",
     "title": "FATHERLAND",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "janeelliottagainsttheworld|",
-    "title": "Jane Elliott Against the World",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "straightcircle|",
-    "title": "Straight Circle",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -137,6 +95,12 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "magichour|",
+    "title": "Magic Hour",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "friendshouseishere|",
     "title": "THE FRIEND'S HOUSE IS HERE",
     "year": null,
@@ -157,6 +121,30 @@
    {
     "key": "youcanseeeverything|",
     "title": "You Can See Everything",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "clubkid|",
+    "title": "Club Kid",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "debut|",
+    "title": "THE DEBUT",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "clarissa|",
+    "title": "CLARISSA in 35MM",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "wildhorsenine|",
+    "title": "Wild Horse Nine",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -248,6 +236,18 @@
     "key": "suspiria4kdcp|1977",
     "title": "Suspiria [4K DCP]",
     "year": 1977,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "janeelliottagainsttheworld|",
+    "title": "Jane Elliott Against the World",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "straightcircle|",
+    "title": "Straight Circle",
+    "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
    {
@@ -362,7 +362,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-21T10:52:01.634Z",
+ "fetchedAt": "2026-12-21T21:09:33.266Z",
  "week": [
   "2026-12-21",
   "2026-12-22",
@@ -580,7 +580,7 @@
    "name": "Film Forum",
    "ok": true,
    "count": 60,
-   "ms": 573
+   "ms": 432
   },
   {
    "id": "mg",
@@ -589,28 +589,28 @@
    "count": 0,
    "error": "HTTP 403 on GET /nyc/",
    "carried": 43,
-   "carriedFrom": "2026-12-21T00:29:28.860Z"
+   "carriedFrom": "2026-12-21T10:52:01.634Z"
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
    "count": 124,
-   "ms": 209
+   "ms": 181
   },
   {
    "id": "afa",
    "name": "Anthology Film Archives",
    "ok": true,
    "count": 4,
-   "ms": 474
+   "ms": 516
   },
   {
    "id": "quad",
    "name": "Quad Cinema",
    "ok": true,
-   "count": 52,
-   "ms": 403
+   "count": 57,
+   "ms": 286
   },
   {
    "id": "cv",
@@ -624,14 +624,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 9,
-   "ms": 359
+   "ms": 259
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
-   "count": 153,
-   "ms": 1173
+   "count": 139,
+   "ms": 2089
   },
   {
    "id": "paris",
@@ -660,22 +660,22 @@
    "id": "bam",
    "name": "BAM Rose Cinemas",
    "ok": true,
-   "count": 92,
-   "ms": 375
+   "count": 127,
+   "ms": 396
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
    "count": 42,
-   "ms": 6337
+   "ms": 7147
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
    "count": 105,
-   "ms": 8725
+   "ms": 10035
   },
   {
    "id": "spec",
@@ -690,7 +690,7 @@
    "name": "Syndicated",
    "ok": true,
    "count": 8,
-   "ms": 1814
+   "ms": 1676
   },
   {
    "id": "momi",
@@ -706,7 +706,7 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 395
+   "ms": 308
   },
   {
    "id": "kew",
@@ -722,67 +722,11 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 1398
+   "ms": 1368
   }
  ],
  "notices": {},
  "screenings": [
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-21",
-   "time": "10:00",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-21",
-   "time": "10:15",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLUB KID in 35MM",
-   "date": "2026-12-21",
-   "time": "10:20",
-   "fmt": "35mm",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLARISSA in 35MM",
-   "date": "2026-12-21",
-   "time": "10:30",
-   "fmt": "35mm",
-   "director": "Arie and Chuko",
-   "runtime": 125,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
   {
    "venue": "ifc",
    "title": "It's a Wonderful Life",
@@ -830,20 +774,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-21",
-   "time": "10:45",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "Possible Love",
    "date": "2026-12-21",
@@ -871,20 +801,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-21",
-   "time": "11:35",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ff",
    "title": "ALL OF A SUDDEN",
    "date": "2026-12-21",
@@ -899,20 +815,6 @@
    "title": "Rose (Open Captioning)",
    "date": "2026-12-21",
    "time": "12:25",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-21",
-   "time": "12:35",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -937,62 +839,11 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-21",
-   "time": "13:00",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ff",
    "title": "ACCIDENT",
    "date": "2026-12-21",
    "time": "13:00",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLUB KID in 35MM",
-   "date": "2026-12-21",
-   "time": "13:05",
-   "fmt": "35mm",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "quad",
-   "title": "Magic Hour",
-   "date": "2026-12-21",
-   "time": "13:10",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLARISSA in 35MM",
-   "date": "2026-12-21",
-   "time": "13:20",
-   "fmt": "35mm",
-   "director": "Arie and Chuko",
-   "runtime": 125,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa-in-35mm",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1027,43 +878,11 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-21",
-   "time": "13:25",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ff",
    "title": "FATHERLAND",
    "date": "2026-12-21",
    "time": "13:30",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "quad",
-   "title": "Jane Elliott Against the World",
-   "date": "2026-12-21",
-   "time": "13:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "quad",
-   "title": "Straight Circle",
-   "date": "2026-12-21",
-   "time": "13:40",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1082,20 +901,6 @@
    "title": "Dune: Part Three",
    "date": "2026-12-21",
    "time": "14:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-21",
-   "time": "14:10",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1174,20 +979,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-21",
-   "time": "15:10",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "Magic Hour",
    "date": "2026-12-21",
@@ -1234,20 +1025,6 @@
    "title": "Fjord",
    "date": "2026-12-21",
    "time": "15:35",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-21",
-   "time": "15:45",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1620,8 +1397,8 @@
    "title": "Hundreds of Beavers",
    "date": "2026-12-21",
    "time": "18:25",
-   "url": "",
-   "note": "Sold out",
+   "url": "https://ticketing.useast.veezi.com/purchase/6770?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
+   "note": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2016,8 +1793,8 @@
    "title": "Hundreds of Beavers",
    "date": "2026-12-21",
    "time": "21:00",
-   "url": "",
-   "note": "Sold out",
+   "url": "https://ticketing.useast.veezi.com/purchase/6735?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
+   "note": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3565,8 +3342,8 @@
    "title": "Club Kid",
    "date": "2026-12-22",
    "time": "21:10",
-   "url": "https://ticketing.useast.veezi.com/purchase/6761?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
-   "note": "",
+   "url": "",
+   "note": "Sold out",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -6016,6 +5793,16 @@
   },
   {
    "venue": "bam",
+   "title": "All of a Sudden",
+   "date": "2026-12-24",
+   "time": "16:00",
+   "url": "https://www.bam.org/film/2026/all-of-a-sudden",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
    "title": "Dune: Part Three",
    "date": "2026-12-24",
    "time": "16:00",
@@ -6063,6 +5850,16 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "953"
+  },
+  {
+   "venue": "bam",
+   "title": "Elsinore",
+   "date": "2026-12-24",
+   "time": "16:15",
+   "url": "https://www.bam.org/film/2026/elsinore",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "bam",
@@ -6363,6 +6160,16 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "bam",
+   "title": "Club Kid",
+   "date": "2026-12-24",
+   "time": "18:45",
+   "url": "https://www.bam.org/film/2026/club-kid",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "CLUB KID in 35MM",
    "date": "2026-12-24",
@@ -6543,6 +6350,16 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "bam",
+   "title": "All of a Sudden",
+   "date": "2026-12-24",
+   "time": "19:45",
+   "url": "https://www.bam.org/film/2026/all-of-a-sudden",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "ALL OF A SUDDEN",
    "date": "2026-12-24",
@@ -6633,6 +6450,16 @@
    "date": "2026-12-24",
    "time": "21:10",
    "url": "https://www.bam.org/film/2026/tender-loving-care",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-24",
+   "time": "21:15",
+   "url": "https://www.bam.org/film/2026/wild-horse-nine",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -6881,11 +6708,50 @@
    "genreMovieId": "5971"
   },
   {
+   "venue": "quad",
+   "title": "Minotaur",
+   "date": "2026-12-25",
+   "time": "12:55",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "All of a Sudden",
+   "date": "2026-12-25",
+   "time": "13:00",
+   "url": "https://www.bam.org/film/2026/all-of-a-sudden",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Dune: Part Three",
+   "date": "2026-12-25",
+   "time": "13:00",
+   "url": "https://www.bam.org/film/2026/dune-part-three",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "Tender Loving Care",
    "date": "2026-12-25",
    "time": "13:10",
    "url": "https://www.bam.org/film/2026/tender-loving-care",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-25",
+   "time": "13:15",
+   "url": "https://www.bam.org/film/2026/wild-horse-nine",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7044,7 +6910,7 @@
    "fmt": "35mm",
    "director": "Luca Guadagnino",
    "runtime": 140,
-   "note": "",
+   "note": "Sold out",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial-in-35mm",
    "genres": [],
    "sourceGenres": [],
@@ -7109,6 +6975,26 @@
    "genreMovieId": "953"
   },
   {
+   "venue": "bam",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-25",
+   "time": "16:15",
+   "url": "https://www.bam.org/film/2026/wild-horse-nine",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Dune: Part Three",
+   "date": "2026-12-25",
+   "time": "16:20",
+   "url": "https://www.bam.org/film/2026/dune-part-three",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "THE DEBUT in 35MM",
    "date": "2026-12-25",
@@ -7128,6 +7014,16 @@
    "date": "2026-12-25",
    "time": "16:30",
    "url": "https://www.bam.org/film/2026/the-debut",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Elsinore",
+   "date": "2026-12-25",
+   "time": "16:50",
+   "url": "https://www.bam.org/film/2026/elsinore",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7230,6 +7126,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "quad",
+   "title": "Minotaur",
+   "date": "2026-12-25",
+   "time": "18:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhp",
    "title": "Avengers: Doomsday",
    "date": "2026-12-25",
@@ -7243,6 +7148,15 @@
    "title": "Club Kid",
    "date": "2026-12-25",
    "time": "18:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "quad",
+   "title": "Fjord",
+   "date": "2026-12-25",
+   "time": "18:20",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7285,6 +7199,16 @@
    "runtime": 140,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial-in-35mm",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Club Kid",
+   "date": "2026-12-25",
+   "time": "18:45",
+   "url": "https://www.bam.org/film/2026/club-kid",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7344,6 +7268,16 @@
    "genreMovieId": "953"
   },
   {
+   "venue": "bam",
+   "title": "All of a Sudden",
+   "date": "2026-12-25",
+   "time": "19:15",
+   "url": "https://www.bam.org/film/2026/all-of-a-sudden",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "mg",
    "title": "Batman Returns",
    "date": "2026-12-25",
@@ -7377,6 +7311,16 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "bam",
+   "title": "Dune: Part Three",
+   "date": "2026-12-25",
+   "time": "19:30",
+   "url": "https://www.bam.org/film/2026/dune-part-three",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "ARTIFICIAL",
    "date": "2026-12-25",
@@ -7386,6 +7330,15 @@
    "runtime": 140,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "quad",
+   "title": "Minotaur",
+   "date": "2026-12-25",
+   "time": "20:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7423,6 +7376,16 @@
    "date": "2026-12-25",
    "time": "21:10",
    "url": "https://www.bam.org/film/2026/tender-loving-care",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Club Kid",
+   "date": "2026-12-25",
+   "time": "21:15",
+   "url": "https://www.bam.org/film/2026/club-kid",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7634,11 +7597,50 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "quad",
+   "title": "Minotaur",
+   "date": "2026-12-26",
+   "time": "12:55",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "All of a Sudden",
+   "date": "2026-12-26",
+   "time": "13:00",
+   "url": "https://www.bam.org/film/2026/all-of-a-sudden",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Dune: Part Three",
+   "date": "2026-12-26",
+   "time": "13:00",
+   "url": "https://www.bam.org/film/2026/dune-part-three",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "Tender Loving Care",
    "date": "2026-12-26",
    "time": "13:10",
    "url": "https://www.bam.org/film/2026/tender-loving-care",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-26",
+   "time": "13:15",
+   "url": "https://www.bam.org/film/2026/wild-horse-nine",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7789,6 +7791,26 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "bam",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-26",
+   "time": "16:15",
+   "url": "https://www.bam.org/film/2026/wild-horse-nine",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Dune: Part Three",
+   "date": "2026-12-26",
+   "time": "16:20",
+   "url": "https://www.bam.org/film/2026/dune-part-three",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "THE DEBUT in 35MM",
    "date": "2026-12-26",
@@ -7808,6 +7830,16 @@
    "date": "2026-12-26",
    "time": "16:30",
    "url": "https://www.bam.org/film/2026/the-debut",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Elsinore",
+   "date": "2026-12-26",
+   "time": "16:50",
+   "url": "https://www.bam.org/film/2026/elsinore",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7872,6 +7904,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "quad",
+   "title": "Minotaur",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhp",
    "title": "Avengers: Doomsday",
    "date": "2026-12-26",
@@ -7885,6 +7926,15 @@
    "title": "Club Kid",
    "date": "2026-12-26",
    "time": "18:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "quad",
+   "title": "Fjord",
+   "date": "2026-12-26",
+   "time": "18:20",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7933,6 +7983,16 @@
   },
   {
    "venue": "bam",
+   "title": "Club Kid",
+   "date": "2026-12-26",
+   "time": "18:45",
+   "url": "https://www.bam.org/film/2026/club-kid",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
    "title": "Werwulf",
    "date": "2026-12-26",
    "time": "18:50",
@@ -7966,6 +8026,26 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "bam",
+   "title": "All of a Sudden",
+   "date": "2026-12-26",
+   "time": "19:15",
+   "url": "https://www.bam.org/film/2026/all-of-a-sudden",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Dune: Part Three",
+   "date": "2026-12-26",
+   "time": "19:30",
+   "url": "https://www.bam.org/film/2026/dune-part-three",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "ARTIFICIAL",
    "date": "2026-12-26",
@@ -7975,6 +8055,15 @@
    "runtime": 140,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "quad",
+   "title": "Minotaur",
+   "date": "2026-12-26",
+   "time": "20:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8002,6 +8091,16 @@
    "title": "Dune: Part Three",
    "date": "2026-12-26",
    "time": "21:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Club Kid",
+   "date": "2026-12-26",
+   "time": "21:15",
+   "url": "https://www.bam.org/film/2026/club-kid",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8161,6 +8260,26 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "bam",
+   "title": "All of a Sudden",
+   "date": "2026-12-27",
+   "time": "13:00",
+   "url": "https://www.bam.org/film/2026/all-of-a-sudden",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Dune: Part Three",
+   "date": "2026-12-27",
+   "time": "13:00",
+   "url": "https://www.bam.org/film/2026/dune-part-three",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "roxy",
    "title": "Amadeus (4K Restoration)",
    "date": "2026-12-27",
@@ -8178,6 +8297,16 @@
    "date": "2026-12-27",
    "time": "13:10",
    "url": "https://www.bam.org/film/2026/tender-loving-care",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-27",
+   "time": "13:15",
+   "url": "https://www.bam.org/film/2026/wild-horse-nine",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8339,6 +8468,16 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "bam",
+   "title": "Wild Horse Nine",
+   "date": "2026-12-27",
+   "time": "16:15",
+   "url": "https://www.bam.org/film/2026/wild-horse-nine",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "roxy",
    "title": "Leonora in the Morning Light + Q&A",
    "date": "2026-12-27",
@@ -8355,6 +8494,16 @@
    ],
    "genreSource": "tmdb",
    "tmdbId": 1207627
+  },
+  {
+   "venue": "bam",
+   "title": "Dune: Part Three",
+   "date": "2026-12-27",
+   "time": "16:20",
+   "url": "https://www.bam.org/film/2026/dune-part-three",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "angelika",
@@ -8376,6 +8525,16 @@
    "date": "2026-12-27",
    "time": "16:30",
    "url": "https://www.bam.org/film/2026/the-debut",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Elsinore",
+   "date": "2026-12-27",
+   "time": "16:50",
+   "url": "https://www.bam.org/film/2026/elsinore",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8512,6 +8671,16 @@
   },
   {
    "venue": "bam",
+   "title": "Club Kid",
+   "date": "2026-12-27",
+   "time": "18:45",
+   "url": "https://www.bam.org/film/2026/club-kid",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
    "title": "Werwulf",
    "date": "2026-12-27",
    "time": "18:50",
@@ -8557,6 +8726,26 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "bam",
+   "title": "All of a Sudden",
+   "date": "2026-12-27",
+   "time": "19:15",
+   "url": "https://www.bam.org/film/2026/all-of-a-sudden",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Dune: Part Three",
+   "date": "2026-12-27",
+   "time": "19:30",
+   "url": "https://www.bam.org/film/2026/dune-part-three",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "ARTIFICIAL",
    "date": "2026-12-27",
@@ -8593,6 +8782,16 @@
    "title": "Dune: Part Three",
    "date": "2026-12-27",
    "time": "21:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "bam",
+   "title": "Club Kid",
+   "date": "2026-12-27",
+   "time": "21:15",
+   "url": "https://www.bam.org/film/2026/club-kid",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
