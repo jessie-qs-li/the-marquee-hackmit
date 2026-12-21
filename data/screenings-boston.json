@@ -2,7 +2,7 @@
  "city": "boston",
  "genreCoverage": {
   "total": 29,
-  "classified": 8,
+  "classified": 9,
   "unresolved": [
    {
     "key": "avengersdoomsday|",
@@ -71,12 +71,6 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "itsawonderfullifebenefitscreening|",
-    "title": "It's a Wonderful Life Benefit Screening",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "possiblelove|",
     "title": "Possible Love",
     "year": null,
@@ -134,7 +128,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-21T00:29:36.090Z",
+ "fetchedAt": "2026-12-21T10:52:47.468Z",
  "week": [
   "2026-12-21",
   "2026-12-22",
@@ -212,14 +206,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 21,
-   "ms": 2872
+   "ms": 2775
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 102,
-   "ms": 3232
+   "ms": 7956
   },
   {
    "id": "somerville",
@@ -234,14 +228,14 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 71,
-   "ms": 640
+   "ms": 809
   },
   {
    "id": "hfa",
    "name": "Harvard Film Archive",
    "ok": false,
    "count": 0,
-   "error": "parsed 0 showtimes — the page layout probably changed"
+   "error": "fetch failed"
   },
   {
    "id": "mfa",
@@ -548,10 +542,18 @@
    "time": "19:30",
    "url": "https://brattlefilm.org/showtimes/its-a-wonderful-life-benefit-screening-12-21-26-730-pm/",
    "filmUrl": "https://brattlefilm.org/movies/its-a-wonderful-life-benefit/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "drama",
+    "family",
+    "scifi"
+   ],
+   "year": 1946,
+   "sourceGenres": [
+    "Drama",
+    "Family",
+    "Fantasy"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
