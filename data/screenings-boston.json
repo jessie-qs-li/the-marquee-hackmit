@@ -152,7 +152,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-23T10:25:34.133Z",
+ "fetchedAt": "2026-12-23T19:07:44.027Z",
  "week": [
   "2026-12-23",
   "2026-12-24",
@@ -230,14 +230,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 24,
-   "ms": 2137
+   "ms": 3199
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 186,
-   "ms": 5661
+   "ms": 5915
   },
   {
    "id": "somerville",
@@ -252,14 +252,14 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 159,
-   "ms": 741
+   "ms": 926
   },
   {
    "id": "hfa",
    "name": "Harvard Film Archive",
    "ok": false,
    "count": 0,
-   "error": "fetch failed"
+   "error": "parsed 0 showtimes — the page layout probably changed"
   },
   {
    "id": "mfa",
@@ -495,18 +495,21 @@
    "filmUrl": "https://brattlefilm.org/movies/the-nightmare-before-christmas/",
    "genres": [
     "family",
-    "scifi",
-    "comedy"
+    "scifi"
    ],
-   "year": null,
+   "year": 1993,
    "sourceGenres": [
     "Animation",
-    "Children",
+    "Family",
     "Fantasy",
-    "Musical"
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Animation",
+    "Family",
+    "Fantasy"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "551"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -589,18 +592,21 @@
    "filmUrl": "https://brattlefilm.org/movies/the-nightmare-before-christmas/",
    "genres": [
     "family",
-    "scifi",
-    "comedy"
+    "scifi"
    ],
-   "year": null,
+   "year": 1993,
    "sourceGenres": [
     "Animation",
-    "Children",
+    "Family",
     "Fantasy",
-    "Musical"
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Animation",
+    "Family",
+    "Fantasy"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "551"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -685,18 +691,21 @@
    "filmUrl": "https://brattlefilm.org/movies/the-nightmare-before-christmas/",
    "genres": [
     "family",
-    "scifi",
-    "comedy"
+    "scifi"
    ],
-   "year": null,
+   "year": 1993,
    "sourceGenres": [
     "Animation",
-    "Children",
+    "Family",
     "Fantasy",
-    "Musical"
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Animation",
+    "Family",
+    "Fantasy"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "551"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
