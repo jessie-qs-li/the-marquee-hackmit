@@ -1,27 +1,9 @@
 {
  "city": "nyc",
  "genreCoverage": {
-  "total": 99,
+  "total": 98,
   "classified": 34,
   "unresolved": [
-   {
-    "key": "debut|",
-    "title": "THE DEBUT in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "wildhorsenine|",
-    "title": "WILD HORSE NINE",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clubkid|",
-    "title": "CLUB KID in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
    {
     "key": "rose|",
     "title": "Rose",
@@ -37,12 +19,6 @@
    {
     "key": "letskeepthisconversationtoaminimum|",
     "title": "Let's Keep This Conversation to a Minimum",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clarissa|",
-    "title": "CLARISSA",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -73,6 +49,12 @@
    {
     "key": "allofasudden|",
     "title": "ALL OF A SUDDEN",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "debut|",
+    "title": "The Debut",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -175,6 +157,18 @@
    {
     "key": "youcanseeeverything|",
     "title": "You Can See Everything",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "wildhorsenine|",
+    "title": "WILD HORSE NINE",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "clubkid|",
+    "title": "CLUB KID in 35MM",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -398,7 +392,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-24T10:39:37.843Z",
+ "fetchedAt": "2026-12-24T18:55:47.232Z",
  "week": [
   "2026-12-24",
   "2026-12-25",
@@ -616,7 +610,7 @@
    "name": "Film Forum",
    "ok": true,
    "count": 113,
-   "ms": 362
+   "ms": 682
   },
   {
    "id": "mg",
@@ -625,14 +619,14 @@
    "count": 0,
    "error": "HTTP 403 on GET /nyc/",
    "carried": 72,
-   "carriedFrom": "2026-12-24T01:33:38.627Z"
+   "carriedFrom": "2026-12-24T10:39:37.843Z"
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
    "count": 185,
-   "ms": 140
+   "ms": 191
   },
   {
    "id": "afa",
@@ -646,7 +640,7 @@
    "name": "Quad Cinema",
    "ok": true,
    "count": 101,
-   "ms": 191
+   "ms": 365
   },
   {
    "id": "cv",
@@ -660,14 +654,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 9,
-   "ms": 79
+   "ms": 318
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
-   "count": 192,
-   "ms": 4749
+   "count": 183,
+   "ms": 2795
   },
   {
    "id": "paris",
@@ -697,21 +691,21 @@
    "name": "BAM Rose Cinemas",
    "ok": true,
    "count": 148,
-   "ms": 103
+   "ms": 402
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
    "count": 63,
-   "ms": 7358
+   "ms": 8922
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
    "count": 154,
-   "ms": 8935
+   "ms": 12325
   },
   {
    "id": "spec",
@@ -726,7 +720,7 @@
    "name": "Syndicated",
    "ok": true,
    "count": 8,
-   "ms": 1748
+   "ms": 1986
   },
   {
    "id": "momi",
@@ -742,7 +736,7 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 102
+   "ms": 370
   },
   {
    "id": "kew",
@@ -758,53 +752,11 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 1754
+   "ms": 2299
   }
  ],
  "notices": {},
  "screenings": [
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-24",
-   "time": "10:10",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-24",
-   "time": "10:15",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLUB KID in 35MM",
-   "date": "2026-12-24",
-   "time": "10:20",
-   "fmt": "35mm",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
   {
    "venue": "ifc",
    "title": "It's a Wonderful Life",
@@ -870,20 +822,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "CLARISSA",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "fmt": "Standard",
-   "director": "Arie and Chuko",
-   "runtime": 125,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "mg",
    "title": "Beauty and the Beast",
    "date": "2026-12-24",
@@ -931,20 +869,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "4519"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-24",
-   "time": "11:20",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "ifc",
@@ -1040,38 +964,10 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-24",
-   "time": "12:45",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhp",
    "title": "Jumanji: Open World",
    "date": "2026-12-24",
    "time": "12:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-24",
-   "time": "12:50",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1090,20 +986,6 @@
    "title": "Magic Hour",
    "date": "2026-12-24",
    "time": "12:55",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLARISSA",
-   "date": "2026-12-24",
-   "time": "13:00",
-   "fmt": "Open Captions",
-   "director": "Arie and Chuko",
-   "runtime": 125,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/clarissa",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1155,20 +1037,6 @@
    "title": "Minotaur",
    "date": "2026-12-24",
    "time": "13:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLUB KID in 35MM",
-   "date": "2026-12-24",
-   "time": "13:05",
-   "fmt": "35mm",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid-in-35mm",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
