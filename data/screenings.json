@@ -1,24 +1,12 @@
 {
  "city": "nyc",
  "genreCoverage": {
-  "total": 93,
-  "classified": 34,
+  "total": 91,
+  "classified": 33,
   "unresolved": [
-   {
-    "key": "debut|",
-    "title": "THE DEBUT",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
    {
     "key": "coward|",
     "title": "Coward",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "artificial|",
-    "title": "ARTIFICIAL",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -35,6 +23,12 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "debut|",
+    "title": "The Debut",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "avengersdoomsday|",
     "title": "Avengers: Doomsday",
     "year": null,
@@ -43,12 +37,6 @@
    {
     "key": "werwulf|",
     "title": "Werwulf",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "wildhorsenine|",
-    "title": "WILD HORSE NINE",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -74,12 +62,6 @@
     "key": "allofasudden|",
     "title": "ALL OF A SUDDEN",
     "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "rexadinosaursstoryeasyreaderversion|1993",
-    "title": "Rex: A Dinosaur's Story [Easy Reader Version]",
-    "year": 1993,
     "reason": "not in catalogue or ambiguous title"
    },
    {
@@ -119,14 +101,20 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "wildhorsenine|",
+    "title": "Wild Horse Nine",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "minotaur|",
     "title": "Minotaur",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "clubkid|",
-    "title": "CLUB KID",
+    "key": "artificial|",
+    "title": "ARTIFICIAL",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -175,6 +163,12 @@
    {
     "key": "josephine|",
     "title": "Josephine",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "clubkid|",
+    "title": "Club Kid",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -362,7 +356,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-25T10:47:08.933Z",
+ "fetchedAt": "2026-12-25T18:49:38.513Z",
  "week": [
   "2026-12-25",
   "2026-12-26",
@@ -580,23 +574,21 @@
    "name": "Film Forum",
    "ok": true,
    "count": 115,
-   "ms": 577
+   "ms": 578
   },
   {
    "id": "mg",
    "name": "Metrograph",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403 on GET /nyc/",
-   "carried": 72,
-   "carriedFrom": "2026-12-25T01:26:24.252Z"
+   "ok": true,
+   "count": 68,
+   "ms": 126
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
    "count": 183,
-   "ms": 214
+   "ms": 285
   },
   {
    "id": "afa",
@@ -610,7 +602,7 @@
    "name": "Quad Cinema",
    "ok": true,
    "count": 102,
-   "ms": 369
+   "ms": 276
   },
   {
    "id": "cv",
@@ -624,14 +616,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 9,
-   "ms": 359
+   "ms": 240
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
-   "count": 195,
-   "ms": 2259
+   "count": 187,
+   "ms": 2044
   },
   {
    "id": "paris",
@@ -661,21 +653,21 @@
    "name": "BAM Rose Cinemas",
    "ok": true,
    "count": 150,
-   "ms": 525
+   "ms": 430
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
    "count": 84,
-   "ms": 4885
+   "ms": 8328
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
    "count": 203,
-   "ms": 7898
+   "ms": 9348
   },
   {
    "id": "spec",
@@ -690,7 +682,7 @@
    "name": "Syndicated",
    "ok": true,
    "count": 10,
-   "ms": 1783
+   "ms": 1611
   },
   {
    "id": "momi",
@@ -706,7 +698,7 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 201
+   "ms": 429
   },
   {
    "id": "kew",
@@ -722,25 +714,11 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 1375
+   "ms": 896
   }
  ],
  "notices": {},
  "screenings": [
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-25",
-   "time": "10:00",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
   {
    "venue": "ifc",
    "title": "It's a Wonderful Life",
@@ -771,34 +749,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-25",
-   "time": "10:45",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "ARTIFICIAL",
-   "date": "2026-12-25",
-   "time": "10:50",
-   "fmt": "Standard",
-   "director": "Luca Guadagnino",
-   "runtime": 140,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "Rose",
    "date": "2026-12-25",
@@ -815,50 +765,6 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
-  },
-  {
-   "venue": "mg",
-   "title": "The Muppet Christmas Carol",
-   "date": "2026-12-25",
-   "time": "11:00",
-   "fmt": "35mm",
-   "year": 1992,
-   "runtime": 85,
-   "director": "Brian Henson",
-   "genres": [
-    "family",
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Children",
-    "Comedy",
-    "Musical"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "2083"
-  },
-  {
-   "venue": "mg",
-   "title": "The Land Before Time",
-   "date": "2026-12-25",
-   "time": "11:00",
-   "fmt": "DCP",
-   "year": 1988,
-   "runtime": 69,
-   "director": "Don Bluth",
-   "genres": [
-    "adventure",
-    "family",
-    "scifi"
-   ],
-   "sourceGenres": [
-    "Adventure",
-    "Animation",
-    "Children",
-    "Fantasy"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "4519"
   },
   {
    "venue": "nhp",
@@ -879,38 +785,10 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-25",
-   "time": "11:15",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhp",
    "title": "Werwulf",
    "date": "2026-12-25",
    "time": "11:25",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-25",
-   "time": "11:30",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -957,47 +835,6 @@
    "title": "Avengers: Doomsday",
    "date": "2026-12-25",
    "time": "12:20",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-25",
-   "time": "12:30",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "mg",
-   "title": "Rex: A Dinosaur's Story [Easy Reader Version]",
-   "date": "2026-12-25",
-   "time": "12:30",
-   "fmt": "DCP",
-   "year": 1993,
-   "runtime": 106,
-   "director": "Haruki Kadokawa",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "ARTIFICIAL in 35MM",
-   "date": "2026-12-25",
-   "time": "12:35",
-   "fmt": "35mm",
-   "director": "Luca Guadagnino",
-   "runtime": 140,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial-in-35mm",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1057,29 +894,6 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
-  },
-  {
-   "venue": "mg",
-   "title": "My Neighbor Totoro",
-   "date": "2026-12-25",
-   "time": "12:50",
-   "fmt": "DCP",
-   "year": 1988,
-   "runtime": 86,
-   "director": "Hayao Miyazaki",
-   "genres": [
-    "family",
-    "drama",
-    "scifi"
-   ],
-   "sourceGenres": [
-    "Animation",
-    "Children",
-    "Drama",
-    "Fantasy"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "5971"
   },
   {
    "venue": "quad",
@@ -1214,20 +1028,6 @@
    "genreMovieId": "953"
   },
   {
-   "venue": "angelika",
-   "title": "CLUB KID",
-   "date": "2026-12-25",
-   "time": "13:30",
-   "fmt": "Standard",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "bam",
    "title": "The Debut",
    "date": "2026-12-25",
@@ -1277,7 +1077,7 @@
    "fmt": "Standard",
    "director": "Luca Guadagnino",
    "runtime": 140,
-   "note": "",
+   "note": "Sold out",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial",
    "genres": [],
    "sourceGenres": [],
@@ -1291,7 +1091,7 @@
    "fmt": "Standard",
    "director": "Jesse Eisenberg",
    "runtime": 105,
-   "note": "",
+   "note": "Sold out",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
    "genres": [],
    "sourceGenres": [],
@@ -1488,7 +1288,7 @@
    "fmt": "35mm",
    "director": "Luca Guadagnino",
    "runtime": 140,
-   "note": "Sold out",
+   "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial-in-35mm",
    "genres": [],
    "sourceGenres": [],
@@ -1617,7 +1417,7 @@
    "fmt": "35mm",
    "director": "Jesse Eisenberg",
    "runtime": 105,
-   "note": "",
+   "note": "Sold out",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
    "genres": [],
    "sourceGenres": [],
@@ -1936,7 +1736,7 @@
    "fmt": "35mm",
    "director": "Luca Guadagnino",
    "runtime": 140,
-   "note": "",
+   "note": "Sold out",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial-in-35mm",
    "genres": [],
    "sourceGenres": [],
@@ -4268,14 +4068,14 @@
   },
   {
    "venue": "angelika",
-   "title": "THE DEBUT",
+   "title": "WILD HORSE NINE",
    "date": "2026-12-26",
    "time": "22:15",
    "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
+   "director": "Martin McDonagh",
+   "runtime": 118,
    "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
+   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
