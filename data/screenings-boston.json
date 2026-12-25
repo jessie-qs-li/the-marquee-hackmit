@@ -2,7 +2,7 @@
  "city": "boston",
  "genreCoverage": {
   "total": 32,
-  "classified": 11,
+  "classified": 13,
   "unresolved": [
    {
     "key": "werwulf|",
@@ -71,20 +71,8 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "spiritedawaysubtitled|",
-    "title": "Spirited Away (subtitled)",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "minotaur|",
     "title": "Minotaur (2026)",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "aliceinwonderland|",
-    "title": "Alice in Wonderland",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -134,7 +122,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-25T01:26:37.215Z",
+ "fetchedAt": "2026-12-25T10:47:19.209Z",
  "week": [
   "2026-12-25",
   "2026-12-26",
@@ -212,14 +200,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 28,
-   "ms": 3082
+   "ms": 2657
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 190,
-   "ms": 8833
+   "ms": 6355
   },
   {
    "id": "somerville",
@@ -234,7 +222,7 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 163,
-   "ms": 633
+   "ms": 834
   },
   {
    "id": "hfa",
@@ -472,10 +460,20 @@
    "time": "15:15",
    "url": "https://brattlefilm.org/purchase/1752717/",
    "filmUrl": "https://brattlefilm.org/movies/spirited-away-subtitled/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "family",
+    "scifi"
+   ],
+   "year": 2001,
+   "sourceGenres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -589,10 +587,23 @@
    "time": "18:00",
    "url": "https://brattlefilm.org/purchase/1752718/",
    "filmUrl": "https://brattlefilm.org/movies/alice-in-wonderland/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "adventure",
+    "family",
+    "scifi"
+   ],
+   "year": 1951,
+   "sourceGenres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -737,10 +748,20 @@
    "time": "19:45",
    "url": "https://brattlefilm.org/purchase/1752719/",
    "filmUrl": "https://brattlefilm.org/movies/spirited-away-subtitled/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "family",
+    "scifi"
+   ],
+   "year": 2001,
+   "sourceGenres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -978,10 +999,23 @@
    "time": "12:00",
    "url": "https://brattlefilm.org/purchase/1752720/",
    "filmUrl": "https://brattlefilm.org/movies/alice-in-wonderland/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "adventure",
+    "family",
+    "scifi"
+   ],
+   "year": 1951,
+   "sourceGenres": [
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Adventure",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
