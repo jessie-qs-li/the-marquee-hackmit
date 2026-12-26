@@ -2,7 +2,7 @@
  "city": "boston",
  "genreCoverage": {
   "total": 36,
-  "classified": 17,
+  "classified": 14,
   "unresolved": [
    {
     "key": "behemoth|",
@@ -47,8 +47,20 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "aliceinwonderland|",
+    "title": "Alice in Wonderland",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "jumanjiopenworld|",
     "title": "Jumanji: Open World",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "spiritedawaydubbed|",
+    "title": "Spirited Away (dubbed)",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -73,6 +85,12 @@
    {
     "key": "minotaur|",
     "title": "Minotaur (2026)",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "adventuresofprinceachmed|",
+    "title": "The Adventures of Prince Achmed",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -122,7 +140,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-26T10:17:05.955Z",
+ "fetchedAt": "2026-12-26T17:45:33.320Z",
  "week": [
   "2026-12-26",
   "2026-12-27",
@@ -200,14 +218,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 30,
-   "ms": 2546
+   "ms": 4724
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 162,
-   "ms": 6956
+   "ms": 6387
   },
   {
    "id": "somerville",
@@ -222,14 +240,14 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 135,
-   "ms": 726
+   "ms": 774
   },
   {
    "id": "hfa",
    "name": "Harvard Film Archive",
    "ok": false,
    "count": 0,
-   "error": "parsed 0 showtimes — the page layout probably changed"
+   "error": "fetch failed"
   },
   {
    "id": "mfa",
@@ -342,19 +360,10 @@
    "time": "12:00",
    "url": "https://brattlefilm.org/purchase/1752720/",
    "filmUrl": "https://brattlefilm.org/movies/alice-in-wonderland/",
-   "genres": [
-    "adventure",
-    "family",
-    "scifi"
-   ],
-   "year": 1951,
-   "sourceGenres": [
-    "Adventure",
-    "Animation",
-    "Family",
-    "Fantasy"
-   ],
-   "genreSource": "venue"
+   "genres": [],
+   "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "kendall",
@@ -424,17 +433,10 @@
    "time": "13:45",
    "url": "https://brattlefilm.org/purchase/1752721/",
    "filmUrl": "https://brattlefilm.org/movies/spirited-away-dubbed/",
-   "genres": [
-    "family",
-    "scifi"
-   ],
-   "year": 2001,
-   "sourceGenres": [
-    "Animation",
-    "Family",
-    "Fantasy"
-   ],
-   "genreSource": "venue"
+   "genres": [],
+   "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "coolidge",
@@ -592,21 +594,16 @@
    "filmUrl": "https://brattlefilm.org/movies/sleeping-beauty/",
    "genres": [
     "family",
-    "scifi",
-    "romance"
+    "comedy"
    ],
-   "year": 1959,
+   "year": null,
    "sourceGenres": [
     "Animation",
-    "Family",
-    "Fantasy",
-    "Romance",
-    "Animation",
-    "Family",
-    "Fantasy",
-    "Romance"
+    "Children",
+    "Musical"
    ],
-   "genreSource": "venue"
+   "genreSource": "movies.csv",
+   "genreMovieId": "2096"
   },
   {
    "venue": "coolidge",
@@ -657,24 +654,10 @@
    "time": "18:15",
    "url": "https://brattlefilm.org/purchase/1752723/",
    "filmUrl": "https://brattlefilm.org/movies/the-adventures-of-prince-achmed/",
-   "genres": [
-    "adventure",
-    "family",
-    "scifi",
-    "romance"
-   ],
-   "year": 1926,
-   "sourceGenres": [
-    "Adventure",
-    "Animation",
-    "Fantasy",
-    "Romance",
-    "Adventure",
-    "Animation",
-    "Fantasy",
-    "Romance"
-   ],
-   "genreSource": "venue"
+   "genres": [],
+   "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "coolidge",
@@ -801,21 +784,16 @@
    "filmUrl": "https://brattlefilm.org/movies/sleeping-beauty/",
    "genres": [
     "family",
-    "scifi",
-    "romance"
+    "comedy"
    ],
-   "year": 1959,
+   "year": null,
    "sourceGenres": [
     "Animation",
-    "Family",
-    "Fantasy",
-    "Romance",
-    "Animation",
-    "Family",
-    "Fantasy",
-    "Romance"
+    "Children",
+    "Musical"
    ],
-   "genreSource": "venue"
+   "genreSource": "movies.csv",
+   "genreMovieId": "2096"
   },
   {
    "venue": "kendall",
@@ -1053,24 +1031,10 @@
    "time": "12:00",
    "url": "https://brattlefilm.org/purchase/1752725/",
    "filmUrl": "https://brattlefilm.org/movies/the-adventures-of-prince-achmed/",
-   "genres": [
-    "adventure",
-    "family",
-    "scifi",
-    "romance"
-   ],
-   "year": 1926,
-   "sourceGenres": [
-    "Adventure",
-    "Animation",
-    "Fantasy",
-    "Romance",
-    "Adventure",
-    "Animation",
-    "Fantasy",
-    "Romance"
-   ],
-   "genreSource": "venue"
+   "genres": [],
+   "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "kendall",
