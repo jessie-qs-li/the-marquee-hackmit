@@ -1,7 +1,7 @@
 {
  "city": "nyc",
  "genreCoverage": {
-  "total": 94,
+  "total": 95,
   "classified": 33,
   "unresolved": [
    {
@@ -369,12 +369,18 @@
     "title": "Cabaret Boys + Q&A",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "bladerunnerthefinalcut|1982",
+    "title": "Blade Runner: The Final Cut",
+    "year": 1982,
+    "reason": "not in catalogue or ambiguous title"
    }
   ],
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-27T05:58:51.925Z",
+ "fetchedAt": "2026-12-27T13:36:09.999Z",
  "week": [
   "2026-12-27",
   "2026-12-28",
@@ -592,37 +598,35 @@
    "name": "Film Forum",
    "ok": true,
    "count": 115,
-   "ms": 628
+   "ms": 397
   },
   {
    "id": "mg",
    "name": "Metrograph",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403 on GET /nyc/",
-   "carried": 61,
-   "carriedFrom": "2026-12-26T22:01:42.055Z"
+   "ok": true,
+   "count": 72,
+   "ms": 99
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
    "count": 135,
-   "ms": 348
+   "ms": 379
   },
   {
    "id": "afa",
    "name": "Anthology Film Archives",
    "ok": true,
    "count": 3,
-   "ms": 530
+   "ms": 305
   },
   {
    "id": "quad",
    "name": "Quad Cinema",
    "ok": true,
    "count": 70,
-   "ms": 328
+   "ms": 166
   },
   {
    "id": "cv",
@@ -636,14 +640,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 13,
-   "ms": 338
+   "ms": 99
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
    "count": 157,
-   "ms": 2330
+   "ms": 3690
   },
   {
    "id": "paris",
@@ -673,21 +677,21 @@
    "name": "BAM Rose Cinemas",
    "ok": true,
    "count": 150,
-   "ms": 487
+   "ms": 266
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
    "count": 98,
-   "ms": 6870
+   "ms": 5252
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
-   "count": 196,
-   "ms": 9464
+   "count": 210,
+   "ms": 7791
   },
   {
    "id": "spec",
@@ -702,7 +706,7 @@
    "name": "Syndicated",
    "ok": true,
    "count": 15,
-   "ms": 2064
+   "ms": 1165
   },
   {
    "id": "momi",
@@ -718,7 +722,7 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 217
+   "ms": 185
   },
   {
    "id": "kew",
@@ -734,7 +738,7 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 1321
+   "ms": 1371
   }
  ],
  "notices": {},
@@ -1930,6 +1934,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-27",
+   "time": "17:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "La Gradiva",
    "date": "2026-12-27",
@@ -2302,6 +2315,15 @@
    "date": "2026-12-27",
    "time": "20:00",
    "note": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-27",
+   "time": "20:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3669,6 +3691,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-28",
+   "time": "17:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "La Gradiva",
    "date": "2026-12-28",
@@ -4048,6 +4079,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-28",
+   "time": "20:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "ARTIFICIAL",
    "date": "2026-12-28",
@@ -4260,6 +4300,24 @@
   },
   {
    "venue": "mg",
+   "title": "Metropolitan",
+   "date": "2026-12-28",
+   "time": "21:45",
+   "fmt": "DCP",
+   "year": 1990,
+   "runtime": 98,
+   "director": "Whit Stillman",
+   "genres": [
+    "comedy"
+   ],
+   "sourceGenres": [
+    "Comedy"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "1966"
+  },
+  {
+   "venue": "mg",
    "title": "Thief",
    "date": "2026-12-28",
    "time": "21:45",
@@ -4278,24 +4336,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "5867"
-  },
-  {
-   "venue": "mg",
-   "title": "Metropolitan",
-   "date": "2026-12-28",
-   "time": "21:45",
-   "fmt": "DCP",
-   "year": 1990,
-   "runtime": 98,
-   "director": "Whit Stillman",
-   "genres": [
-    "comedy"
-   ],
-   "sourceGenres": [
-    "Comedy"
-   ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "1966"
   },
   {
    "venue": "nhp",
@@ -5474,6 +5514,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-29",
+   "time": "17:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "La Gradiva",
    "date": "2026-12-29",
@@ -5846,6 +5895,15 @@
    "date": "2026-12-29",
    "time": "20:00",
    "note": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-29",
+   "time": "20:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -7233,6 +7291,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-30",
+   "time": "17:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "La Gradiva",
    "date": "2026-12-30",
@@ -7605,6 +7672,15 @@
    "date": "2026-12-30",
    "time": "20:00",
    "note": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-30",
+   "time": "20:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9037,6 +9113,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-31",
+   "time": "17:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "La Gradiva",
    "date": "2026-12-31",
@@ -9384,6 +9469,15 @@
    "date": "2026-12-31",
    "time": "20:00",
    "note": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-31",
+   "time": "20:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -10355,6 +10449,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-01",
+   "time": "17:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "FATHERLAND",
    "date": "2027-01-01",
@@ -10629,6 +10732,15 @@
   },
   {
    "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-01",
+   "time": "20:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
    "title": "Avengers: Doomsday",
    "date": "2027-01-01",
    "time": "20:30",
@@ -10838,6 +10950,49 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "mg",
+   "title": "The Land Before Time",
+   "date": "2027-01-02",
+   "time": "11:00",
+   "fmt": "DCP",
+   "year": 1988,
+   "runtime": 69,
+   "director": "Don Bluth",
+   "genres": [
+    "adventure",
+    "family",
+    "scifi"
+   ],
+   "sourceGenres": [
+    "Adventure",
+    "Animation",
+    "Children",
+    "Fantasy"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "4519"
+  },
+  {
+   "venue": "mg",
+   "title": "The Godfather Part II",
+   "date": "2027-01-02",
+   "time": "11:00",
+   "fmt": "4K DCP",
+   "year": 1974,
+   "runtime": 202,
+   "director": "Francis Ford Coppola",
+   "genres": [
+    "thriller",
+    "drama"
+   ],
+   "sourceGenres": [
+    "Crime",
+    "Drama"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "1221"
+  },
+  {
    "venue": "nhp",
    "title": "The Debut",
    "date": "2027-01-02",
@@ -11014,6 +11169,19 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "1280"
+  },
+  {
+   "venue": "mg",
+   "title": "No Home Movie",
+   "date": "2027-01-02",
+   "time": "12:35",
+   "fmt": "DCP",
+   "year": 2015,
+   "runtime": 115,
+   "director": "Chantal Akerman",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
   },
   {
    "venue": "bam",
@@ -11194,6 +11362,24 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "mg",
+   "title": "Boogie Nights",
+   "date": "2027-01-02",
+   "time": "14:50",
+   "fmt": "35mm",
+   "year": 1997,
+   "runtime": 155,
+   "director": "Paul Thomas Anderson",
+   "genres": [
+    "drama"
+   ],
+   "sourceGenres": [
+    "Drama"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "1673"
+  },
+  {
    "venue": "nhp",
    "title": "Avengers: Doomsday",
    "date": "2027-01-02",
@@ -11201,6 +11387,28 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "Stalker",
+   "date": "2027-01-02",
+   "time": "15:00",
+   "fmt": "DCP",
+   "year": 1979,
+   "runtime": 163,
+   "director": "Andrei Tarkovsky",
+   "genres": [
+    "drama",
+    "thriller",
+    "scifi"
+   ],
+   "sourceGenres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "1232"
   },
   {
    "venue": "ff",
@@ -11450,6 +11658,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-02",
+   "time": "17:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "FATHERLAND",
    "date": "2027-01-02",
@@ -11464,6 +11681,19 @@
    "title": "EC: GEORGES MÉLIÈS, PROGRAM #2",
    "date": "2027-01-02",
    "time": "18:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "Climax",
+   "date": "2027-01-02",
+   "time": "18:00",
+   "fmt": "DCP",
+   "year": 2018,
+   "runtime": 97,
+   "director": "Gaspar Noe",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -11485,6 +11715,26 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "Assault on Precinct 13",
+   "date": "2027-01-02",
+   "time": "18:15",
+   "fmt": "DCP",
+   "year": 1976,
+   "runtime": 91,
+   "director": "John Carpenter",
+   "genres": [
+    "action",
+    "thriller"
+   ],
+   "sourceGenres": [
+    "Action",
+    "Thriller"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "3726"
   },
   {
    "venue": "nhp",
@@ -11723,6 +11973,49 @@
   },
   {
    "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-02",
+   "time": "20:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "Phantom Thread [35mm]",
+   "date": "2027-01-02",
+   "time": "20:10",
+   "fmt": "35mm",
+   "year": 2017,
+   "runtime": 130,
+   "director": "Paul Thomas Anderson",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "Die Hard With A Vengeance",
+   "date": "2027-01-02",
+   "time": "20:15",
+   "fmt": "DCP",
+   "year": 1995,
+   "runtime": 128,
+   "director": "John McTiernan",
+   "genres": [
+    "action",
+    "thriller"
+   ],
+   "sourceGenres": [
+    "Action",
+    "Crime",
+    "Thriller"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "165"
+  },
+  {
+   "venue": "nhp",
    "title": "Avengers: Doomsday",
    "date": "2027-01-02",
    "time": "20:30",
@@ -11908,6 +12201,32 @@
    "title": "The Debut",
    "date": "2027-01-02",
    "time": "22:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "Blade Runner: The Final Cut",
+   "date": "2027-01-02",
+   "time": "22:50",
+   "fmt": "35mm",
+   "year": 1982,
+   "runtime": 117,
+   "director": "Ridley Scott",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "Millennium Mambo",
+   "date": "2027-01-02",
+   "time": "23:00",
+   "fmt": "DCP",
+   "year": 2001,
+   "runtime": 107,
+   "director": "Hou Hsiao-hsien",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"

@@ -2,7 +2,7 @@
  "city": "boston",
  "genreCoverage": {
   "total": 35,
-  "classified": 14,
+  "classified": 15,
   "unresolved": [
    {
     "key": "behemoth|",
@@ -71,12 +71,6 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "snowqueen|",
-    "title": "The Snow Queen",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "minotaur|",
     "title": "Minotaur (2026)",
     "year": null,
@@ -134,7 +128,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-27T05:59:00.660Z",
+ "fetchedAt": "2026-12-27T13:36:16.025Z",
  "week": [
   "2026-12-27",
   "2026-12-28",
@@ -212,14 +206,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 29,
-   "ms": 3122
+   "ms": 2303
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 135,
-   "ms": 4460
+   "ms": 2581
   },
   {
    "id": "somerville",
@@ -234,7 +228,7 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 107,
-   "ms": 783
+   "ms": 601
   },
   {
    "id": "hfa",
@@ -439,20 +433,18 @@
    "filmUrl": "https://brattlefilm.org/movies/snow-white-and-the-seven-dwarfs/",
    "genres": [
     "family",
-    "drama",
-    "scifi",
-    "comedy"
+    "scifi"
    ],
-   "year": null,
+   "year": 1938,
    "sourceGenres": [
     "Animation",
-    "Children",
-    "Drama",
+    "Family",
     "Fantasy",
-    "Musical"
+    "Animation",
+    "Family",
+    "Fantasy"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "594"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -546,10 +538,20 @@
    "time": "15:45",
    "url": "https://brattlefilm.org/purchase/1752727/",
    "filmUrl": "https://brattlefilm.org/movies/the-snow-queen/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "family",
+    "scifi"
+   ],
+   "year": 1957,
+   "sourceGenres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -644,20 +646,18 @@
    "filmUrl": "https://brattlefilm.org/movies/snow-white-and-the-seven-dwarfs/",
    "genres": [
     "family",
-    "drama",
-    "scifi",
-    "comedy"
+    "scifi"
    ],
-   "year": null,
+   "year": 1938,
    "sourceGenres": [
     "Animation",
-    "Children",
-    "Drama",
+    "Family",
     "Fantasy",
-    "Musical"
+    "Animation",
+    "Family",
+    "Fantasy"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "594"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -791,10 +791,20 @@
    "time": "19:30",
    "url": "https://brattlefilm.org/purchase/1752729/",
    "filmUrl": "https://brattlefilm.org/movies/the-snow-queen/",
-   "genres": [],
-   "year": null,
-   "sourceGenres": [],
-   "genreSource": "unclassified"
+   "genres": [
+    "family",
+    "scifi"
+   ],
+   "year": 1957,
+   "sourceGenres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Animation",
+    "Family",
+    "Fantasy"
+   ],
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
