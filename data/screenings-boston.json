@@ -128,7 +128,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-28T01:21:25.184Z",
+ "fetchedAt": "2026-12-28T11:51:03.947Z",
  "week": [
   "2026-12-28",
   "2026-12-29",
@@ -206,14 +206,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 28,
-   "ms": 3276
+   "ms": 2436
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 108,
-   "ms": 3576
+   "ms": 3243
   },
   {
    "id": "somerville",
@@ -228,14 +228,14 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 81,
-   "ms": 791
+   "ms": 746
   },
   {
    "id": "hfa",
    "name": "Harvard Film Archive",
    "ok": false,
    "count": 0,
-   "error": "fetch failed"
+   "error": "parsed 0 showtimes — the page layout probably changed"
   },
   {
    "id": "mfa",
@@ -463,15 +463,18 @@
     "comedy",
     "scifi"
    ],
-   "year": null,
+   "year": 1976,
    "sourceGenres": [
     "Animation",
     "Comedy",
     "Fantasy",
-    "Musical"
+    "Music",
+    "Animation",
+    "Comedy",
+    "Fantasy",
+    "Music"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "7304"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -535,18 +538,15 @@
    "filmUrl": "https://brattlefilm.org/movies/fantasia/",
    "genres": [
     "family",
-    "scifi",
-    "comedy"
+    "scifi"
    ],
-   "year": null,
+   "year": 1940,
    "sourceGenres": [
     "Animation",
-    "Children",
-    "Fantasy",
-    "Musical"
+    "Family",
+    "Fantasy"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "1282"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -686,15 +686,18 @@
     "comedy",
     "scifi"
    ],
-   "year": null,
+   "year": 1976,
    "sourceGenres": [
     "Animation",
     "Comedy",
     "Fantasy",
-    "Musical"
+    "Music",
+    "Animation",
+    "Comedy",
+    "Fantasy",
+    "Music"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "7304"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
