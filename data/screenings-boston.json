@@ -128,7 +128,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-29T07:22:53.550Z",
+ "fetchedAt": "2026-12-29T17:23:45.858Z",
  "week": [
   "2026-12-29",
   "2026-12-30",
@@ -206,14 +206,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 28,
-   "ms": 2481
+   "ms": 2472
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 81,
-   "ms": 2678
+   "ms": 1025
   },
   {
    "id": "somerville",
@@ -228,7 +228,7 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 61,
-   "ms": 663
+   "ms": 621
   },
   {
    "id": "hfa",
@@ -1537,13 +1537,13 @@
     "comedy",
     "thriller"
    ],
-   "year": null,
+   "year": 1934,
    "sourceGenres": [
     "Comedy",
-    "Crime"
+    "Crime",
+    "Mystery"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "950"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -1638,18 +1638,15 @@
    "filmUrl": "https://brattlefilm.org/movies/after-the-thin-man/",
    "genres": [
     "comedy",
-    "thriller",
-    "romance"
+    "thriller"
    ],
-   "year": null,
+   "year": 1936,
    "sourceGenres": [
     "Comedy",
     "Crime",
-    "Mystery",
-    "Romance"
+    "Mystery"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "7834"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -1788,13 +1785,14 @@
     "documentary",
     "comedy"
    ],
-   "year": null,
+   "year": 1984,
    "sourceGenres": [
     "Documentary",
-    "Musical"
+    "Music",
+    "Documentary",
+    "Music"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "2859"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -1943,13 +1941,14 @@
     "documentary",
     "comedy"
    ],
-   "year": null,
+   "year": 1984,
    "sourceGenres": [
     "Documentary",
-    "Musical"
+    "Music",
+    "Documentary",
+    "Music"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "2859"
+   "genreSource": "venue"
   },
   {
    "venue": "brattle",

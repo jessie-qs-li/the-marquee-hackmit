@@ -1,30 +1,12 @@
 {
  "city": "nyc",
  "genreCoverage": {
-  "total": 97,
+  "total": 102,
   "classified": 30,
   "unresolved": [
    {
-    "key": "debut|",
-    "title": "THE DEBUT",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "artificial|",
-    "title": "ARTIFICIAL",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "coward|",
     "title": "Coward",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clubkid|",
-    "title": "CLUB KID",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -37,12 +19,6 @@
    {
     "key": "rose|",
     "title": "Rose",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "wildhorsenine|",
-    "title": "WILD HORSE NINE",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -65,6 +41,12 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "debut|",
+    "title": "THE DEBUT",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "testamentoforpheus|1960",
     "title": "Testament of Orpheus",
     "year": 1960,
@@ -73,6 +55,12 @@
    {
     "key": "magichour|",
     "title": "Magic Hour",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "artificial|",
+    "title": "ARTIFICIAL in 35MM",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -119,8 +107,20 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "wildhorsenine|",
+    "title": "Wild Horse Nine",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "werwulf|",
     "title": "Werwulf",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "clubkid|",
+    "title": "CLUB KID",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -149,20 +149,14 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "avengersdoomsday|",
-    "title": "Avengers: Doomsday",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "accident|",
     "title": "ACCIDENT",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "jumanjiopenworld|",
-    "title": "Jumanji: Open World",
+    "key": "avengersdoomsday|",
+    "title": "Avengers: Doomsday",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -187,6 +181,12 @@
    {
     "key": "elsinore|",
     "title": "Elsinore",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "jumanjiopenworld|",
+    "title": "Jumanji: Open World",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -383,6 +383,24 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "dayhearrives|2012",
+    "title": "The Day He Arrives",
+    "year": 2012,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "dayshereturns|2026",
+    "title": "The Day She Returns",
+    "year": 2026,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "7women|1966",
+    "title": "7 Women",
+    "year": 1966,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "kohlhieselsdaughters|",
     "title": "KOHLHIESEL'S DAUGHTERS",
     "year": null,
@@ -392,6 +410,12 @@
     "key": "ectheadventuresoftheexquisitecorpsepartihugepupilsformerlyknownaskodakghostpoemsparti|",
     "title": "EC: THE ADVENTURES OF THE EXQUISITE CORPSE, PART I: HUGE PUPILS (formerly known as KODAK GHOST POEMS, PART I)",
     "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "rexadinosaursstory|1993",
+    "title": "Rex: A Dinosaur's Story",
+    "year": 1993,
     "reason": "not in catalogue or ambiguous title"
    },
    {
@@ -405,12 +429,18 @@
     "title": "EC: I WAS BORN, BUT…",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "chronovisor|2026",
+    "title": "Chronovisor",
+    "year": 2026,
+    "reason": "not in catalogue or ambiguous title"
    }
   ],
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-29T07:22:47.313Z",
+ "fetchedAt": "2026-12-29T17:23:41.202Z",
  "week": [
   "2026-12-29",
   "2026-12-30",
@@ -628,37 +658,35 @@
    "name": "Film Forum",
    "ok": true,
    "count": 112,
-   "ms": 495
+   "ms": 388
   },
   {
    "id": "mg",
    "name": "Metrograph",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403 on GET /nyc/",
-   "carried": 61,
-   "carriedFrom": "2026-12-28T22:40:46.406Z"
+   "ok": true,
+   "count": 70,
+   "ms": 111
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
    "count": 179,
-   "ms": 410
+   "ms": 197
   },
   {
    "id": "afa",
    "name": "Anthology Film Archives",
    "ok": true,
    "count": 8,
-   "ms": 454
+   "ms": 387
   },
   {
    "id": "quad",
    "name": "Quad Cinema",
    "ok": true,
    "count": 104,
-   "ms": 305
+   "ms": 167
   },
   {
    "id": "cv",
@@ -672,14 +700,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 13,
-   "ms": 247
+   "ms": 105
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
-   "count": 191,
-   "ms": 3072
+   "count": 186,
+   "ms": 3118
   },
   {
    "id": "paris",
@@ -709,21 +737,21 @@
    "name": "BAM Rose Cinemas",
    "ok": true,
    "count": 144,
-   "ms": 328
+   "ms": 170
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
    "count": 42,
-   "ms": 8004
+   "ms": 6423
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
-   "count": 105,
-   "ms": 10462
+   "count": 119,
+   "ms": 8042
   },
   {
    "id": "spec",
@@ -738,7 +766,7 @@
    "name": "Syndicated",
    "ok": true,
    "count": 15,
-   "ms": 1907
+   "ms": 1730
   },
   {
    "id": "momi",
@@ -754,7 +782,7 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 231
+   "ms": 118
   },
   {
    "id": "kew",
@@ -770,58 +798,16 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 1107
+   "ms": 802
   }
  ],
  "notices": {},
  "screenings": [
   {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-29",
-   "time": "10:00",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "ARTIFICIAL",
-   "date": "2026-12-29",
-   "time": "10:30",
-   "fmt": "Standard",
-   "director": "Luca Guadagnino",
-   "runtime": 140,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "Coward",
    "date": "2026-12-29",
    "time": "10:35",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "CLUB KID",
-   "date": "2026-12-29",
-   "time": "10:40",
-   "fmt": "Standard",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -856,34 +842,6 @@
    "title": "Rose",
    "date": "2026-12-29",
    "time": "10:50",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-29",
-   "time": "11:15",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-29",
-   "time": "11:30",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1269,8 +1227,8 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "quad",
-   "title": "The Only Living Pickpocket in New York",
+   "venue": "nhp",
+   "title": "The Debut",
    "date": "2026-12-29",
    "time": "14:45",
    "genres": [],
@@ -1278,10 +1236,10 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
+   "venue": "quad",
+   "title": "The Only Living Pickpocket in New York",
    "date": "2026-12-29",
-   "time": "15:00",
+   "time": "14:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1411,15 +1369,6 @@
    "date": "2026-12-29",
    "time": "16:00",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Jumanji: Open World",
-   "date": "2026-12-29",
-   "time": "16:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1826,6 +1775,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-29",
+   "time": "18:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "quad",
    "title": "Fjord",
    "date": "2026-12-29",
@@ -2036,6 +1994,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-29",
+   "time": "19:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "ACCIDENT",
    "date": "2026-12-29",
@@ -2055,15 +2022,6 @@
    "runtime": 140,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Dune: Part Three",
-   "date": "2026-12-29",
-   "time": "20:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2142,6 +2100,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Jumanji: Open World",
+   "date": "2026-12-29",
+   "time": "21:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhw",
    "title": "Dune: Part Three",
    "date": "2026-12-29",
@@ -2178,6 +2145,15 @@
    "date": "2026-12-29",
    "time": "21:30",
    "url": "https://www.bam.org/film/2026/werwulf",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Dune: Part Three",
+   "date": "2026-12-29",
+   "time": "21:30",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2267,6 +2243,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-29",
+   "time": "21:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "Rose",
    "date": "2026-12-29",
@@ -2322,15 +2307,6 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2026-12-29",
-   "time": "22:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2813,8 +2789,8 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "quad",
-   "title": "The Only Living Pickpocket in New York",
+   "venue": "nhp",
+   "title": "The Debut",
    "date": "2026-12-30",
    "time": "14:45",
    "genres": [],
@@ -2822,10 +2798,10 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
+   "venue": "quad",
+   "title": "The Only Living Pickpocket in New York",
    "date": "2026-12-30",
-   "time": "15:00",
+   "time": "14:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2989,15 +2965,6 @@
    "year": 2019,
    "runtime": 132,
    "director": "Bong Joon Ho",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Jumanji: Open World",
-   "date": "2026-12-30",
-   "time": "16:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3371,6 +3338,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-30",
+   "time": "18:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "quad",
    "title": "Fjord",
    "date": "2026-12-30",
@@ -3581,6 +3557,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-30",
+   "time": "19:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "ACCIDENT",
    "date": "2026-12-30",
@@ -3600,15 +3585,6 @@
    "runtime": 140,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Dune: Part Three",
-   "date": "2026-12-30",
-   "time": "20:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3727,6 +3703,15 @@
    "genreMovieId": "1673"
   },
   {
+   "venue": "nhp",
+   "title": "Jumanji: Open World",
+   "date": "2026-12-30",
+   "time": "21:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhw",
    "title": "Dune: Part Three",
    "date": "2026-12-30",
@@ -3786,6 +3771,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Dune: Part Three",
+   "date": "2026-12-30",
+   "time": "21:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhw",
    "title": "The Debut",
    "date": "2026-12-30",
@@ -3820,6 +3814,15 @@
   {
    "venue": "ifc",
    "title": "The Devils",
+   "date": "2026-12-30",
+   "time": "21:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
    "date": "2026-12-30",
    "time": "21:45",
    "genres": [],
@@ -3873,15 +3876,6 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2026-12-30",
-   "time": "22:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -4414,9 +4408,9 @@
   },
   {
    "venue": "nhp",
-   "title": "Avengers: Doomsday",
+   "title": "The Debut",
    "date": "2026-12-31",
-   "time": "15:00",
+   "time": "14:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -4549,15 +4543,6 @@
    "date": "2026-12-31",
    "time": "16:00",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Jumanji: Open World",
-   "date": "2026-12-31",
-   "time": "16:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -4918,8 +4903,8 @@
    "title": "The Apartment",
    "date": "2026-12-31",
    "time": "18:30",
-   "url": "https://ticketing.useast.veezi.com/purchase/6754?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
-   "note": "",
+   "url": "",
+   "note": "Sold out",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -4973,6 +4958,15 @@
    "date": "2026-12-31",
    "time": "18:45",
    "note": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-31",
+   "time": "18:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -5132,6 +5126,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2026-12-31",
+   "time": "19:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "ARTIFICIAL in 35MM",
    "date": "2026-12-31",
@@ -5165,15 +5168,6 @@
    "runtime": 118,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Dune: Part Three",
-   "date": "2026-12-31",
-   "time": "20:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -5240,6 +5234,15 @@
   {
    "venue": "ifc",
    "title": "The Devils",
+   "date": "2026-12-31",
+   "time": "21:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Jumanji: Open World",
    "date": "2026-12-31",
    "time": "21:15",
    "genres": [],
@@ -5319,6 +5322,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Dune: Part Three",
+   "date": "2026-12-31",
+   "time": "21:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhw",
    "title": "The Debut",
    "date": "2026-12-31",
@@ -5364,6 +5376,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
+   "date": "2026-12-31",
+   "time": "21:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "THE DEBUT",
    "date": "2026-12-31",
@@ -5382,15 +5403,6 @@
    "title": "Werwulf",
    "date": "2026-12-31",
    "time": "22:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2026-12-31",
-   "time": "22:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -5885,6 +5897,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-01",
+   "time": "14:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "THE DEBUT",
    "date": "2027-01-01",
@@ -5894,15 +5915,6 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2027-01-01",
-   "time": "15:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -6056,15 +6068,6 @@
    "date": "2027-01-01",
    "time": "16:00",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Jumanji: Open World",
-   "date": "2027-01-01",
-   "time": "16:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -6488,6 +6491,15 @@
    "tmdbId": 1596296
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-01",
+   "time": "18:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "Werwulf",
    "date": "2027-01-01",
@@ -6623,6 +6635,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-01",
+   "time": "19:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "synd",
    "title": "Fjord",
    "date": "2027-01-01",
@@ -6677,15 +6698,6 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Dune: Part Three",
-   "date": "2027-01-01",
-   "time": "20:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -6794,6 +6806,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Jumanji: Open World",
+   "date": "2027-01-01",
+   "time": "21:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhw",
    "title": "Dune: Part Three",
    "date": "2027-01-01",
@@ -6841,6 +6862,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Dune: Part Three",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhw",
    "title": "The Debut",
    "date": "2027-01-01",
@@ -6868,6 +6898,15 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
+   "date": "2027-01-01",
+   "time": "21:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -6945,15 +6984,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "2712"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2027-01-01",
-   "time": "22:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "ifc",
@@ -7507,6 +7537,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-02",
+   "time": "14:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "mg",
    "title": "Boogie Nights",
    "date": "2027-01-02",
@@ -7559,15 +7598,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "1232"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2027-01-02",
-   "time": "15:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "ff",
@@ -7703,15 +7733,6 @@
    "date": "2027-01-02",
    "time": "16:00",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Jumanji: Open World",
-   "date": "2027-01-02",
-   "time": "16:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8153,6 +8174,15 @@
    "tmdbId": 1596296
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-02",
+   "time": "18:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "Werwulf",
    "date": "2027-01-02",
@@ -8277,6 +8307,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-02",
+   "time": "19:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "roxy",
    "title": "Belly - 35MM",
    "date": "2027-01-02",
@@ -8376,15 +8415,6 @@
    ],
    "genreSource": "movies.csv",
    "genreMovieId": "165"
-  },
-  {
-   "venue": "nhp",
-   "title": "Dune: Part Three",
-   "date": "2027-01-02",
-   "time": "20:15",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
   },
   {
    "venue": "nhp",
@@ -8490,6 +8520,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Jumanji: Open World",
+   "date": "2027-01-02",
+   "time": "21:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhw",
    "title": "Dune: Part Three",
    "date": "2027-01-02",
@@ -8537,6 +8576,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Dune: Part Three",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhw",
    "title": "The Debut",
    "date": "2027-01-02",
@@ -8564,6 +8612,15 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
+   "date": "2027-01-02",
+   "time": "21:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -8619,15 +8676,6 @@
    "title": "Werwulf",
    "date": "2027-01-02",
    "time": "22:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2027-01-02",
-   "time": "22:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9225,6 +9273,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-03",
+   "time": "14:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "THE DEBUT",
    "date": "2027-01-03",
@@ -9234,15 +9291,6 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2027-01-03",
-   "time": "15:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9420,15 +9468,6 @@
    "year": 2003,
    "runtime": 124,
    "director": "Ousmane Sembène",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Jumanji: Open World",
-   "date": "2027-01-03",
-   "time": "16:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -9860,6 +9899,15 @@
    "tmdbId": 1596296
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-03",
+   "time": "18:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "Werwulf",
    "date": "2027-01-03",
@@ -10005,6 +10053,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-03",
+   "time": "19:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "quad",
    "title": "Minotaur",
    "date": "2027-01-03",
@@ -10057,15 +10114,6 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Dune: Part Three",
-   "date": "2027-01-03",
-   "time": "20:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -10157,6 +10205,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Jumanji: Open World",
+   "date": "2027-01-03",
+   "time": "21:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhw",
    "title": "Dune: Part Three",
    "date": "2027-01-03",
@@ -10197,6 +10254,15 @@
   {
    "venue": "ifc",
    "title": "Look Back",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "Dune: Part Three",
    "date": "2027-01-03",
    "time": "21:30",
    "genres": [],
@@ -10261,6 +10327,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
+   "date": "2027-01-03",
+   "time": "21:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ifc",
    "title": "The Devils",
    "date": "2027-01-03",
@@ -10288,15 +10363,6 @@
    "title": "Werwulf",
    "date": "2027-01-03",
    "time": "22:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2027-01-03",
-   "time": "22:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -10530,6 +10596,28 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "mg",
+   "title": "Stalker",
+   "date": "2027-01-04",
+   "time": "13:00",
+   "fmt": "DCP",
+   "year": 1979,
+   "runtime": 163,
+   "director": "Andrei Tarkovsky",
+   "genres": [
+    "drama",
+    "thriller",
+    "scifi"
+   ],
+   "sourceGenres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "1232"
+  },
+  {
    "venue": "ff",
    "title": "TO HOLD A MOUNTAIN",
    "date": "2027-01-04",
@@ -10595,6 +10683,19 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "mg",
+   "title": "The Day He Arrives",
+   "date": "2027-01-04",
+   "time": "14:10",
+   "fmt": "35mm",
+   "year": 2012,
+   "runtime": 90,
+   "director": "Hong Sangsoo",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhp",
    "title": "Werwulf",
    "date": "2027-01-04",
@@ -10645,6 +10746,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-04",
+   "time": "14:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "THE DEBUT",
    "date": "2027-01-04",
@@ -10654,15 +10764,6 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Avengers: Doomsday",
-   "date": "2027-01-04",
-   "time": "15:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -10796,10 +10897,14 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Jumanji: Open World",
+   "venue": "mg",
+   "title": "The Day She Returns",
    "date": "2027-01-04",
    "time": "16:00",
+   "fmt": "DCP",
+   "year": 2026,
+   "runtime": 84,
+   "director": "Hong Sangsoo",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -10841,6 +10946,24 @@
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "Magnolia",
+   "date": "2027-01-04",
+   "time": "16:15",
+   "fmt": "35mm",
+   "year": 1999,
+   "runtime": 188,
+   "director": "Paul Thomas Anderson",
+   "genres": [
+    "drama"
+   ],
+   "sourceGenres": [
+    "Drama"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "3160"
   },
   {
    "venue": "bam",
@@ -10989,6 +11112,19 @@
    "date": "2027-01-04",
    "time": "17:50",
    "note": "",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "7 Women",
+   "date": "2027-01-04",
+   "time": "17:50",
+   "fmt": "DCP",
+   "year": 1966,
+   "runtime": 87,
+   "director": "John Ford",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -11153,6 +11289,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-04",
+   "time": "18:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "bam",
    "title": "Tender Loving Care",
    "date": "2027-01-04",
@@ -11253,6 +11398,19 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "mg",
+   "title": "Rex: A Dinosaur's Story",
+   "date": "2027-01-04",
+   "time": "19:40",
+   "fmt": "DCP",
+   "year": 1993,
+   "runtime": 106,
+   "director": "Haruki Kadokawa",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "angelika",
    "title": "ARTIFICIAL",
    "date": "2027-01-04",
@@ -11262,6 +11420,15 @@
    "runtime": 140,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "nhp",
+   "title": "The Debut",
+   "date": "2027-01-04",
+   "time": "19:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -11301,6 +11468,24 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "mg",
+   "title": "Metropolitan",
+   "date": "2027-01-04",
+   "time": "19:50",
+   "fmt": "DCP",
+   "year": 1990,
+   "runtime": 98,
+   "director": "Whit Stillman",
+   "genres": [
+    "comedy"
+   ],
+   "sourceGenres": [
+    "Comedy"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "1966"
+  },
+  {
    "venue": "ff",
    "title": "ACCIDENT",
    "date": "2027-01-04",
@@ -11338,15 +11523,6 @@
    "runtime": 105,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "Dune: Part Three",
-   "date": "2027-01-04",
-   "time": "20:15",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -11457,6 +11633,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Jumanji: Open World",
+   "date": "2027-01-04",
+   "time": "21:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhw",
    "title": "Dune: Part Three",
    "date": "2027-01-04",
@@ -11504,6 +11689,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Dune: Part Three",
+   "date": "2027-01-04",
+   "time": "21:30",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "nhw",
    "title": "The Debut",
    "date": "2027-01-04",
@@ -11527,6 +11721,37 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "nhp",
+   "title": "Avengers: Doomsday",
+   "date": "2027-01-04",
+   "time": "21:45",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "mg",
+   "title": "Under The Skin",
+   "date": "2027-01-04",
+   "time": "21:50",
+   "fmt": "DCP",
+   "year": 2013,
+   "runtime": 108,
+   "director": "Jonathan Glazer",
+   "genres": [
+    "horror",
+    "scifi",
+    "thriller"
+   ],
+   "sourceGenres": [
+    "Horror",
+    "Sci-Fi",
+    "Thriller"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "109848"
+  },
+  {
    "venue": "angelika",
    "title": "ARTIFICIAL in 35MM",
    "date": "2027-01-04",
@@ -11541,19 +11766,23 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "Werwulf",
+   "venue": "mg",
+   "title": "Chronovisor",
    "date": "2027-01-04",
    "time": "22:00",
+   "fmt": "DCP",
+   "year": 2026,
+   "runtime": 100,
+   "director": "Jack Auen, Kevin Walker",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
   },
   {
    "venue": "nhp",
-   "title": "The Debut",
+   "title": "Werwulf",
    "date": "2027-01-04",
-   "time": "22:15",
+   "time": "22:00",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
