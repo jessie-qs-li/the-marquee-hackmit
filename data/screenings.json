@@ -41,44 +41,8 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "youcanseeeverything|",
-    "title": "You Can See Everything",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "debut|",
-    "title": "THE DEBUT",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "magichour|",
-    "title": "Magic Hour",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "artificial|",
-    "title": "ARTIFICIAL in 35MM",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "fatherland|",
     "title": "FATHERLAND",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "fjord|",
-    "title": "Fjord",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "onlylivingpickpocketinnewyork|",
-    "title": "The Only Living Pickpocket in New York",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -131,20 +95,14 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "clubkid|",
-    "title": "CLUB KID",
+    "key": "debut|",
+    "title": "The Debut",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
    {
     "key": "naza|",
     "title": "Naza",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "minotaur|",
-    "title": "Minotaur",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -167,6 +125,18 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "fjord|",
+    "title": "Fjord",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "youcanseeeverything|",
+    "title": "You Can See Everything",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "parasite|2019",
     "title": "Parasite",
     "year": 2019,
@@ -185,8 +155,20 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "onlylivingpickpocketinnewyork|",
+    "title": "The Only Living Pickpocket in New York",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "elsinore|",
     "title": "Elsinore",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "magichour|",
+    "title": "Magic Hour",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -197,9 +179,27 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "artificial|",
+    "title": "ARTIFICIAL in 35MM",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "clubkid|",
+    "title": "Club Kid",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "caroldcp|2015",
     "title": "Carol [DCP]",
     "year": 2015,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "minotaur|",
+    "title": "Minotaur",
+    "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
    {
@@ -434,7 +434,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-30T17:07:56.092Z",
+ "fetchedAt": "2026-12-30T23:45:45.142Z",
  "week": [
   "2026-12-30",
   "2026-12-31",
@@ -652,7 +652,7 @@
    "name": "Film Forum",
    "ok": true,
    "count": 112,
-   "ms": 426
+   "ms": 504
   },
   {
    "id": "mg",
@@ -661,28 +661,28 @@
    "count": 0,
    "error": "HTTP 403 on GET /nyc/",
    "carried": 61,
-   "carriedFrom": "2026-12-30T06:48:01.222Z"
+   "carriedFrom": "2026-12-30T17:07:56.092Z"
   },
   {
    "id": "ifc",
    "name": "IFC Center",
    "ok": true,
    "count": 175,
-   "ms": 276
+   "ms": 186
   },
   {
    "id": "afa",
    "name": "Anthology Film Archives",
    "ok": true,
    "count": 10,
-   "ms": 583
+   "ms": 562
   },
   {
    "id": "quad",
    "name": "Quad Cinema",
    "ok": true,
-   "count": 103,
-   "ms": 251
+   "count": 98,
+   "ms": 284
   },
   {
    "id": "cv",
@@ -696,14 +696,14 @@
    "name": "Roxy Cinema New York",
    "ok": true,
    "count": 13,
-   "ms": 245
+   "ms": 247
   },
   {
    "id": "angelika",
    "name": "Angelika Film Center",
    "ok": true,
-   "count": 185,
-   "ms": 2650
+   "count": 172,
+   "ms": 2442
   },
   {
    "id": "paris",
@@ -733,21 +733,21 @@
    "name": "BAM Rose Cinemas",
    "ok": true,
    "count": 138,
-   "ms": 322
+   "ms": 421
   },
   {
    "id": "nhw",
    "name": "Nitehawk Williamsburg",
    "ok": true,
    "count": 56,
-   "ms": 5996
+   "ms": 8385
   },
   {
    "id": "nhp",
    "name": "Nitehawk Prospect Park",
    "ok": true,
-   "count": 154,
-   "ms": 8930
+   "count": 140,
+   "ms": 12451
   },
   {
    "id": "spec",
@@ -761,8 +761,8 @@
    "id": "synd",
    "name": "Syndicated",
    "ok": true,
-   "count": 15,
-   "ms": 1814
+   "count": 14,
+   "ms": 2039
   },
   {
    "id": "momi",
@@ -778,7 +778,7 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 371
+   "ms": 316
   },
   {
    "id": "kew",
@@ -794,7 +794,7 @@
    "ok": true,
    "count": 0,
    "empty": true,
-   "ms": 1392
+   "ms": 2098
   }
  ],
  "notices": {},
@@ -882,75 +882,11 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "quad",
-   "title": "You Can See Everything",
-   "date": "2026-12-30",
-   "time": "12:25",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-30",
-   "time": "12:30",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "quad",
-   "title": "Magic Hour",
-   "date": "2026-12-30",
-   "time": "12:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "ARTIFICIAL in 35MM",
-   "date": "2026-12-30",
-   "time": "12:35",
-   "fmt": "35mm",
-   "director": "Luca Guadagnino",
-   "runtime": 140,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ff",
    "title": "FATHERLAND",
    "date": "2026-12-30",
    "time": "12:40",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "quad",
-   "title": "Fjord",
-   "date": "2026-12-30",
-   "time": "12:40",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "quad",
-   "title": "The Only Living Pickpocket in New York",
-   "date": "2026-12-30",
-   "time": "12:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1077,20 +1013,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "CLUB KID",
-   "date": "2026-12-30",
-   "time": "13:30",
-   "fmt": "Standard",
-   "director": "Jordan Firstman",
-   "runtime": 122,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/club-kid",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "bam",
    "title": "The Debut",
    "date": "2026-12-30",
@@ -1101,52 +1023,10 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "ARTIFICIAL",
-   "date": "2026-12-30",
-   "time": "13:40",
-   "fmt": "Standard",
-   "director": "Luca Guadagnino",
-   "runtime": 140,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-30",
-   "time": "13:45",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "Look Back",
    "date": "2026-12-30",
    "time": "14:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-30",
-   "time": "14:15",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1172,15 +1052,6 @@
   {
    "venue": "nhp",
    "title": "Dune: Part Three",
-   "date": "2026-12-30",
-   "time": "14:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "quad",
-   "title": "Minotaur",
    "date": "2026-12-30",
    "time": "14:30",
    "genres": [],
@@ -1216,33 +1087,10 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "quad",
-   "title": "The Only Living Pickpocket in New York",
-   "date": "2026-12-30",
-   "time": "14:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhp",
    "title": "Avengers: Doomsday",
    "date": "2026-12-30",
    "time": "15:00",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-30",
-   "time": "15:05",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1297,20 +1145,6 @@
    "title": "Werwulf",
    "date": "2026-12-30",
    "time": "15:30",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "ARTIFICIAL in 35MM",
-   "date": "2026-12-30",
-   "time": "15:35",
-   "fmt": "35mm",
-   "director": "Luca Guadagnino",
-   "runtime": 140,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial-in-35mm",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1463,38 +1297,10 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "THE DEBUT in 35MM",
-   "date": "2026-12-30",
-   "time": "16:25",
-   "fmt": "35mm",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut-in-35mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ifc",
    "title": "Josephine",
    "date": "2026-12-30",
    "time": "16:25",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "WILD HORSE NINE",
-   "date": "2026-12-30",
-   "time": "16:30",
-   "fmt": "Standard",
-   "director": "Martin McDonagh",
-   "runtime": 118,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/wild-horse-nine",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1543,34 +1349,6 @@
    "date": "2026-12-30",
    "time": "16:50",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-30",
-   "time": "17:00",
-   "fmt": "Standard",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "angelika",
-   "title": "ARTIFICIAL",
-   "date": "2026-12-30",
-   "time": "17:00",
-   "fmt": "Standard",
-   "director": "Luca Guadagnino",
-   "runtime": 140,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1639,20 +1417,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "angelika",
-   "title": "THE DEBUT",
-   "date": "2026-12-30",
-   "time": "17:45",
-   "fmt": "Open Captions",
-   "director": "Jesse Eisenberg",
-   "runtime": 105,
-   "note": "",
-   "url": "https://www.angelikafilmcenter.com/nyc/movies/details/the-debut",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "nhp",
    "title": "The Debut",
    "date": "2026-12-30",
@@ -1678,17 +1442,6 @@
    "url": "https://www.roxycinemanewyork.com/screenings/possible-love/",
    "note": "",
    "fmt": "35MM",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "synd",
-   "title": "Josephine",
-   "date": "2026-12-30",
-   "time": "18:00",
-   "url": "https://ticketing.useast.veezi.com/purchase/6774?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
-   "note": "",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -1787,15 +1540,6 @@
    "date": "2026-12-30",
    "time": "18:45",
    "note": "(OC)",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2026-12-30",
-   "time": "18:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -2006,15 +1750,6 @@
    "date": "2026-12-30",
    "time": "19:45",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2026-12-30",
-   "time": "19:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -3480,15 +3215,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2026-12-31",
-   "time": "18:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "Minotaur",
    "date": "2026-12-31",
@@ -3638,15 +3364,6 @@
    "date": "2026-12-31",
    "time": "19:45",
    "note": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2026-12-31",
-   "time": "19:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -4808,8 +4525,8 @@
    "title": "When Harry Met Sally...",
    "date": "2027-01-01",
    "time": "17:25",
-   "url": "https://ticketing.useast.veezi.com/purchase/6781?siteToken=dxdq5wzbef6bz2sjqt83ytzn1c",
-   "note": "",
+   "url": "",
+   "note": "Sold out",
    "genres": [
     "comedy",
     "romance"
@@ -5071,15 +4788,6 @@
    "tmdbId": 1596296
   },
   {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2027-01-01",
-   "time": "18:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "bam",
    "title": "Werwulf",
    "date": "2027-01-01",
@@ -5208,15 +4916,6 @@
   {
    "venue": "ifc",
    "title": "Rose",
-   "date": "2027-01-01",
-   "time": "19:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Debut",
    "date": "2027-01-01",
    "time": "19:45",
    "genres": [],
@@ -6817,15 +6516,6 @@
    "tmdbId": 1596296
   },
   {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2027-01-02",
-   "time": "18:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "bam",
    "title": "Werwulf",
    "date": "2027-01-02",
@@ -6943,15 +6633,6 @@
   {
    "venue": "ifc",
    "title": "Rose",
-   "date": "2027-01-02",
-   "time": "19:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Debut",
    "date": "2027-01-02",
    "time": "19:45",
    "genres": [],
@@ -8587,15 +8268,6 @@
    "tmdbId": 1596296
   },
   {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2027-01-03",
-   "time": "18:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "bam",
    "title": "Werwulf",
    "date": "2027-01-03",
@@ -8734,15 +8406,6 @@
   {
    "venue": "ifc",
    "title": "Rose (Open Captioning)",
-   "date": "2027-01-03",
-   "time": "19:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Debut",
    "date": "2027-01-03",
    "time": "19:45",
    "genres": [],
@@ -10081,15 +9744,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2027-01-04",
-   "time": "18:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "bam",
    "title": "Tender Loving Care",
    "date": "2027-01-04",
@@ -10212,15 +9866,6 @@
    "runtime": 140,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2027-01-04",
-   "time": "19:45",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -10778,6 +10423,15 @@
    "genreSource": "unclassified"
   },
   {
+   "venue": "quad",
+   "title": "Minotaur",
+   "date": "2027-01-05",
+   "time": "12:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
    "venue": "ff",
    "title": "UN FLIC",
    "date": "2027-01-05",
@@ -10882,15 +10536,6 @@
    "runtime": 140,
    "note": "",
    "url": "https://www.angelikafilmcenter.com/nyc/movies/details/artificial",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "quad",
-   "title": "Minotaur",
-   "date": "2027-01-05",
-   "time": "13:20",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -11022,6 +10667,15 @@
   {
    "venue": "nhp",
    "title": "Avengers: Doomsday",
+   "date": "2027-01-05",
+   "time": "15:00",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "quad",
+   "title": "Minotaur",
    "date": "2027-01-05",
    "time": "15:00",
    "genres": [],
@@ -11197,15 +10851,6 @@
    "date": "2027-01-05",
    "time": "16:10",
    "url": "https://www.bam.org/film/2026/werwulf",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "quad",
-   "title": "Minotaur",
-   "date": "2027-01-05",
-   "time": "16:10",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
@@ -11531,15 +11176,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2027-01-05",
-   "time": "18:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "quad",
    "title": "You Can See Everything",
    "date": "2027-01-05",
@@ -11692,15 +11328,6 @@
    "genreSource": "unclassified"
   },
   {
-   "venue": "nhp",
-   "title": "The Debut",
-   "date": "2027-01-05",
-   "time": "19:45",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
    "venue": "ff",
    "title": "RAISE THE RED LANTERN",
    "date": "2027-01-05",
@@ -11727,7 +11354,7 @@
   },
   {
    "venue": "quad",
-   "title": "Jamón Jamón",
+   "title": "The Only Living Pickpocket in New York",
    "date": "2027-01-05",
    "time": "20:00",
    "genres": [],
@@ -11751,6 +11378,15 @@
   {
    "venue": "nhp",
    "title": "Dune: Part Three",
+   "date": "2027-01-05",
+   "time": "20:15",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "quad",
+   "title": "Jamón Jamón",
    "date": "2027-01-05",
    "time": "20:15",
    "genres": [],
