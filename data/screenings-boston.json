@@ -146,7 +146,7 @@
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2026-12-31T06:47:32.647Z",
+ "fetchedAt": "2026-12-31T17:20:13.445Z",
  "week": [
   "2026-12-31",
   "2027-01-01",
@@ -224,14 +224,14 @@
    "name": "Brattle Theatre",
    "ok": true,
    "count": 26,
-   "ms": 2882
+   "ms": 3597
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
    "count": 159,
-   "ms": 6750
+   "ms": 5024
   },
   {
    "id": "somerville",
@@ -246,7 +246,7 @@
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
    "count": 153,
-   "ms": 809
+   "ms": 833
   },
   {
    "id": "hfa",
@@ -383,13 +383,13 @@
     "comedy",
     "thriller"
    ],
-   "year": null,
+   "year": 1934,
    "sourceGenres": [
     "Comedy",
-    "Crime"
+    "Crime",
+    "Mystery"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "950"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -484,18 +484,15 @@
    "filmUrl": "https://brattlefilm.org/movies/after-the-thin-man/",
    "genres": [
     "comedy",
-    "thriller",
-    "romance"
+    "thriller"
    ],
-   "year": null,
+   "year": 1936,
    "sourceGenres": [
     "Comedy",
     "Crime",
-    "Mystery",
-    "Romance"
+    "Mystery"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "7834"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
@@ -634,13 +631,14 @@
     "documentary",
     "comedy"
    ],
-   "year": null,
+   "year": 1984,
    "sourceGenres": [
     "Documentary",
-    "Musical"
+    "Music",
+    "Documentary",
+    "Music"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "2859"
+   "genreSource": "venue"
   },
   {
    "venue": "kendall",
@@ -799,13 +797,14 @@
     "documentary",
     "comedy"
    ],
-   "year": null,
+   "year": 1984,
    "sourceGenres": [
     "Documentary",
-    "Musical"
+    "Music",
+    "Documentary",
+    "Music"
    ],
-   "genreSource": "movies.csv",
-   "genreMovieId": "2859"
+   "genreSource": "venue"
   },
   {
    "venue": "coolidge",
