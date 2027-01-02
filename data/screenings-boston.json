@@ -1,9 +1,15 @@
 {
  "city": "boston",
  "genreCoverage": {
-  "total": 27,
-  "classified": 7,
+  "total": 26,
+  "classified": 4,
   "unresolved": [
+   {
+    "key": "relaxedscreeningspeeweesbigadventure|",
+    "title": "Relaxed Screenings: Pee-wee’s Big Adventure",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
    {
     "key": "werwulf|",
     "title": "Werwulf",
@@ -47,12 +53,6 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "tenderlovingcare|",
-    "title": "Tender Loving Care (2026)",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "dunepartthree|",
     "title": "Dune: Part Three",
     "year": null,
@@ -65,32 +65,14 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
-    "key": "labolanegra|",
-    "title": "La Bola Negra",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "furthermisadventuresofcliffbooth|",
-    "title": "The Further Mis-Adventures of Cliff Booth",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "clubkid|",
-    "title": "Club Kid",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
-    "key": "relaxedscreeningspeeweesbigadventure|",
-    "title": "Relaxed Screenings: Pee-wee’s Big Adventure",
-    "year": null,
-    "reason": "not in catalogue or ambiguous title"
-   },
-   {
     "key": "queenatsea|",
     "title": "Queen at Sea",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "tenderlovingcare|",
+    "title": "Tender Loving Care (2026)",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -101,8 +83,26 @@
     "reason": "not in catalogue or ambiguous title"
    },
    {
+    "key": "labolanegra|",
+    "title": "La Bola Negra",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "clubkid|",
+    "title": "Club Kid",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
     "key": "magicbeyondfeaturingillusionistdavidgarrity|",
     "title": "Magic & Beyond featuring Illusionist David Garrity",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "furthermisadventuresofcliffbooth|",
+    "title": "The Further Mis-Adventures of Cliff Booth",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
    },
@@ -123,20 +123,32 @@
     "title": "Artificial",
     "year": null,
     "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "hunger|",
+    "title": "The Hunger",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
+   },
+   {
+    "key": "schooloftheholybeast|",
+    "title": "School of the Holy Beast",
+    "year": null,
+    "reason": "not in catalogue or ambiguous title"
    }
   ],
   "tmdbRequests": 0,
   "errors": []
  },
- "fetchedAt": "2027-01-01T23:50:48.824Z",
+ "fetchedAt": "2027-01-02T06:44:21.453Z",
  "week": [
-  "2027-01-01",
   "2027-01-02",
   "2027-01-03",
   "2027-01-04",
   "2027-01-05",
   "2027-01-06",
-  "2027-01-07"
+  "2027-01-07",
+  "2027-01-08"
  ],
  "venues": {
   "brattle": {
@@ -205,15 +217,15 @@
    "id": "brattle",
    "name": "Brattle Theatre",
    "ok": true,
-   "count": 25,
-   "ms": 2811
+   "count": 22,
+   "ms": 2499
   },
   {
    "id": "coolidge",
    "name": "Coolidge Corner Theatre",
    "ok": true,
-   "count": 160,
-   "ms": 3218
+   "count": 134,
+   "ms": 8405
   },
   {
    "id": "somerville",
@@ -227,8 +239,8 @@
    "id": "kendall",
    "name": "Landmark Kendall Square Cinema",
    "ok": true,
-   "count": 147,
-   "ms": 638
+   "count": 117,
+   "ms": 740
   },
   {
    "id": "hfa",
@@ -248,737 +260,6 @@
  ],
  "notices": {},
  "screenings": [
-  {
-   "venue": "coolidge",
-   "title": "Werwulf",
-   "date": "2027-01-01",
-   "time": "11:00",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056467~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/werwulf",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "The Debut (2026)",
-   "date": "2027-01-01",
-   "time": "11:10",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056338~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/debut-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Elsinore",
-   "date": "2027-01-01",
-   "time": "11:20",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056358~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/elsinore",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Wild Horse Nine",
-   "date": "2027-01-01",
-   "time": "11:30",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056355~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Dune: Part Three (Digital)",
-   "date": "2027-01-01",
-   "time": "11:45",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056479~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/dune-part-three-digital",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Ray Gunn",
-   "date": "2027-01-01",
-   "time": "12:00",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Jumanji: Open World",
-   "date": "2027-01-01",
-   "time": "12:10",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Tender Loving Care (2026)",
-   "date": "2027-01-01",
-   "time": "12:15",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056352~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/tender-loving-care-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Dune: Part Three",
-   "date": "2027-01-01",
-   "time": "12:20",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Debut",
-   "date": "2027-01-01",
-   "time": "12:30",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "brattle",
-   "title": "Animal Crackers",
-   "date": "2027-01-01",
-   "time": "12:45",
-   "url": "https://brattlefilm.org/purchase/1798890/",
-   "filmUrl": "https://brattlefilm.org/movies/animal-crackers/",
-   "genres": [
-    "comedy"
-   ],
-   "year": 1930,
-   "sourceGenres": [
-    "Comedy",
-    "Music"
-   ],
-   "genreSource": "venue"
-  },
-  {
-   "venue": "kendall",
-   "title": "Avengers: Doomsday",
-   "date": "2027-01-01",
-   "time": "12:45",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "The Debut (2026)",
-   "date": "2027-01-01",
-   "time": "13:30",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056343~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/debut-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Debut",
-   "date": "2027-01-01",
-   "time": "13:30",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Werwulf",
-   "date": "2027-01-01",
-   "time": "13:40",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Werwulf",
-   "date": "2027-01-01",
-   "time": "13:45",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056341~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/werwulf",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Elsinore",
-   "date": "2027-01-01",
-   "time": "14:00",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056354~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/elsinore",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Wild Horse Nine",
-   "date": "2027-01-01",
-   "time": "14:15",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056359~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Debut",
-   "date": "2027-01-01",
-   "time": "14:30",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "La Bola Negra",
-   "date": "2027-01-01",
-   "time": "14:40",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "brattle",
-   "title": "Duck Soup",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "url": "https://brattlefilm.org/purchase/1798899/",
-   "filmUrl": "https://brattlefilm.org/movies/duck-soup/",
-   "genres": [
-    "comedy",
-    "drama"
-   ],
-   "year": 1933,
-   "sourceGenres": [
-    "Comedy",
-    "War"
-   ],
-   "genreSource": "venue"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Dune: Part Three (Digital)",
-   "date": "2027-01-01",
-   "time": "15:00",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056481~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/dune-part-three-digital",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Debut",
-   "date": "2027-01-01",
-   "time": "15:10",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Tender Loving Care (2026)",
-   "date": "2027-01-01",
-   "time": "15:15",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056348~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/tender-loving-care-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Avengers: Doomsday",
-   "date": "2027-01-01",
-   "time": "15:30",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Jumanji: Open World",
-   "date": "2027-01-01",
-   "time": "15:40",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "The Debut (2026)",
-   "date": "2027-01-01",
-   "time": "16:00",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056340~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/debut-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Dune: Part Three",
-   "date": "2027-01-01",
-   "time": "16:00",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Debut",
-   "date": "2027-01-01",
-   "time": "16:10",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Werwulf",
-   "date": "2027-01-01",
-   "time": "16:20",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Werwulf",
-   "date": "2027-01-01",
-   "time": "16:30",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056344~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/werwulf",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Elsinore",
-   "date": "2027-01-01",
-   "time": "16:40",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056353~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/elsinore",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "brattle",
-   "title": "A Night at the Opera",
-   "date": "2027-01-01",
-   "time": "16:45",
-   "url": "https://brattlefilm.org/purchase/1798900/",
-   "filmUrl": "https://brattlefilm.org/movies/a-night-at-the-opera/",
-   "genres": [
-    "comedy"
-   ],
-   "year": 1935,
-   "sourceGenres": [
-    "Comedy",
-    "Music"
-   ],
-   "genreSource": "venue"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Wild Horse Nine",
-   "date": "2027-01-01",
-   "time": "16:45",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056360~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Debut",
-   "date": "2027-01-01",
-   "time": "17:10",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Further Mis-Adventures of Cliff Booth",
-   "date": "2027-01-01",
-   "time": "18:00",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Debut",
-   "date": "2027-01-01",
-   "time": "18:05",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Tender Loving Care (2026)",
-   "date": "2027-01-01",
-   "time": "18:15",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056346~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/tender-loving-care-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Dune: Part Three in 70mm",
-   "date": "2027-01-01",
-   "time": "18:30",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056466~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/dune-part-three-70mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Jumanji: Open World",
-   "date": "2027-01-01",
-   "time": "18:35",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Dune: Part Three",
-   "date": "2027-01-01",
-   "time": "18:40",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Werwulf",
-   "date": "2027-01-01",
-   "time": "18:45",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056345~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/werwulf",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "brattle",
-   "title": "A Night in Casablanca",
-   "date": "2027-01-01",
-   "time": "19:00",
-   "url": "https://brattlefilm.org/purchase/1798902/",
-   "filmUrl": "https://brattlefilm.org/movies/a-night-in-casablanca/",
-   "genres": [
-    "comedy"
-   ],
-   "year": 1946,
-   "sourceGenres": [
-    "Comedy"
-   ],
-   "genreSource": "venue"
-  },
-  {
-   "venue": "kendall",
-   "title": "Werwulf",
-   "date": "2027-01-01",
-   "time": "19:00",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Debut",
-   "date": "2027-01-01",
-   "time": "19:05",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Avengers: Doomsday",
-   "date": "2027-01-01",
-   "time": "19:10",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "The Debut (2026)",
-   "date": "2027-01-01",
-   "time": "19:15",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056339~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/debut-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Wild Horse Nine",
-   "date": "2027-01-01",
-   "time": "19:25",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056356~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Elsinore",
-   "date": "2027-01-01",
-   "time": "19:30",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056350~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/elsinore",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Debut",
-   "date": "2027-01-01",
-   "time": "20:05",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Debut",
-   "date": "2027-01-01",
-   "time": "20:40",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "brattle",
-   "title": "The Devils",
-   "date": "2027-01-01",
-   "time": "21:00",
-   "url": "https://brattlefilm.org/purchase/1798923/",
-   "filmUrl": "https://brattlefilm.org/movies/the-devils/",
-   "genres": [
-    "drama",
-    "horror"
-   ],
-   "year": 1971,
-   "sourceGenres": [
-    "Drama",
-    "History",
-    "Horror",
-    "Drama",
-    "History",
-    "Horror",
-    "Drama",
-    "History",
-    "Horror",
-    "Drama",
-    "History",
-    "Horror",
-    "Drama",
-    "History",
-    "Horror",
-    "Drama",
-    "History",
-    "Horror",
-    "Drama",
-    "History",
-    "Horror",
-    "Drama",
-    "History",
-    "Horror",
-    "Drama",
-    "History",
-    "Horror",
-    "Drama",
-    "History",
-    "Horror",
-    "Drama",
-    "History",
-    "Horror",
-    "Drama",
-    "History",
-    "Horror",
-    "Drama",
-    "History",
-    "Horror"
-   ],
-   "genreSource": "venue"
-  },
-  {
-   "venue": "kendall",
-   "title": "Avengers: Doomsday",
-   "date": "2027-01-01",
-   "time": "21:05",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Dune: Part Three",
-   "date": "2027-01-01",
-   "time": "21:10",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Tender Loving Care (2026)",
-   "date": "2027-01-01",
-   "time": "21:15",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056349~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/tender-loving-care-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Werwulf",
-   "date": "2027-01-01",
-   "time": "21:30",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056347~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/werwulf",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "The Debut",
-   "date": "2027-01-01",
-   "time": "21:40",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "The Debut (2026)",
-   "date": "2027-01-01",
-   "time": "21:45",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056342~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/debut-2026",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Jumanji: Open World",
-   "date": "2027-01-01",
-   "time": "21:45",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "kendall",
-   "title": "Werwulf",
-   "date": "2027-01-01",
-   "time": "21:50",
-   "fmt": "",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Dune: Part Three in 70mm",
-   "date": "2027-01-01",
-   "time": "21:55",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056468~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/dune-part-three-70mm",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Wild Horse Nine",
-   "date": "2027-01-01",
-   "time": "22:00",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056357~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/wild-horse-nine",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
-  {
-   "venue": "coolidge",
-   "title": "Club Kid",
-   "date": "2027-01-01",
-   "time": "22:05",
-   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056351~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
-   "filmUrl": "https://coolidge.org/films/club-kid",
-   "genres": [],
-   "sourceGenres": [],
-   "genreSource": "unclassified"
-  },
   {
    "venue": "coolidge",
    "title": "Relaxed Screenings: Pee-wee’s Big Adventure",
@@ -1429,9 +710,6 @@
     "Horror",
     "Drama",
     "History",
-    "Horror",
-    "Drama",
-    "History",
     "Horror"
    ],
    "genreSource": "venue"
@@ -1574,9 +852,6 @@
    ],
    "year": 1971,
    "sourceGenres": [
-    "Drama",
-    "History",
-    "Horror",
     "Drama",
     "History",
     "Horror",
@@ -2171,9 +1446,6 @@
     "Horror",
     "Drama",
     "History",
-    "Horror",
-    "Drama",
-    "History",
     "Horror"
    ],
    "genreSource": "venue"
@@ -2296,9 +1568,6 @@
    ],
    "year": 1971,
    "sourceGenres": [
-    "Drama",
-    "History",
-    "Horror",
     "Drama",
     "History",
     "Horror",
@@ -2610,9 +1879,6 @@
     "Horror",
     "Drama",
     "History",
-    "Horror",
-    "Drama",
-    "History",
     "Horror"
    ],
    "genreSource": "venue"
@@ -2787,9 +2053,6 @@
    ],
    "year": 1971,
    "sourceGenres": [
-    "Drama",
-    "History",
-    "Horror",
     "Drama",
     "History",
     "Horror",
@@ -3090,9 +2353,6 @@
     "Horror",
     "Drama",
     "History",
-    "Horror",
-    "Drama",
-    "History",
     "Horror"
    ],
    "genreSource": "venue"
@@ -3265,9 +2525,6 @@
    ],
    "year": 1971,
    "sourceGenres": [
-    "Drama",
-    "History",
-    "Horror",
     "Drama",
     "History",
     "Horror",
@@ -3579,9 +2836,6 @@
     "Horror",
     "Drama",
     "History",
-    "Horror",
-    "Drama",
-    "History",
     "Horror"
    ],
    "genreSource": "venue"
@@ -3734,9 +2988,6 @@
    ],
    "year": 1971,
    "sourceGenres": [
-    "Drama",
-    "History",
-    "Horror",
     "Drama",
     "History",
     "Horror",
@@ -4114,9 +3365,6 @@
     "Horror",
     "Drama",
     "History",
-    "Horror",
-    "Drama",
-    "History",
     "Horror"
    ],
    "genreSource": "venue"
@@ -4315,9 +3563,6 @@
     "Horror",
     "Drama",
     "History",
-    "Horror",
-    "Drama",
-    "History",
     "Horror"
    ],
    "genreSource": "venue"
@@ -4373,6 +3618,59 @@
    "time": "22:05",
    "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056447~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
    "filmUrl": "https://coolidge.org/films/club-kid",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "brattle",
+   "title": "The Man Who Fell to Earth",
+   "date": "2027-01-08",
+   "time": "18:00",
+   "url": "https://brattlefilm.org/purchase/1806966/",
+   "filmUrl": "https://brattlefilm.org/movies/the-man-who-fell-to-earth/",
+   "genres": [
+    "drama",
+    "scifi"
+   ],
+   "year": null,
+   "sourceGenres": [
+    "Drama",
+    "Sci-Fi"
+   ],
+   "genreSource": "movies.csv",
+   "genreMovieId": "6184"
+  },
+  {
+   "venue": "coolidge",
+   "title": "Artificial",
+   "date": "2027-01-08",
+   "time": "18:45",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053572~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/artificial",
+   "genres": [],
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "brattle",
+   "title": "The Hunger",
+   "date": "2027-01-08",
+   "time": "21:00",
+   "url": "https://brattlefilm.org/purchase/1806967/",
+   "filmUrl": "https://brattlefilm.org/movies/the-hunger/",
+   "genres": [],
+   "year": null,
+   "sourceGenres": [],
+   "genreSource": "unclassified"
+  },
+  {
+   "venue": "coolidge",
+   "title": "School of the Holy Beast",
+   "date": "2027-01-08",
+   "time": "23:59",
+   "url": "https://store.coolidge.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1051665~2227d6a5-68f5-41c2-b22e-813c872c64f4&",
+   "filmUrl": "https://coolidge.org/films/school-holy-beast",
    "genres": [],
    "sourceGenres": [],
    "genreSource": "unclassified"
